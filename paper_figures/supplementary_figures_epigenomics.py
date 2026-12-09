@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draw epigenomic supplementary figures, each on one canvas with live text.
+"""Draw epigenomic supplementary figures. 
 
     Supplementary_Figure_3                 <- figure_3_polycomb axf, axg
                                               + figure_s4_patients axc, axd
@@ -8,13 +8,11 @@
                                               + figure_2_licensing axc (f)
     not_in_final_set_PTH1R_locus           <- figure_s2_pth1r, whole
 
-The whole-figure sources run with the figure captured instead of saved, so their
-drawing code is not duplicated.
-
 Usage:  python3 supplementary_figures_epigenomics.py [OUTDIR] [KEY ...]
 
-KEY is one of 3, 2a, element_selection, pth1r_locus; with none, all four are
-written. OUTDIR defaults to this folder.
+KEY is one of the following values: 3, 2a, element_selection, pth1r_locus; with none, all four are
+written. 
+OUTDIR defaults to this folder.
 """
 from __future__ import annotations
 

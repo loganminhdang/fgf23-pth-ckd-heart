@@ -1,8 +1,5 @@
 # paper_figures
 
-Draws every data-driven panel of the manuscript's figures at 180 mm width. The
-figures themselves are assembled by hand; nothing here writes them.
-
 ## Run
 
 ```
@@ -67,9 +64,7 @@ final set (`not_in_final_set_*`).
 `panel_pth1r_induction.py` and `panel_pth1r_controls.py` read
 `data/sc_cm_ambient_panel.tsv`, written from CELLxGENE Census by
 `../epigenomics/scripts/fetch_13_cm_ambient_panel.py`. Both draw only dataset
-`65badd7a`, the one Census study with both a non-failing and a non-ischaemic
-cardiomyopathy arm on the same chemistry at the same depth, so that studies are
-not pooled. Neither panel prints a fold change or a *P* value.
+`65badd7a`, from Reichart et al., Science, 2022. 
 
 ## Author-label agreement matrix
 

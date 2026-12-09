@@ -1,11 +1,10 @@
 # FGF23, FGFR4 and parathyroid hormone in the heart in chronic kidney disease
 
 Analysis code for the manuscript "Epigenomic restriction of the drug target
-FGFR4 in human heart muscle". It produces every table and figure panel of the
+FGFR4 in human heart muscle". It produces tables and figure panels of the
 manuscript and its Supplementary Information from:
 
-- a prospective cohort of 200 adults with non-dialysis chronic kidney disease
-  (523 echocardiograms);
+- a prospective patient cohort of 200 adults with non-dialysis chronic kidney disease;
 - an integrated single-nucleus atlas of 209 human hearts;
 - a multiomic study of 36 human hearts;
 - single-nucleus RNA-seq of mouse left ventricle;
@@ -14,7 +13,7 @@ manuscript and its Supplementary Information from:
 
 ## Repository map
 
-| Folder | What it contains | Paper |
+| Folder | What it contains | Reference |
 |---|---|---|
 | `code/` | Statistical analyses of the clinical cohort, one script per group of results | Table 1; Fig. 5a–e; Supplementary Figs 4, 5; Supplementary Tables 7–10 |
 | `figures/` | Clinical-cohort and atlas figure panels, and their source data | Fig. 5a–d; Supplementary Figs 1a–e, 4, 5 |
@@ -41,9 +40,6 @@ below).
 pip install -r requirements.txt
 bash run_all.sh            # all analyses, printed tables, clinical figures; about a minute
 ```
-
-Each script stops with an error if a key result differs from the value in the
-manuscript (the `REPORTED_` constants at its top).
 
 **Human heart atlas.**
 
@@ -140,9 +136,9 @@ by participant. PTH and FGF23 are analysed on the log10 scale.
 
 ## Data availability
 
-Participant-level clinical data are not public, under the terms of the ethics
+Participant-level clinical data are not publicly available, under the terms of the ethics
 approval and participant consent. The pseudonymised analysis dataset is
-available from the corresponding author on reasonable request, subject to
+available from the corresponding author (Dr Nguyen Thi Tuyet, VinUniversity) on reasonable request, subject to
 approval by the Institutional Review Board of Vinmec Times City International
 Hospital and a data use agreement. `data/README.md` describes every file and
 column the code expects.
@@ -165,7 +161,7 @@ with Python 3.13.
 
 ## Citation
 
-[To be added on publication.]
+To be added. 
 
 ## Licence
 
