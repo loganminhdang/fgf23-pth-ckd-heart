@@ -1,8 +1,8 @@
 # FGFR4 enhancer licensing in the heart
 
 Regulatory-genomics analyses of the *FGFR4* and *PTH1R* loci: public chromatin,
-methylation and expression data, and the scripts that draw the corresponding
-figure panels. All inputs are public; no API key is needed.
+methylation and expression data. Scripts that draw the corresponding
+figure panels are available. 
 
 ## Requirements and running
 
@@ -107,13 +107,11 @@ processing step.
 **Element selection.** Four criteria — ENCODE candidate cis-regulatory element
 with an enhancer-like signature, left-ventricle DNase accessibility in at least
 five biosamples, H3K4me1 at or above 1.0, and an scE2G or ENCODE-rE2G link to the
-gene — use neither methylation nor H3K27ac, which are measured afterwards on the
-selected set (`scripts/analyse_element_criteria.py`).
+gene (`scripts/analyse_element_criteria.py`).
 
 **Methylation.** Every value comes from a bedMethyl record with an explicit read
-count; CpGs below three reads are dropped rather than counted as zero; every
+count; CpGs below three reads are dropped. Woth noting that every
 methylome is checked against a gene-desert control (`fgfr4lic/bigbed.py`).
-ENCODE's rendered WGBS bigWigs are not used.
 
 ## The multiomic cohort
 
@@ -149,16 +147,12 @@ Published features drawn on the figures, with their coordinates:
 - Cao L et al., *Cancer Res* 70:6497–6508 (2010), doi:10.1158/0008-5472.CAN-10-0582
 - Lagha M et al., *Genes Dev* 22:1828–1837 (2008), PMID 18593883
 
-## Reproducibility notes
+## Reproducibility
 
-- Coordinates are GRCh38 (human) and mm10 (mouse); conversion from a published
-  hg19 coordinate is stated where it is used.
+- Coordinates are GRCh38 (human) and mm10 (mouse) unless otherwise stated. 
 - Mouse orthologues are placed by offset from the gene's own transcription start site.
 - The skeletal-muscle DMR extents of Sen et al. are taken from their Figure 6d
   (accurate to about ±50 bp) and are marked as such in `figure_lineage_locus.py`.
-- The derived tables in `data/derived/` are committed because ENCODE accessions
-  and Census versions change; with `track_sources_*.tsv` they allow any figure
-  to be rebuilt and any re-fetch compared.
 
 ## Licence
 
