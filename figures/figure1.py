@@ -26,7 +26,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "code"))
 import prep  # noqa: E402
 
 # Reasons for exclusion at screening.
-EXCLUSION_REASONS = ["Prevalent LVH", "Established cardiac disease", "Hypertension predating CKD",
+EXCLUSION_REASONS = ["Prevalent LVH", "Established cardiac disease", "Diagnosed hypertension",
                      "eGFR outside 15\u201390"]
 BLUE, GOLD, ZONE = "#2C5F8A", "#C89B4A", "#F0F2F5"
 STAGES = [(0, 15, "G5", "#D6E1ED"), (15, 30, "G4", "#DFE8F1"), (30, 45, "G3b", "#E7EDF4"),

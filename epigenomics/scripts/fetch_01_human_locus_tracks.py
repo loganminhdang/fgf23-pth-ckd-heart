@@ -29,6 +29,22 @@ ASSEMBLY = "GRCh38"
 #: At most this many preferred-default files are averaged per track.
 MAX_FILES_PER_TRACK = 5
 
+_NOT_ADULT = ("embryo", "fetal", "fetus", "child", "newborn", "infant")
+
+
+def adult_only(sess, records):
+    """Keep files whose experiment's biosample_summary says adult (order kept)."""
+    keep = []
+    for r in records:
+        dataset = sess.get(f"{encode.PORTAL}/files/{r['accession']}/?format=json",
+                           timeout=90).json()["dataset"]
+        summary = (sess.get(f"{encode.PORTAL}{dataset}?format=json", timeout=120)
+                   .json().get("biosample_summary") or "").lower()
+        if "adult" in summary and not any(w in summary for w in _NOT_ADULT):
+            keep.append(r)
+    return keep
+
+
 WINDOWS = {"fgfr4": FGFR4_WINDOW, "pth1r": PTH1R_WINDOW}
 
 
@@ -70,6 +86,8 @@ def main():
     plan = []
     for label, unit, facets in track_definitions():
         records = encode.search_files(sess, ASSEMBLY, **facets)
+        if "left ventricle" in label:
+            records = adult_only(sess, records)
         accessions = [r["accession"] for r in records][:MAX_FILES_PER_TRACK]
         if accessions:
             plan.append(dict(label=label, unit=unit, accessions=accessions,
