@@ -1,0 +1,12 @@
+# For the cohort steps (fetch_20 to fetch_22) and the three cohort figures.
+# Needed only to re-derive the committed tables; the figures rebuild from
+# data/derived/ with the base requirements alone.
+h5py>=3.8
+openpyxl>=3.1
+scipy>=1.10
+# Used by figure_pth1r_expression_ckd_lvh.py for the quasi-binomial odds ratios;
+# the panel draws without it.
+statsmodels>=0.14
+# fetch_21 also needs R on PATH with the qs and Matrix packages:
+#   conda install -c conda-forge r-base r-qs r-matrix
+# qs::qread loads the whole Seurat object; on an 8 GB machine add swap.

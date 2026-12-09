@@ -1,0 +1,9 @@
+locus	region	nCpG	Cardiomyocyte	Heart fibroblast	Smooth muscle	Endothelium	CM_minus_fibro
+FGFR4	promoter CpG island	76	0.021	0.026	0.032	0.022	-0.005
+FGFR4	X5  +2.5 kb	8	0.872	0.253	0.256	0.532	0.619
+FGFR4	E7  +7.9 kb	20	0.873	0.255	0.326	0.379	0.618
+FGFR4	E8  +11.8 kb	31	0.919	0.354	0.429	0.775	0.565
+PTH1R	MANE TSS ±500	9	0.871	0.747	0.718	0.846	0.124
+PTH1R	PA1 CpG island	250	0.056	0.012	0.019	0.028	0.044
+PTH1R	P8  −9.8 kb	73	0.599	0.403	0.387	0.514	0.196
+PTH1R	CMU4  +36.3 kb	16	0.305	0.417	0.531	0.312	-0.112

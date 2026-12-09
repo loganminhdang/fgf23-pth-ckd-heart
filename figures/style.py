@@ -1,5 +1,4 @@
-"""Shared settings for the Supplementary Figure S1 panels: output folders,
-colours and fonts."""
+"""Shared output folders, colours and fonts for the clinical panel scripts."""
 
 from pathlib import Path
 
@@ -30,7 +29,6 @@ matplotlib.rcParams.update({
 
 
 def save(fig, name):
-    """Write the figure as SVG, PDF and PNG."""
     OUT.mkdir(parents=True, exist_ok=True)
     for extension in ("svg", "pdf"):
         fig.savefig(OUT / f"{name}.{extension}")
@@ -40,7 +38,6 @@ def save(fig, name):
 
 
 def forest_axis(ax, spine=GREY):
-    """Remove top, right and left spines and style the x axis."""
     for side in ("top", "right", "left"):
         ax.spines[side].set_visible(False)
     ax.spines["bottom"].set_linewidth(0.8)

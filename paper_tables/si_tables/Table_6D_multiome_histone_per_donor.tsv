@@ -1,0 +1,181 @@
+Part	Mark	Donor	Cell type	Condition	Nuclei	FGFR4	MYH7
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D35	Fibroblast	CONTROL	263	0.862	0.122
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D35	Smooth muscle cell	CONTROL	54	0.412	0.142
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D35	Ventricular cardiomyocyte	CONTROL	346	0.278	2.28
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D36	Fibroblast	CONTROL	176	0.752	0.0317
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D36	Smooth muscle cell	CONTROL	26	0	0.215
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D36	Ventricular cardiomyocyte	CONTROL	227	0.0535	1.44
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D37	Fibroblast	CONTROL	241	0.554	0.177
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D37	Smooth muscle cell	CONTROL	57	0.630	0.0731
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D37	Ventricular cardiomyocyte	CONTROL	893	0.0821	1.94
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D38	Fibroblast	CONTROL	267	0.747	0.0401
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D38	Smooth muscle cell	CONTROL	34	0.580	0
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D38	Ventricular cardiomyocyte	CONTROL	1064	0.0832	1.99
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D40	Fibroblast	CONTROL	276	0.751	0.132
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D40	Smooth muscle cell	CONTROL	49	0.389	0
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D40	Ventricular cardiomyocyte	CONTROL	542	0.237	2.62
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D47	Fibroblast	CONTROL	146	0.807	0.0952
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D47	Smooth muscle cell	CONTROL	22	0.589	0
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D47	Ventricular cardiomyocyte	CONTROL	236	0.0447	1.67
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D51	Fibroblast	CONTROL	205	0.904	0.170
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D51	Smooth muscle cell	CONTROL	34	0.482	0.145
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D51	Ventricular cardiomyocyte	CONTROL	1096	0.142	1.83
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D52	Fibroblast	CONTROL	224	0.798	0.0970
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D52	Smooth muscle cell	CONTROL	52	0.793	0.0472
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D52	Ventricular cardiomyocyte	CONTROL	1051	0.111	2.46
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D53	Fibroblast	CONTROL	198	0.909	0.117
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D53	Smooth muscle cell	CONTROL	38	0.184	0.131
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D53	Ventricular cardiomyocyte	CONTROL	1576	0.135	2.45
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D55	Fibroblast	CONTROL	127	0.654	0.133
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D55	Smooth muscle cell	CONTROL	23	1.72	0.233
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	D55	Ventricular cardiomyocyte	CONTROL	557	0.0845	1.16
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX017	Fibroblast	HF	109	0.261	0.238
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX017	Smooth muscle cell	HF	34	0.0659	0.0999
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX017	Ventricular cardiomyocyte	HF	487	0.148	1.85
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX027	Fibroblast	HF	123	0.517	0.0487
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX027	Smooth muscle cell	HF	30	0	0.404
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX027	Ventricular cardiomyocyte	HF	22	0.146	2.01
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX031	Fibroblast	HF	190	0.612	0.0591
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX031	Smooth muscle cell	HF	25	0.457	0.0573
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX031	Ventricular cardiomyocyte	HF	148	0.132	2.82
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX037	Fibroblast	HF	203	0.779	0.0747
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX037	Smooth muscle cell	HF	19	0.563	0
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX037	Ventricular cardiomyocyte	HF	390	0.153	2.64
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX060	Fibroblast	HF	243	0.525	0.0808
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX060	Smooth muscle cell	HF	33	1.16	0.199
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX060	Ventricular cardiomyocyte	HF	103	0.139	1.99
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX062	Fibroblast	HF	221	0.512	0.169
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX062	Smooth muscle cell	HF	34	0.587	0.0638
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX062	Ventricular cardiomyocyte	HF	602	0.108	2.10
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX065	Fibroblast	HF	217	0.990	0.154
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX065	Smooth muscle cell	HF	61	1.08	0.262
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX065	Ventricular cardiomyocyte	HF	254	0.266	1.94
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX066	Fibroblast	HF	159	0.505	0.130
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX066	Smooth muscle cell	HF	53	1.39	0.125
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX066	Ventricular cardiomyocyte	HF	284	0.188	2.53
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX077	Fibroblast	HF	274	0.682	0.229
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX077	Smooth muscle cell	HF	56	1.29	0.106
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX077	Ventricular cardiomyocyte	HF	331	0.185	3.27
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX081	Fibroblast	HF	155	0.439	0.255
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX081	Smooth muscle cell	HF	20	0.328	0
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX081	Ventricular cardiomyocyte	HF	149	0.188	2.54
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX087	Fibroblast	HF	136	1.05	0.256
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX087	Smooth muscle cell	HF	38	0.705	0.210
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX087	Ventricular cardiomyocyte	HF	238	0.106	2.85
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX088	Fibroblast	HF	236	0.412	0.0911
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX088	Smooth muscle cell	HF	43	0.423	0.166
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX088	Ventricular cardiomyocyte	HF	211	0.112	1.64
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX089	Fibroblast	HF	340	0.776	0.174
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX089	Smooth muscle cell	HF	67	0.296	0.0859
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX089	Ventricular cardiomyocyte	HF	493	0.191	2.16
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX091	Fibroblast	HF	137	0.711	0.0980
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX091	Smooth muscle cell	HF	22	0.279	0
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX091	Ventricular cardiomyocyte	HF	474	0.143	2.25
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX093	Fibroblast	HF	146	0.881	0.0617
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX093	Smooth muscle cell	HF	17	2.02	1.50
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX093	Ventricular cardiomyocyte	HF	71	0.195	1.53
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX096	Fibroblast	HF	149	0.900	0.203
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX096	Smooth muscle cell	HF	46	0.617	0.0481
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX096	Ventricular cardiomyocyte	HF	234	0.119	1.75
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX097	Fibroblast	HF	94	0.366	0.144
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX097	Smooth muscle cell	HF	50	0.278	0
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX097	Ventricular cardiomyocyte	HF	102	0.143	1.96
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX105	Fibroblast	HF	197	0.655	0.0610
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX105	Smooth muscle cell	HF	67	0.695	0
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX105	Ventricular cardiomyocyte	HF	320	0.227	1.89
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX114	Fibroblast	HF	112	0.720	0.167
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX114	Smooth muscle cell	HF	7	2.74	0
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX114	Ventricular cardiomyocyte	HF	406	0.0552	2.44
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX119	Fibroblast	HF	215	0.439	0.0634
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX119	Smooth muscle cell	HF	62	0.783	0.0546
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27ac	DTX119	Ventricular cardiomyocyte	HF	302	0.0591	2.00
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D35	Fibroblast	CONTROL	260	0.281	0.519
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D35	Smooth muscle cell	CONTROL	54	0.329	0.708
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D35	Ventricular cardiomyocyte	CONTROL	335	1.02	0.115
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D36	Fibroblast	CONTROL	158	0.178	0.676
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D36	Smooth muscle cell	CONTROL	27	0.444	0.596
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D36	Ventricular cardiomyocyte	CONTROL	129	1.20	0.0662
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D37	Fibroblast	CONTROL	243	0.126	0.351
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D37	Smooth muscle cell	CONTROL	50	0.453	0.463
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D37	Ventricular cardiomyocyte	CONTROL	781	1.26	0.0765
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D38	Fibroblast	CONTROL	278	0.207	0.550
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D38	Smooth muscle cell	CONTROL	29	0.131	0.901
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D38	Ventricular cardiomyocyte	CONTROL	953	1.27	0.0709
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D40	Fibroblast	CONTROL	300	0.119	0.786
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D40	Smooth muscle cell	CONTROL	59	0.270	0.385
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D40	Ventricular cardiomyocyte	CONTROL	516	1.09	0.129
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D47	Fibroblast	CONTROL	179	0.144	0.494
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D47	Smooth muscle cell	CONTROL	26	0.0469	0.347
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D47	Ventricular cardiomyocyte	CONTROL	446	0.917	0.0717
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D51	Fibroblast	CONTROL	212	0.162	0.921
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D51	Smooth muscle cell	CONTROL	31	0.475	0.541
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D51	Ventricular cardiomyocyte	CONTROL	973	1.01	0.128
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D52	Fibroblast	CONTROL	190	0.272	0.433
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D52	Smooth muscle cell	CONTROL	55	0.102	0.490
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D52	Ventricular cardiomyocyte	CONTROL	947	1.29	0.105
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D53	Fibroblast	CONTROL	172	0.137	1.05
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D53	Smooth muscle cell	CONTROL	32	0.524	0.988
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D53	Ventricular cardiomyocyte	CONTROL	1283	1.46	0.119
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D55	Fibroblast	CONTROL	163	0.0756	0.564
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D55	Smooth muscle cell	CONTROL	23	0	0.221
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	D55	Ventricular cardiomyocyte	CONTROL	99	0.882	0.0317
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX017	Fibroblast	HF	118	0.156	0.972
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX017	Smooth muscle cell	HF	10	0.178	0.295
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX017	Ventricular cardiomyocyte	HF	242	0.751	0.216
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX027	Fibroblast	HF	215	0.0795	0.697
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX027	Smooth muscle cell	HF	24	0.220	0.212
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX027	Ventricular cardiomyocyte	HF	124	0.978	0.149
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX031	Fibroblast	HF	262	0.395	0.798
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX031	Smooth muscle cell	HF	23	0.509	0.275
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX031	Ventricular cardiomyocyte	HF	191	0.975	0.151
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX037	Fibroblast	HF	289	0.188	0.774
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX037	Smooth muscle cell	HF	22	0.0336	0.526
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX037	Ventricular cardiomyocyte	HF	378	0.846	0.143
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX060	Fibroblast	HF	244	0.166	0.731
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX060	Smooth muscle cell	HF	33	0.129	0.628
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX060	Ventricular cardiomyocyte	HF	123	0.983	0.132
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX062	Fibroblast	HF	270	0.151	0.730
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX062	Smooth muscle cell	HF	53	0.472	0.782
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX062	Ventricular cardiomyocyte	HF	313	0.791	0.136
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX065	Fibroblast	HF	237	0.158	0.692
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX065	Smooth muscle cell	HF	67	0.168	1.21
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX065	Ventricular cardiomyocyte	HF	127	0.446	0.149
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX066	Fibroblast	HF	169	0.165	0.937
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX066	Smooth muscle cell	HF	57	0.843	0.672
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX066	Ventricular cardiomyocyte	HF	407	0.973	0.0726
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX077	Fibroblast	HF	355	0.0814	0.822
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX077	Smooth muscle cell	HF	64	0.303	1.10
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX077	Ventricular cardiomyocyte	HF	263	0.761	0.154
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX081	Fibroblast	HF	303	0.209	0.728
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX081	Smooth muscle cell	HF	22	0.113	1.66
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX081	Ventricular cardiomyocyte	HF	83	0.810	0.365
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX087	Fibroblast	HF	229	0.338	0.831
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX087	Smooth muscle cell	HF	42	0.391	0.504
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX087	Ventricular cardiomyocyte	HF	171	0.916	0.130
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX088	Fibroblast	HF	263	0.119	0.699
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX088	Smooth muscle cell	HF	38	0.513	0.983
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX088	Ventricular cardiomyocyte	HF	125	0.671	0.140
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX089	Fibroblast	HF	355	0.195	0.856
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX089	Smooth muscle cell	HF	81	0.427	0.683
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX089	Ventricular cardiomyocyte	HF	457	0.586	0.135
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX091	Fibroblast	HF	203	0.213	1.09
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX091	Smooth muscle cell	HF	28	0.146	0.796
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX091	Ventricular cardiomyocyte	HF	289	0.787	0.107
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX093	Fibroblast	HF	122	0.222	1.02
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX093	Smooth muscle cell	HF	16	0	0.679
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX093	Ventricular cardiomyocyte	HF	39	0.450	0.280
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX096	Fibroblast	HF	256	0.224	0.854
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX096	Smooth muscle cell	HF	44	0.204	1.22
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX096	Ventricular cardiomyocyte	HF	180	0.727	0.0828
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX097	Fibroblast	HF	192	0.303	0.613
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX097	Smooth muscle cell	HF	44	0.155	0.599
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX097	Ventricular cardiomyocyte	HF	49	0.848	0.0876
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX105	Fibroblast	HF	230	0.179	0.755
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX105	Smooth muscle cell	HF	53	0.237	0.876
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX105	Ventricular cardiomyocyte	HF	198	0.769	0.170
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX114	Fibroblast	HF	156	0.200	0.652
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX114	Smooth muscle cell	HF	12	0	0.314
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX114	Ventricular cardiomyocyte	HF	209	0.998	0.167
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX119	Fibroblast	HF	259	0.180	0.572
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX119	Smooth muscle cell	HF	85	0.114	0.482
+D. Histone signal per donor (FGFR4 and MYH7, two 15-kb bins)	H3K27me3	DTX119	Ventricular cardiomyocyte	HF	200	1.01	0.0910

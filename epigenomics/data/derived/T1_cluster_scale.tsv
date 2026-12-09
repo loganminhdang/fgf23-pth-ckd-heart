@@ -1,0 +1,39 @@
+file_stem	organ	cluster	bg_p99
+Muscle_c0	Muscle	MU_c0: myocytes (fast/Type II) 1	49.404950
+Muscle_c1	Muscle	MU_c1: smooth muscle 1	46.983439
+Muscle_c2	Muscle	MU_c2: myocytes (fast/Type II) 2	13.413300
+Muscle_c3	Muscle	MU_c3: myogenic progenitors 1	19.654022
+Muscle_c4	Muscle	MU_c4: fibroblasts	11.668039
+Muscle_c5	Muscle	MU_c5: endothelial 1	22.022486
+Muscle_c6	Muscle	MU_c6: endothelial 2	26.077864
+Muscle_c7	Muscle	MU_c7: myoblasts (cycling)	15.376028
+Muscle_c8	Muscle	MU_c8: smooth muscle 2	9.472108
+Muscle_c9	Muscle	MU_c9: tenogenic cells	14.607837
+Muscle_c10	Muscle	MU_c10: myocytes (slow/Type I) 1	4.900218
+Muscle_c11	Muscle	MU_c11: endothelial 3	3.219674
+Muscle_c12	Muscle	MU_c12: myogenic progenitors 2	2.089759
+Muscle_c13	Muscle	MU_c13: keratinocytes 1	9.065553
+Muscle_c14	Muscle	MU_c14: pericytes 1	5.707814
+Muscle_c15	Muscle	MU_c15: macrophages	6.745932
+Muscle_c16	Muscle	MU_c16: myocytes (slow/Type I) 2	5.836759
+Muscle_c17	Muscle	MU_c17: myoblasts	2.066493
+Muscle_c18	Muscle	MU_c18: myocytes	4.478423
+Muscle_c19	Muscle	MU_c19: pericytes 2	2.216110
+Muscle_c20	Muscle	MU_c20: keratinocytes 2	2.954774
+Muscle_c21	Muscle	MU_c21: myogenic progenitors 3	2.241609
+Heart_c0	Heart	HT_c0: vCM 1	139.222858
+Heart_c1	Heart	HT_c1: vCM 2	126.821454
+Heart_c2	Heart	HT_c2: aCM 1	60.774571
+Heart_c3	Heart	HT_c3: fibroblast 1	26.418104
+Heart_c4	Heart	HT_c4: endocardial 1	74.580561
+Heart_c5	Heart	HT_c5: aCM 2	74.621568
+Heart_c6	Heart	HT_c6: fibroblast 2	19.847466
+Heart_c7	Heart	HT_c7: vCM 3	31.458079
+Heart_c8	Heart	HT_c8: cycling vCM	43.143674
+Heart_c9	Heart	HT_c9: pericyte	17.038230
+Heart_c10	Heart	HT_c10: fibroblast 3	17.456513
+Heart_c11	Heart	HT_c11: endocardial 2	20.231052
+Heart_c12	Heart	HT_c12: fibroblast 4	7.264451
+Heart_c13	Heart	HT_c13: neuronal	4.698246
+Heart_c14	Heart	HT_c14: macrophage	5.271083
+Heart_c15	Heart	HT_c15: epicardial	5.520363

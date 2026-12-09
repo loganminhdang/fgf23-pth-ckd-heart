@@ -1,0 +1,5 @@
+Stage	Assay	Biosample	Experiment	Files averaged	Window median	X5 signal	X5 ÷ window median	E7 signal	E7 ÷ window median	E8 signal	E8 ÷ window median	E2 signal	E2 ÷ window median	E15 signal	E15 ÷ window median	E16 signal	E16 ÷ window median	FGFR4 promoter signal	FGFR4 promoter ÷ window median	NSD1 promoter signal	NSD1 promoter ÷ window median
+pluripotent (H1)	H3K27ac	Homo sapiens H1	ENCSR880SUY	2	0.283	0.149	0.527	0.291	1.03	0.783	2.76	0.300	1.06	0.0634	0.224	0.755	2.67	3.68	13.0	18.5	65.3
+cardiomyocyte, in vitro	H3K27ac	Homo sapiens cardiac muscle cell originated from RUES2	ENCSR000NPF	2	0.0862	0.337	3.90	0.146	1.70	0.107	1.24	0.0652	0.756	0.123	1.43	0.233	2.70	0.517	6.00	3.36	39.0
+skeletal myoblast	H3K27ac	Homo sapiens skeletal muscle myoblast male adult (22 y	ENCSR000ANF	2	0.141	0.937	6.65	5.09	36.2	60.2	428	0.397	2.82	0.261	1.86	1.23	8.73	0.610	4.33	2.77	19.7
+skeletal myotube	H3K27ac	Homo sapiens myotube originated from skeletal muscle m	ENCSR000ANV	2	0.171	1.73	10.1	1.41	8.22	65.4	382	1.63	9.54	1.07	6.27	1.16	6.77	0.558	3.26	0.579	3.38

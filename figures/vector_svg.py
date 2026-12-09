@@ -1,11 +1,9 @@
 """Make a composite SVG fully vector by replacing its pasted panel pictures.
 
-`submission_figures.py` builds Figure 1 and Supplementary Figure S1 by pasting
-the panel PNGs written by `figure1.py` and `figureS1.py` (the TIF and PNG for
-submission are rasters in any case). In the SVG copy, each pasted picture is
-replaced here by the panel's own SVG from the same script, placed and scaled
-to the same box, so that every line and label can be edited. Element ids of
-each panel are prefixed with the panel name so that they stay unique.
+`submission_figures.py` builds composites by pasting the panel PNGs written by
+`figure1.py` and `figureS1.py`. In the SVG copy, each pasted picture is replaced
+by the panel's own SVG, placed and scaled to the same box. Element ids of each
+panel are prefixed with the panel name to stay unique.
 """
 import re
 from pathlib import Path
@@ -65,7 +63,7 @@ def replace_pasted_panels(svg_path, placements):
         for child in root:
             if isinstance(child.tag, str) and child.tag != f"{{{SVG}}}metadata":
                 group.append(child)
-        # The picture sits alone in a group clipped to its axes; replace that group.
+        # Replace the clipped group that holds the picture.
         target = image
         parent = image.getparent()
         if parent.get("clip-path") and len(parent) == 1:

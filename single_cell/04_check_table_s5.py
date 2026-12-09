@@ -1,20 +1,16 @@
 #!/usr/bin/env python3
-"""Check the regenerated Table S5, and the single-nucleus values reported in
-the text, against the reported values.
+"""Check the regenerated cell-type table and the single-nucleus values in the text against the reported values.
 
     python3 04_check_table_s5.py outputs/single_cell/tables/table_s5.csv
 
-Three comparisons, with the files written by 03_analyse.py in the folder of
-the given table_s5.csv:
+Three comparisons, using the files written by 03_analyse.py beside the given table_s5.csv:
   table_s5.csv          every cell type and value in reference/table_s5_published.csv
-                        (Table S5 to four decimal places, including nuclei with
-                        the atlas label "cell", which the printed table omits)
-  table_s5_printed.csv  Table S5 as printed in the Supplementary Information
-                        (reference/table_s5_supplement.csv), character for character
-  text_values.csv       the values reported in the main text, the Figure 5 legend and
-                        the Supplementary Figure S3 legend
+                        (four decimal places, including nuclei labelled "cell")
+  table_s5_printed.csv  the printed table (reference/table_s5_supplement.csv),
+                        character for character
+  text_values.csv       the values reported in the main text
                         (reference/text_values_published.csv), rounded as printed
-The script exits with an error if any value differs.
+Exits with an error if any value differs.
 """
 
 import sys
@@ -95,8 +91,8 @@ def check_text(path):
 
 def main(path):
     path = Path(path)
-    results = [("Table S5, four decimal places", check_four_decimals(path)),
-               ("Table S5 as printed", check_printed(path.parent / "table_s5_printed.csv")),
+    results = [("Table 1A, four decimal places", check_four_decimals(path)),
+               ("Table 1A as printed", check_printed(path.parent / "table_s5_printed.csv")),
                ("values in the text", check_text(path.parent / "text_values.csv"))]
     failed = False
     for name, (failures, checked) in results:

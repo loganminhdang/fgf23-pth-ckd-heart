@@ -1,0 +1,16 @@
+term	label	order	experiment	file	biosample	FGFR4	POU5F1	MYOD1	TNNT2
+H1	pluripotent	0	ENCSR670WQY	ENCFF667AIY	Homo sapiens H1	38.64	670.21	0.0	7.62
+H9	pluripotent	0	ENCSR712BRU	ENCFF216CFE	Homo sapiens H9	24.15	976.26	0.0	3.92
+H1	pluripotent	0	ENCSR712GOC	ENCFF395XDK	Homo sapiens H1	42.31	1340.46	0.0	10.4
+H1	pluripotent	0	ENCSR895ZTB	ENCFF910OBU	Homo sapiens H1	47.49	1356.05	0.0	11.29
+mesodermal cell	mesoderm	2	ENCSR433GXV	ENCFF749RUQ	Homo sapiens mesodermal cell originated from HUES64	2.37	0.78	0.0	3.29
+mesodermal cell	mesoderm	2	ENCSR500UOD	ENCFF553EAV	Homo sapiens mesodermal cell originated from HUES64	3.78	0.82	0.0	2.61
+heart	heart, embryonic	4	ENCSR000AEZ	ENCFF803YED	Homo sapiens heart tissue female embryo (19 weeks) and female embryo (28 weeks)	0.22	0.01	0.0	128.57
+heart	heart, embryonic	4	ENCSR047LLJ	ENCFF496OSH	Homo sapiens heart tissue male embryo (120 days)	0.88	0.29	0.01	5471.17
+heart	heart, embryonic	4	ENCSR863BUL	ENCFF089NNQ	Homo sapiens heart tissue female embryo (91 days)	1.28	0.2	0.0	5164.24
+heart left ventricle	left ventricle	6	ENCSR570DQR	ENCFF269SPH	Homo sapiens heart left ventricle tissue male adult (43 years)	0.22	0.15	0.02	3727.74
+heart left ventricle	left ventricle	6	ENCSR790BBE	ENCFF092YVT	Homo sapiens heart left ventricle tissue female adult (56 years)	0.47	0.09	0.0	2246.5
+heart left ventricle	left ventricle	6	ENCSR882RCG	ENCFF789UOH	Homo sapiens heart left ventricle tissue male adult (54 years)	0.19	0.14	0.0	3400.95
+skeletal muscle myoblast	skeletal myoblast	9	ENCSR000COY	ENCFF354AZS	Homo sapiens skeletal muscle myoblast	20.71	1.32	26.56	1584.14
+skeletal muscle myoblast	skeletal myoblast	9	ENCSR000CWN	ENCFF247SWB	Homo sapiens skeletal muscle myoblast	29.49	1.63	104.21	911.05
+skeletal muscle myoblast	skeletal myoblast	9	ENCSR444WHQ	ENCFF803CZZ	Homo sapiens skeletal muscle myoblast	5.54	0.05	6.5	131.63

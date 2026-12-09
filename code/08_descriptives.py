@@ -1,30 +1,23 @@
-"""Baseline characteristics (Table 1), LVH at baseline (Supplementary Table S1b)
-and LV mass index over follow-up.
+"""Baseline characteristics (Table 1), LVH at baseline (Supplementary Table 7B) and LV mass index by visit.
 
-Table 1 describes the 200 participants at visit 1: clinical and laboratory
-rows from all baseline visits, echocardiographic rows from the baseline
-echocardiograms passing quality control. Values are mean +/- SD, or median
-(interquartile range) for PTH, FGF23 and time since CKD diagnosis; n is the
-number of participants with the value.
+Table 1: the 200 participants at visit 1, with clinical and laboratory rows from
+baseline visits and echocardiographic rows from baseline echocardiograms passing
+quality control. Values are mean +/- SD, or median (interquartile range) for PTH,
+FGF23 and time since CKD diagnosis.
 
-Primary kidney disease and the year of CKD diagnosis are read from
-data/study_workbook.xlsx. Time since diagnosis = 2023 (first year of
-enrolment) minus the year of diagnosis. Without the workbook these rows are
-left out, with a message.
+Primary kidney disease and year of diagnosis come from data/study_workbook.xlsx
+(rows omitted if absent); time since diagnosis is 2023 minus the year of diagnosis.
 
-Table S1b lists the participants whose baseline LV mass index is above the
-sex-specific LVH threshold, and by how much (%). Its output files list
-individual participants and are not included in the public repository.
+Table 7B: participants whose baseline LV mass index exceeds the sex-specific LVH
+threshold, with the excess (%). Not in the public repository.
 
-LV mass index over follow-up: mean at visits 1, 3 and 5 in participants with
-an analysable echocardiogram at all three.
+LV mass index by visit: mean at visits 1, 3 and 5 in participants with all three.
 
-The script stops if the participant count, time since CKD diagnosis, the
-number of participants in Table S1b or the mean LV mass index at visits 1, 3
-and 5 differ from the reported values.
+Stops if the participant count, time since diagnosis, the Table 7B count or the
+mean LV mass index by visit differs from the REPORTED_ values.
 
-Writes outputs/08_table1.csv, 08_table_s1b.csv and 08_lvmi_by_visit.csv, and
-Table 1 and Table S1b unrounded to outputs/unrounded/.
+Writes outputs/08_table1.csv, 08_table_s1b.csv and 08_lvmi_by_visit.csv, with
+Table 1 and Table 7B unrounded in outputs/unrounded/.
 """
 
 import sys
@@ -54,9 +47,7 @@ STAGES = [(90, np.inf, "G1 (\u226590)"), (60, 90, "G2 (60\u201389)"), (45, 60, "
 
 
 def workbook_rows(patients):
-    """Primary kidney disease and time since CKD diagnosis for the analysed
-    participants. The workbook has column labels in row 2 and one row per
-    participant from row 3; columns are found by their Vietnamese labels."""
+    """Primary kidney disease and time since CKD diagnosis; workbook columns are found by their Vietnamese labels in row 2, participants from row 3."""
     if not WORKBOOK.exists():
         print(f"{WORKBOOK.name} not found: CKD aetiology and time since diagnosis omitted",
               file=sys.stderr)
@@ -83,13 +74,11 @@ def workbook_rows(patients):
 
 
 def full(x):
-    """A number written in full, for the unrounded tables."""
     return repr(float(x))
 
 
 def table1(df, qc):
-    """Table 1, rounded and unrounded (the same rows and columns)."""
-    # Baseline visits (b) and baseline echocardiograms passing quality control (e).
+    # b: baseline visits; e: baseline echocardiograms passing quality control.
     b = df[df["visit"] == 1]
     e = qc[qc["visit"] == 1].copy()
     e["LVMI_ht27"] = e["LVMI"] * e["BSA"] / (e["Height"] / 100) ** 2.7
@@ -99,12 +88,10 @@ def table1(df, qc):
     raw = [("Participants", f"{n}", "")]
 
     def section(title):
-        """A heading row."""
         rows.append((title, "", ""))
         raw.append((title, "", ""))
 
     def num(label, s, dp=1, median=False):
-        """A row "mean +/- SD", or "median (Q1-Q3)" when median=True."""
         v = s.dropna()
         value = (f"{v.median():.{dp}f} ({v.quantile(.25):.{dp}f}\u2013{v.quantile(.75):.{dp}f})"
                  if median else f"{v.mean():.{dp}f} \u00b1 {v.std():.{dp}f}")
@@ -114,7 +101,6 @@ def table1(df, qc):
         raw.append((label, exact, str(len(v))))
 
     def pct(label, k, denominator):
-        """A row "count (%)"."""
         rows.append((label, f"{k} ({100 * k / denominator:.1f})", str(denominator)))
         raw.append((label, f"{k} ({full(100 * k / denominator)})", str(denominator)))
 
@@ -177,8 +163,6 @@ def table1(df, qc):
 
 
 def table_s1b(df):
-    """Table S1b: baseline LV mass index above the LVH threshold, rounded and
-    unrounded. Participants are numbered 1 to 11 in order of LV mass index."""
     baseline = df[df["visit"] == 1]
     lvh = baseline[baseline["LVH"].eq(1)].copy()
     lvh["pct_above"] = 100 * (lvh["LVMI"] - lvh["lvh_threshold"]) / lvh["lvh_threshold"]
@@ -204,7 +188,6 @@ REPORTED_LVMI_BY_VISIT = (154, 78.0, 78.0, 78.2)   # participants, mean at visit
 
 
 def lvmi_by_visit(qc):
-    """Mean LV mass index at visits 1, 3 and 5, in participants with all three."""
     wide = qc.pivot_table(index="Patient_ID", columns="visit", values="LVMI").dropna()
     out = pd.DataFrame({"visit": [1, 3, 5], "participants": len(wide),
                         "mean_lvmi": [round(wide[v].mean(), 1) for v in (1, 3, 5)],

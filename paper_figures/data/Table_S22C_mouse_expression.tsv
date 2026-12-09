@@ -1,0 +1,21 @@
+Part	Tissue	Stage	Biosample	Experiment	File	Fgfr4 TPM	Series
+C. Fgfr4 expression	limb	10.5 days	Mus musculus strain B6NCrl limb tissue embryo (10.5 days)	ENCSR968QHO	ENCFF399HJB	0.6	ENCODE fetal time course
+C. Fgfr4 expression	limb	12.5 days	Mus musculus strain B6NCrl limb tissue embryo (12.5 days)	ENCSR750YSX	ENCFF449QSP	6.19	ENCODE fetal time course
+C. Fgfr4 expression	limb	15.5 days	Mus musculus strain B6NCrl limb tissue embryo (15.5 days)	ENCSR830IVQ	ENCFF532ZDE	11.95	ENCODE fetal time course
+C. Fgfr4 expression	limb	13.5 days	Mus musculus strain B6NCrl limb tissue embryo (13.5 days)	ENCSR347SQR	ENCFF358WYS	9.95	ENCODE fetal time course
+C. Fgfr4 expression	limb	14.5 days	Mus musculus strain B6NCrl limb tissue embryo (14.5 days)	ENCSR216NEG	ENCFF794QMH	8.31	ENCODE fetal time course
+C. Fgfr4 expression	limb	11.5 days	Mus musculus strain B6NCrl limb tissue embryo (11.5 days)	ENCSR541XZK	ENCFF457ZGF	3.25	ENCODE fetal time course
+C. Fgfr4 expression	limb	14.5 days	Mus musculus strain C57BL/6J limb tissue embryo (14.5 days)	ENCSR000BZN	ENCFF466OTM	38.65	ENCODE legacy (ENCSR000C*/B*)
+C. Fgfr4 expression	limb	14.5 days	Mus musculus strain B6NCrl limb tissue embryo (14.5 days)	ENCSR000CHJ	ENCFF892XES	0.0	ENCODE legacy (ENCSR000C*/B*)
+C. Fgfr4 expression	heart	10.5 days	Mus musculus strain B6NCrl heart tissue embryo (10.5 days)	ENCSR049UJU	ENCFF721XZC	0.38	ENCODE fetal time course
+C. Fgfr4 expression	heart	12.5 days	Mus musculus strain B6NCrl heart tissue embryo (12.5 days)	ENCSR150CUE	ENCFF824DCQ	0.42	ENCODE fetal time course
+C. Fgfr4 expression	heart	16.5 days	Mus musculus strain B6NCrl heart tissue embryo (16.5 days)	ENCSR020DGG	ENCFF871IGQ	0.62	ENCODE fetal time course
+C. Fgfr4 expression	heart	15.5 days	Mus musculus strain B6NCrl heart tissue embryo (15.5 days)	ENCSR597UZW	ENCFF219PVC	1.64	ENCODE fetal time course
+C. Fgfr4 expression	heart	13.5 days	Mus musculus strain B6NCrl heart tissue embryo (13.5 days)	ENCSR284YKY	ENCFF976CYB	0.8	ENCODE fetal time course
+C. Fgfr4 expression	heart	0 days	Mus musculus strain B6NCrl heart tissue postnatal (0 days)	ENCSR526SEX	ENCFF155GNG	0.07	ENCODE fetal time course
+C. Fgfr4 expression	heart	14.5 days	Mus musculus strain B6NCrl heart tissue embryo (14.5 days)	ENCSR727FHP	ENCFF111IGW	0.31	ENCODE fetal time course
+C. Fgfr4 expression	heart	11.5 days	Mus musculus strain B6NCrl heart tissue embryo (11.5 days)	ENCSR691OPQ	ENCFF540EJL	0.41	ENCODE fetal time course
+C. Fgfr4 expression	heart	10 weeks	Mus musculus strain C57BL/6J heart tissue female adult (10 weeks)	ENCSR164BAZ	ENCFF456GZP	0.08	ENCODE fetal time course
+C. Fgfr4 expression	heart	2 months	Mus musculus strain C57BL/6J heart tissue adult (2 months)	ENCSR000BYQ	ENCFF929JPM	0.25	ENCODE legacy (ENCSR000C*/B*)
+C. Fgfr4 expression	heart	2 months	Mus musculus strain B6NCrl heart tissue male adult (2 months)	ENCSR000CGZ	ENCFF948VMD	0.0	ENCODE legacy (ENCSR000C*/B*)
+C. Fgfr4 expression	heart	14.5 days	Mus musculus strain B6NCrl heart tissue embryo (14.5 days)	ENCSR000CHF	ENCFF662WLV	0.0	ENCODE legacy (ENCSR000C*/B*)

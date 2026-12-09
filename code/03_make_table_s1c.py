@@ -1,12 +1,9 @@
-"""Supplementary Table S1c: characteristics at each study visit.
+"""Supplementary Table 7C: characteristics at each study visit.
 
-Clinical and laboratory rows: median (n) of all participants attending each
-of visits 1 to 5. Echocardiographic rows: mean (n) of the echocardiograms
-passing quality control at visits 1, 3 and 5 (no echocardiography at visits
-2 and 4, shown as a dash).
-
-Before writing, the script checks that no echocardiographic n exceeds the
-number attending that visit and that the dashes are at visits 2 and 4 only.
+Clinical and laboratory rows are medians (n) of attending participants;
+echocardiographic rows are means (n) of quality-controlled echocardiograms at
+visits 1, 3 and 5 (a dash at visits 2 and 4). Checks that no echocardiographic
+n exceeds attendance and that dashes fall only at visits 2 and 4.
 
 Writes outputs/03_table_s1c.csv and outputs/03_table_s1c.md.
 """
@@ -41,16 +38,15 @@ FOOTNOTE = ("Values are median (n) except LV measures, mean (n). "
              "Echocardiography was scheduled at visits 1, 3 and 5 only "
              f"({DASH}). LV measures are from the {{n}} echocardiograms "
              "passing prespecified quality control. Assay batches "
-             "contributing to each visit are shown in Supplementary Figure S1.")
+             "contributing to each visit are shown in Supplementary Fig. 5A.")
 
 
 def half_up(value, decimals):
-    """Round half away from zero, as in all other tables (Python's format rounds half to even)."""
+    """Round half away from zero, as in the other tables (format() rounds half to even)."""
     return str(Decimal(repr(float(value))).quantize(Decimal(1).scaleb(-decimals), rounding=ROUND_HALF_UP))
 
 
 def cell(series, decimals, statistic):
-    """One table cell, "value (n)"."""
     s = series.dropna()
     value = s.median() if statistic == "median" else s.mean()
     return f"{half_up(value, decimals)} ({len(s)})"
@@ -61,7 +57,6 @@ def main():
     _, qc = prep.echo_qc(df)
     attendance = df.groupby("visit")["Patient_ID"].nunique()
 
-    # Attendance, then the clinical rows (medians) and the LV rows (means).
     table = {"Attended, n": {v: str(attendance[v]) for v in range(1, 6)}}
     for label, var, dec in CLINICAL:
         table[label] = {v: cell(df.loc[df["visit"] == v, var], dec, "median")
@@ -71,13 +66,11 @@ def main():
                             if v in (1, 3, 5) else DASH)
                         for v in range(1, 6)}
 
-    # Check 1: LV n does not exceed attendance.
     for label, _, _ in LV:
         for v in (1, 3, 5):
             n = int(re.search(r"\((\d+)\)", table[label][v]).group(1))
             assert n <= attendance[v], \
                 f"{label} visit {v}: n={n} exceeds attendance {attendance[v]}"
-    # Check 2: dashes at visits 2 and 4 only.
     for label, _, _ in LV:
         for v in range(1, 6):
             is_dash = table[label][v] == DASH

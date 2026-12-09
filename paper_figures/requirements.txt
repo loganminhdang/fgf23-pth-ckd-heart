@@ -1,0 +1,14 @@
+# Figure composition and the panels drawn in code.
+#
+# cairosvg is what _superseded/compose_old.py uses to write the PDF beside each SVG. It
+# needs the Cairo C library, which pip does not install:
+#   Debian/Ubuntu   apt-get install libcairo2
+#   macOS           brew install cairo
+#   Windows         easiest inside WSL or conda (conda install -c conda-forge cairo)
+# Without it the SVGs still build; only the PDF step fails.
+matplotlib>=3.5
+numpy>=1.21
+pandas>=1.3
+# scipy: the Mann-Whitney tests in the two PTH1R panels.
+scipy>=1.7
+cairosvg>=2.5

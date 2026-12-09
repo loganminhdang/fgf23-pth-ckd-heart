@@ -1,29 +1,24 @@
-"""FGF23 assay batches and limits of quantification (Supplementary Table S2,
-Figure 2d, Supplementary Figure S1).
+"""FGF23 assay batches and limits of quantification (Supplementary Table 8B).
 
-Each FGF23 measurement carries its assay batch and, for values the laboratory
-reported below the limit of quantification, that limit (78 pg/mL at standard
-sample volume, 39 pg/mL at doubled volume, 20 pg/mL in the earliest batches).
-For those values the dataset holds the concentration extrapolated from the
-standard curve and corrected for dilution.
+Each FGF23 measurement carries its assay batch and, if reported below the limit
+of quantification, that limit (78 pg/mL at standard volume, 39 pg/mL at doubled
+volume, 20 pg/mL in the earliest batches); the dataset holds the extrapolated,
+dilution-corrected concentration.
 
-  Table S2    FGF23 and LV mass index in the primary model, at each visit,
-              using quantifiable values only (values reported below the limit
-              excluded), within the calibrated range (78.1 to 5,000 pg/mL) and
-              in normal LV geometry.
-  Figure 2d   primary model; adjusted for assay batch; calibrated range;
-              quantifiable values only.
-  Figure S1a  number of measurements by assay batch and study visit. Batches
-              are numbered B01 to B15 in the order assayed and labelled with
-              the year of their first plate.
-  Figure S1b  FGF23 by assay batch (box plots, all 865 measurements).
+  Table 8B  FGF23 and LV mass index in the primary model: at each visit; with
+            quantifiable values only; within the calibrated range (78.1 to
+            5,000 pg/mL); in normal LV geometry.
+  Sensitivity models  the primary model adjusted for assay batch, within the
+            calibrated range, and with quantifiable values only.
+  Batch tables  measurements by assay batch (B01 to B15, in order assayed,
+            labelled with the year of the first plate) and visit; FGF23 box-plot
+            statistics by batch.
 
-The script stops if a Table S2 estimate or n differs from the reported value.
+Stops if a Table 8B estimate or n differs from the REPORTED_ value.
 
 Writes outputs/07_table_s2.csv, 07_figure2d.csv, 07_batch_by_visit.csv,
 07_batch_distribution.csv and 07_linkage_summary.csv (counts quoted in
-Supplementary Methods S3), and Table S2 and Figure 2d unrounded to
-outputs/unrounded/.
+Supplementary Methods S3), with the first two unrounded in outputs/unrounded/.
 """
 
 from pathlib import Path
@@ -50,7 +45,6 @@ REPORTED_S2 = {
 
 
 def fit(frame, covariates):
-    """LV mass index on log10 FGF23 with patient-clustered standard errors."""
     data = frame.dropna(subset=["LVMI", "logFGF23"] + prep.PRIMARY_COVS)
     model = smf.ols("LVMI ~ logFGF23 + " + " + ".join(covariates), data=data).fit(
         cov_type="cluster", cov_kwds={"groups": data["Patient_ID"]})
@@ -61,7 +55,6 @@ def fit(frame, covariates):
 
 
 def table(rows):
-    """Round estimates to 2 decimals and P to 3 significant figures."""
     out = pd.DataFrame(rows)
     out[["estimate", "ci_low", "ci_high"]] = out[["estimate", "ci_low", "ci_high"]].round(2)
     out["p"] = out["p"].map(lambda v: float(f"{v:.3g}"))
@@ -71,7 +64,6 @@ def table(rows):
 def main():
     df = prep.load_visits()
     _, qc = prep.echo_qc(df)
-    # Assay batch of each measurement, matched to the echocardiograms.
     link = prep.load_linkage()
     assert len(link) == 865 and link["run"].nunique() == 15, \
         f"linkage has {len(link)} measurements in {link['run'].nunique()} batches"
@@ -85,7 +77,7 @@ def main():
     qc["below_limit"] = qc["limit"] == "below"
     covs = prep.PRIMARY_COVS
 
-    # Table S2: the primary FGF23 model under each specification.
+    # Table 8B
     specifications = {
         "Primary model": qc,
         "Visit 1": qc[qc["visit"] == 1],
@@ -101,10 +93,10 @@ def main():
         est, lo, hi, n = REPORTED_S2[label]
         assert row["n"] == n and all(abs(g - p) <= TOLERANCE for g, p in
                                      zip((row["estimate"], row["ci_low"], row["ci_high"]),
-                                         (est, lo, hi))), f"Table S2, {label}: {row}"
+                                         (est, lo, hi))), f"Table 8B, {label}: {row}"
         s2.append({"Specification": label, **row})
 
-    # Figure 2d: sensitivity to assay batch and quantification.
+    # Sensitivity to assay batch and quantification.
     batch = fit(qc, covs + ["C(run)"])
     figure2d = [{"Specification": "Primary model", **fit(qc, covs)},
                 {"Specification": "Adjusted for assay batch", **batch},
@@ -113,7 +105,7 @@ def main():
                 {"Specification": "Quantifiable values only",
                  **fit(specifications["Quantifiable values only"], covs)}]
 
-    # Figure S1a: measurements by batch and visit.
+    # Measurements by batch and visit.
     first_year = link.groupby("run")["plate_year"].min()
     labels = {run: f"{run} ({int(year)})" for run, year in first_year.items()}
     by_visit = (pd.crosstab(analysed["run"], analysed["visit"])
@@ -121,7 +113,7 @@ def main():
     by_visit.insert(0, "batch", by_visit.index.map(labels))
     spanning = int((by_visit[list(range(1, 6))] > 0).sum(axis=1).gt(1).sum())
 
-    # Figure S1b: FGF23 by batch, all 865 measurements.
+    # FGF23 by batch, all 865 measurements.
     values = analysed[keys + ["run"]].merge(df[keys + ["FGF23"]], on=keys, how="left")
     assert len(values) == len(analysed) and values["FGF23"].notna().all()
     rows = []
@@ -134,7 +126,6 @@ def main():
                         for k in ("whislo", "q1", "med", "q3", "whishi")}})
     distribution = pd.DataFrame(rows)
 
-    # Counts quoted in Supplementary Methods S3.
     limits = qc.loc[qc["below_limit"], "bound"].value_counts().sort_index()
     summary = pd.DataFrame([{
         "measurements": len(link), "patients": link["Patient_ID"].nunique(),
@@ -157,7 +148,7 @@ def main():
     print(table(s2).to_string(index=False), "\n")
     print(table(figure2d).to_string(index=False), "\n")
     print(summary.T.to_string(header=False), "\n")
-    print("Table S2 reproduced.")
+    print("Table 8B reproduced.")
 
 
 if __name__ == "__main__":

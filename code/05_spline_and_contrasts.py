@@ -1,39 +1,27 @@
-"""Shape of the PTH-LV mass association (Figure 4a, b and e; Supplementary
-Table S4e; Supplementary Figure S2b).
+"""Spline model of LV mass index on PTH (Supplementary Table 10C).
 
-Spline model: LV mass index is modelled on log10 PTH with a restricted cubic
-spline (5 knots, at the 5th, 27.5th, 50th, 72.5th and 95th percentiles of
-log10 PTH in the echocardiograms with normal LV geometry), adjusted for the
-primary covariates, with patient-clustered standard errors. The same knots are
-used for all echocardiograms (Figure 4a) and for normal geometry only
-(Figure 4b). Departure from a straight line is tested with a Wald test of the
-non-linear spline terms.
+LV mass index on log10 PTH with a restricted cubic spline (5 knots at the 5th,
+27.5th, 50th, 72.5th and 95th percentiles of log10 PTH in echocardiograms with
+normal LV geometry), adjusted for the primary covariates, with patient-clustered
+standard errors. The same knots serve all echocardiograms and normal geometry
+only. Non-linearity is tested with a Wald test of the non-linear spline terms.
 
-From the Figure 4a model:
-  Table S4e      LV mass index at PTH 100, 150, 200 and 300 pg/mL compared
-                 with 65 pg/mL (300 pg/mL lies beyond the last knot, where the
-                 spline is a straight line)
-  Figure S2b     the same comparison as a curve
-  PTH threshold  the PTH concentration above which the 95% CI of the slope
-                 excludes zero (descriptive)
+From the all-echocardiogram model:
+  Table 10C      LV mass index at PTH 100, 150, 200 and 300 pg/mL against
+                 65 pg/mL (300 pg/mL lies beyond the last knot)
+  PTH threshold  the PTH above which the 95% CI of the slope excludes zero
 
-Figure 4e: echocardiograms grouped by PTH relative to the upper reference
-limit of the assay (68.3 pg/mL): up to 1, >1 to 2, >2 to 4 and >4 times the
-limit; each group compared with the first, adjusted for the primary
-covariates.
+PTH groups relative to the assay's upper reference limit (68.3 pg/mL): up to 1,
+>1 to 2, >2 to 4 and >4 times the limit, each compared with the first,
+adjusted for the primary covariates.
 
-The script stops if a P value or estimate differs from the reported value.
+Stops if a P value or estimate differs from the REPORTED_ values.
 
-Writes:
-  outputs/05_spline_knots.csv          knots (Supplementary Methods S4)
-  outputs/05_nonlinearity_tests.csv    P for non-linearity (Figure 4a, b)
-  outputs/05_figure4ab_curves.csv      adjusted LV mass index across PTH (Figure 4a, b)
-  outputs/05_figure4ab_strips.csv      number of echocardiograms across PTH (Figure 4a, b)
-  outputs/05_spline_contrasts.csv      Table S4e
-  outputs/05_spline_curve.csv          curve for Supplementary Figure S2b
-  outputs/05_pth_histogram.csv         number of echocardiograms across PTH (Figure S2b)
-  outputs/05_pth_uln_categories.csv    Figure 4e
-  and Table S4e and Figure 4e unrounded in outputs/unrounded/.
+Writes outputs/05_spline_knots.csv, 05_nonlinearity_tests.csv,
+05_figure4ab_curves.csv, 05_figure4ab_strips.csv, 05_spline_contrasts.csv
+(Table 10C), 05_spline_curve.csv, 05_pth_histogram.csv and
+05_pth_uln_categories.csv, with Table 10C and the upper-limit groups unrounded
+in outputs/unrounded/.
 """
 
 from pathlib import Path
@@ -53,7 +41,7 @@ CONTRAST_PTH = [100, 150, 200, 300]
 ULN_GROUPS = [("Up to 1x", 0.0, 1.0), ("1-2x", 1.0, 2.0), ("2-4x", 2.0, 4.0), ("Above 4x", 4.0, np.inf)]
 REPORTED_ULN = {"1-2x": (-0.18, -4.26, 3.9), "2-4x": (3.87, -0.98, 8.72),   # vs up to 1x, g/m2
                  "Above 4x": (15.65, 7.29, 24.02)}
-REPORTED_NONLINEARITY = (0.032, 0.158)               # Figure 4a, Figure 4b (P rounded to 3 decimals)
+REPORTED_NONLINEARITY = (0.032, 0.158)               # all echocardiograms, normal geometry (P to 3 decimals)
 REPORTED_S4E = {100: (-0.14, -3.44, 3.16),
                  150: (1.35, -3.49, 6.18),
                  200: (5.15, 0.14, 10.15),
@@ -83,8 +71,7 @@ def rcs_derivative(x, knots):
 
 
 def cluster_fit(X, y, groups):
-    """Linear regression with patient-clustered standard errors (the same
-    calculation as prep.cluster_ols, with the design matrix given directly)."""
+    """Patient-clustered OLS on a given design matrix, as in prep.cluster_ols."""
     n, k = X.shape
     beta = np.linalg.lstsq(X, y, rcond=None)[0]
     residual = y - X @ beta
@@ -100,8 +87,7 @@ def cluster_fit(X, y, groups):
 
 
 def fit_spline(frame, knots):
-    """Fit the spline model; return the coefficients, their covariance, the
-    positions of the PTH terms and the P value for non-linearity."""
+    """Fit the spline model; return coefficients, covariance, PTH term indices and the non-linearity P."""
     covariates = frame[prep.PRIMARY_COVS].to_numpy(float)
     X = np.column_stack([np.ones(len(frame)), covariates, frame["logPTH"].to_numpy(float),
                          rcs_basis(frame["logPTH"], knots)])
@@ -116,8 +102,7 @@ def fit_spline(frame, knots):
 
 
 def uln_categories(d):
-    """Figure 4e: LV mass index by PTH relative to the upper reference limit,
-    each group compared with PTH up to the limit."""
+    """LV mass index by PTH relative to the upper reference limit, each group against the first."""
     d = d.copy()
     ratio = d["PTH"] / prep.PTH_UPPER_REFERENCE
     d["group"] = pd.Series(pd.NA, index=d.index, dtype="object")
@@ -157,20 +142,18 @@ def main():
     _, qc = prep.echo_qc(df)
     d = qc.dropna(subset=["LVMI", "logPTH"] + prep.PRIMARY_COVS).reset_index(drop=True)
     normal = d[d["geometry"] == "Normal geometry"].reset_index(drop=True)
-    # Knots: percentiles of log10 PTH in the normal-geometry echocardiograms.
     figure4_knots = np.quantile(normal["logPTH"], KNOT_QUANTILES)
     OUT.mkdir(exist_ok=True)
     pd.DataFrame({"percentile": [round(100 * q, 1) for q in KNOT_QUANTILES],
                   "log10_pth": figure4_knots.round(6),
                   "pth_pg_ml": (10 ** figure4_knots).round(3)}).to_csv(
-        OUT / "05_spline_knots.csv", index=False)   # knots quoted in Supplementary Methods S4
+        OUT / "05_spline_knots.csv", index=False)
     _, _, _, p_all = fit_spline(d, figure4_knots)
     _, _, _, p_normal = fit_spline(normal, figure4_knots)
     assert (round(p_all, 3), round(p_normal, 3)) == REPORTED_NONLINEARITY, (p_all, p_normal)
 
-    # Figure 4a, b: adjusted LV mass index (covariates at their means) from the
-    # 1st to the 99th percentile of PTH, and the number of echocardiograms
-    # across PTH, drawn below the curve.
+    # Adjusted LV mass index (covariates at their means) from the 1st to the
+    # 99th PTH percentile, and echocardiogram counts across PTH.
     curves, strips = [], []
     for panel, frame in (("4a", d), ("4b", normal)):
         b4, V4, e4, _ = fit_spline(frame, figure4_knots)
@@ -189,7 +172,7 @@ def main():
         strips.append(pd.DataFrame({"figure": panel, "log10_pth_left": edges[:-1].round(5),
                                     "log10_pth_right": edges[1:].round(5), "count": counts}))
 
-    # Table S4e and Supplementary Figure S2b use the Figure 4a model.
+    # Table 10C and the curve use the all-echocardiogram model.
     knots = figure4_knots
     beta, V, exposure, _ = fit_spline(d, knots)
     tests = pd.DataFrame([
@@ -205,7 +188,7 @@ def main():
         row[exposure[1:]] = rcs_basis(log_pth, knots)[0]
         return row
 
-    # Table S4e: each PTH concentration against 65 pg/mL.
+    # Table 10C
     reference = exposure_row(np.log10(REFERENCE_PTH))
     pth = 10 ** d["logPTH"]
     rows, raw = [], []
@@ -227,7 +210,7 @@ def main():
                            reported, atol=0.006), (rows[-1], reported)
     contrasts, contrasts_raw = pd.DataFrame(rows), pd.DataFrame(raw)
 
-    # PTH concentration above which the 95% CI of the slope excludes zero.
+    # PTH above which the 95% CI of the slope excludes zero.
     grid = np.linspace(knots[0], knots[-1], 200)
     D = np.zeros((len(grid), len(beta)))
     D[:, exposure[0]] = 1.0
@@ -239,7 +222,7 @@ def main():
     contrasts["slope_ci_excludes_zero_above_pg_ml"] = round(onset)
     contrasts_raw["slope_ci_excludes_zero_above_pg_ml"] = onset
 
-    # Supplementary Figure S2b: difference from PTH 65 pg/mL across PTH.
+    # Difference from PTH 65 pg/mL across PTH.
     x = np.linspace(np.log10(REFERENCE_PTH * 0.6),
                     max(knots[-1], np.log10(max(CONTRAST_PTH))) + 0.02, 160)
     C = np.array([exposure_row(v) - reference for v in x])
@@ -255,7 +238,6 @@ def main():
 
     uln, uln_raw = uln_categories(d)
 
-    # Write the tables.
     OUT.mkdir(exist_ok=True)
     uln.to_csv(OUT / "05_pth_uln_categories.csv", index=False)
     (OUT / "unrounded").mkdir(exist_ok=True)
@@ -270,9 +252,9 @@ def main():
     pd.concat(strips).to_csv(OUT / "05_figure4ab_strips.csv", index=False)
     print(tests.to_string(index=False), "\n")
     print(contrasts.to_string(index=False))
-    print("\nKnots, Figure 4a-b, Table S4e and Supplementary Figure S2b (pg/mL):",
+    print("\nKnots of the spline model (pg/mL):",
           [round(float(10 ** k), 1) for k in figure4_knots])
-    print("Nonlinearity tests and Table S4e reproduced.")
+    print("Nonlinearity tests and Table 10C reproduced.")
 
 
 if __name__ == "__main__":

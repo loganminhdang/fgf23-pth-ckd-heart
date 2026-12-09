@@ -1,0 +1,85 @@
+Set	Track	Experiment	Files used	File accessions
+Human locus tracks (adult left ventricle)	DNase left ventricle		5	ENCFF414OIM,ENCFF099PUP,ENCFF417JSF,ENCFF122VLP,ENCFF867HAD
+Human locus tracks (adult left ventricle)	ATAC left ventricle		5	ENCFF064EGN,ENCFF455AFI,ENCFF073QRI,ENCFF123MWP,ENCFF755IKT
+Human locus tracks (adult left ventricle)	H3K4me3 left ventricle		5	ENCFF650RZI,ENCFF957ZQP,ENCFF437ULF,ENCFF557LUR,ENCFF635VMQ
+Human locus tracks (adult left ventricle)	H3K27ac left ventricle		5	ENCFF178APV,ENCFF614TON,ENCFF998ZHI,ENCFF805SCK,ENCFF604NBT
+Human locus tracks (adult left ventricle)	H3K4me1 left ventricle		5	ENCFF128JOE,ENCFF474CRY,ENCFF138KSO,ENCFF003AUO,ENCFF293ZIN
+Human locus tracks (adult left ventricle)	H3K27me3 left ventricle		5	ENCFF102DRR,ENCFF063FBG,ENCFF537WBG,ENCFF313OQB,ENCFF813FYO
+Human locus tracks (adult left ventricle)	CTCF left ventricle		5	ENCFF897ZAW,ENCFF656SAE,ENCFF501MDH,ENCFF869DFH,ENCFF134JCP
+Human lineage tracks	H3K27ac pluripotent (H1)	ENCSR880SUY	2	ENCFF103PND,ENCFF390JIZ
+Human lineage tracks	H3K27ac cardiomyocyte, in vitro	ENCSR000NPF	2	ENCFF210RZO,ENCFF910OED
+Human lineage tracks	H3K27ac skeletal myoblast	ENCSR000ANF	2	ENCFF323TRL,ENCFF446DQZ
+Human lineage tracks	H3K27ac skeletal myotube	ENCSR000ANV	2	ENCFF989KGT,ENCFF505UBN
+Human lineage tracks	H3K27ac left ventricle, adult	five experiments; same files as the H3K27ac left ventricle track above	5	ENCFF178APV,ENCFF614TON,ENCFF998ZHI,ENCFF805SCK,ENCFF604NBT
+Mouse lineage tracks	H3K27ac heart, e14.5	ENCSR360ANE	2	ENCFF481VBT,ENCFF438IHD
+Mouse lineage tracks	H3K27ac heart, adult	ENCSR000CDF	2	ENCFF396BNO,ENCFF695XTW
+Mouse lineage tracks	H3K27ac limb, e15.5	ENCSR988BRP	2	ENCFF618UGU,ENCFF419NBF
+Mouse lineage tracks	H3K27ac gastrocnemius, adult	ENCSR714ZJT	1	ENCFF090CNR
+Mouse lineage tracks	H3K4me1 heart, e14.5	ENCSR080GQM	2	ENCFF396FJG,ENCFF014THK
+Mouse lineage tracks	H3K4me1 heart, adult	ENCSR000CAE	2	ENCFF419SWA,ENCFF590RTF
+Mouse lineage tracks	H3K4me1 limb, e15.5	ENCSR810EOA	2	ENCFF067OLJ,ENCFF177QCR
+Human WGBS bedMethyl	pluripotent  Homo sapiens H1	ENCSR617FKV	1	ENCFF275KED
+Human WGBS bedMethyl	mesoderm  Homo sapiens mesodermal cell originated from HUES64	ENCSR200KWM	1	ENCFF479GUO
+Human WGBS bedMethyl	mesoderm  Homo sapiens mesodermal cell originated from HUES64	ENCSR592UML	1	ENCFF397KTQ
+Human WGBS bedMethyl	heart, embryonic  Homo sapiens heart tissue embryo (101 days)	ENCSR699ETV	1	ENCFF046SSH
+Human WGBS bedMethyl	left ventricle  Homo sapiens heart left ventricle tissue female adult (53 years)	ENCSR766GKN	1	ENCFF928RKN
+Human WGBS bedMethyl	left ventricle  Homo sapiens heart left ventricle tissue female adult (51 years)	ENCSR307KDA	1	ENCFF571OZJ
+Human WGBS bedMethyl	left ventricle  Homo sapiens heart left ventricle tissue male adult (34 years)	ENCSR579AXB	1	ENCFF814BOO
+Human WGBS bedMethyl	left ventricle  Homo sapiens heart left ventricle tissue male child (3 years)	ENCSR012TGL	1	ENCFF990ELO
+Human WGBS bedMethyl	skeletal myoblast  Homo sapiens skeletal muscle myoblast	ENCSR328TBS	1	ENCFF666PDE
+Mouse WGBS bedMethyl	heart  Mus musculus strain B6NCrl heart tissue adult (2 months)	ENCSR899RXH	1	ENCFF322GLW
+Mouse WGBS bedMethyl	heart  Mus musculus strain B6NCrl heart tissue embryo (10.5 days)	ENCSR835OJU	1	ENCFF164QSW
+Mouse WGBS bedMethyl	heart  Mus musculus strain B6NCrl heart tissue embryo (13.5 days)	ENCSR149GUT	1	ENCFF209ADF
+Mouse WGBS bedMethyl	heart  Mus musculus strain B6NCrl heart tissue embryo (12.5 days)	ENCSR258MDR	1	ENCFF282VJI
+Mouse WGBS bedMethyl	heart  Mus musculus strain B6NCrl heart tissue embryo (15.5 days)	ENCSR265OMO	1	ENCFF893EKN
+Mouse WGBS bedMethyl	heart  Mus musculus strain B6NTac;B6NCrl/Lap heart tissue embryo (14.5 days)	ENCSR641SDF	1	ENCFF894PCV
+Mouse WGBS bedMethyl	heart  Mus musculus strain B6NCrl heart tissue embryo (11.5 days)	ENCSR633CON	1	ENCFF564FNE
+Mouse WGBS bedMethyl	limb  Mus musculus strain B6NCrl limb tissue embryo (10.5 days)	ENCSR377CZO	1	ENCFF213NIW
+Mouse WGBS bedMethyl	limb  Mus musculus strain B6NCrl limb tissue embryo (13.5 days)	ENCSR700FCF	1	ENCFF105YXX
+Mouse WGBS bedMethyl	limb  Mus musculus strain B6NCrl limb tissue embryo (12.5 days)	ENCSR254OTS	1	ENCFF528TOR
+Mouse WGBS bedMethyl	limb  Mus musculus strain B6NCrl limb tissue embryo (15.5 days)	ENCSR695BII	1	ENCFF997AMR
+Mouse WGBS bedMethyl	limb  Mus musculus strain B6NTac;B6NCrl/Lap limb tissue embryo (14.5 days)	ENCSR099RYD	1	ENCFF555LCJ
+Mouse WGBS bedMethyl	limb  Mus musculus strain B6NCrl limb tissue embryo (11.5 days)	ENCSR916GKL	1	ENCFF904CVH
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  right cardiac atrium	ENCSR168PIR	2	ENCFF380AFI,ENCFF816JVH
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  right cardiac atrium	ENCSR173VDQ	2	ENCFF353CRW,ENCFF462PKV
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  heart left ventricle	ENCSR210LEF	2	ENCFF234FOB,ENCFF697BER
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  heart right ventricle	ENCSR297CCU	2	ENCFF323LIN,ENCFF854PKR
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  heart left ventricle	ENCSR324EJR	2	ENCFF414RNO,ENCFF801GHL
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  heart left ventricle	ENCSR348KEP	2	ENCFF361ZWP,ENCFF401FUW
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  left ventricle myocardium inferior	ENCSR352EGR	2	ENCFF364FQI,ENCFF956VCL
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  heart right ventricle	ENCSR374OJL	2	ENCFF819BXY,ENCFF948CMB
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  heart left ventricle	ENCSR385MKW	2	ENCFF259CQI,ENCFF711RQW
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  left cardiac atrium	ENCSR434MBR	2	ENCFF457PXA,ENCFF782SPQ
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  heart right ventricle	ENCSR462CIE	2	ENCFF161XWK,ENCFF719QNI
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  Right ventricle myocardium superior	ENCSR476RFQ	2	ENCFF498DVH,ENCFF886OAS
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  heart left ventricle	ENCSR498AFT	2	ENCFF680SIJ,ENCFF702BOL
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  right cardiac atrium	ENCSR503LWK	1	ENCFF694MLI
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  heart left ventricle	ENCSR518LPK	2	ENCFF708DPZ,ENCFF944ZUD
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  heart left ventricle	ENCSR529BKV	2	ENCFF152UME,ENCFF258XXA
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  heart right ventricle	ENCSR530DID	2	ENCFF133ZXZ,ENCFF297DJA
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  cardiac septum	ENCSR556QHB	2	ENCFF023NBW,ENCFF196RRU
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  heart right ventricle	ENCSR591SNM	2	ENCFF803NGZ,ENCFF983XCP
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  heart right ventricle	ENCSR771MVF	2	ENCFF479WWV,ENCFF561FLE
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  heart right ventricle	ENCSR812PIJ	2	ENCFF467FHU,ENCFF769WEB
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  heart right ventricle	ENCSR908NSV	1	ENCFF970OOX
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  Right ventricle myocardium inferior	ENCSR921BHU	2	ENCFF792PIL,ENCFF825SQQ
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  heart right ventricle	ENCSR941KKW	2	ENCFF140RSR,ENCFF899OOL
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  heart left ventricle	ENCSR942NSE	2	ENCFF897RMP,ENCFF985BTD
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  heart left ventricle	ENCSR967VFA	2	ENCFF341ZTN,ENCFF411SMS
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  right cardiac atrium	ENCSR994DPD	2	ENCFF216AMW,ENCFF331OTL
+Human heart Hi-C loops (intact Hi-C, GRCh38)	intact Hi-C  heart left ventricle	ENCSR998LLZ	2	ENCFF624IRE,ENCFF679AGG
+Human developmental RNA-seq (gene quantifications, GRCh38)	pluripotent  Homo sapiens H1	ENCSR670WQY	1	ENCFF667AIY
+Human developmental RNA-seq (gene quantifications, GRCh38)	pluripotent  Homo sapiens H9	ENCSR712BRU	1	ENCFF216CFE
+Human developmental RNA-seq (gene quantifications, GRCh38)	pluripotent  Homo sapiens H1	ENCSR712GOC	1	ENCFF395XDK
+Human developmental RNA-seq (gene quantifications, GRCh38)	pluripotent  Homo sapiens H1	ENCSR895ZTB	1	ENCFF910OBU
+Human developmental RNA-seq (gene quantifications, GRCh38)	mesoderm  Homo sapiens mesodermal cell originated from HUES64	ENCSR433GXV	1	ENCFF749RUQ
+Human developmental RNA-seq (gene quantifications, GRCh38)	mesoderm  Homo sapiens mesodermal cell originated from HUES64	ENCSR500UOD	1	ENCFF553EAV
+Human developmental RNA-seq (gene quantifications, GRCh38)	heart, embryonic  Homo sapiens heart tissue female embryo (19 weeks) and female embryo (28 weeks)	ENCSR000AEZ	1	ENCFF803YED
+Human developmental RNA-seq (gene quantifications, GRCh38)	heart, embryonic  Homo sapiens heart tissue male embryo (120 days)	ENCSR047LLJ	1	ENCFF496OSH
+Human developmental RNA-seq (gene quantifications, GRCh38)	heart, embryonic  Homo sapiens heart tissue female embryo (91 days)	ENCSR863BUL	1	ENCFF089NNQ
+Human developmental RNA-seq (gene quantifications, GRCh38)	left ventricle  Homo sapiens heart left ventricle tissue male adult (43 years)	ENCSR570DQR	1	ENCFF269SPH
+Human developmental RNA-seq (gene quantifications, GRCh38)	left ventricle  Homo sapiens heart left ventricle tissue female adult (56 years)	ENCSR790BBE	1	ENCFF092YVT
+Human developmental RNA-seq (gene quantifications, GRCh38)	left ventricle  Homo sapiens heart left ventricle tissue male adult (54 years)	ENCSR882RCG	1	ENCFF789UOH
+Human developmental RNA-seq (gene quantifications, GRCh38)	skeletal myoblast  Homo sapiens skeletal muscle myoblast	ENCSR000COY	1	ENCFF354AZS
+Human developmental RNA-seq (gene quantifications, GRCh38)	skeletal myoblast  Homo sapiens skeletal muscle myoblast	ENCSR000CWN	1	ENCFF247SWB
+Human developmental RNA-seq (gene quantifications, GRCh38)	skeletal myoblast  Homo sapiens skeletal muscle myoblast	ENCSR444WHQ	1	ENCFF803CZZ

@@ -1,33 +1,30 @@
 #!/usr/bin/env python3
-"""Detection tables from the cache (Supplementary Table S5, Figure 5,
-Supplementary Figure S3, and the single-nucleus values in the text).
+"""Detection tables from the cache (Supplementary Table 1A and the single-nucleus values in the text).
 
     python3 03_analyse.py data/heartmap_cache --outdir outputs/single_cell/tables
 
-Detection frequency: percentage of nuclei in a group with any transcript of
-the gene (non-zero value). Mean expression: mean value over all nuclei in the
-group. All tables use the atlas's main expression matrix (X). When the
-CellBender-corrected counts are also cached, detection in the two matrices is
-compared (matrix_concordance.csv).
+Detection is the percentage of nuclei in a group with a non-zero value for the
+gene; mean expression is the mean over all nuclei in the group. Tables use the
+main expression matrix (X); if the CellBender-corrected counts are also cached,
+detection in the two matrices is compared (matrix_concordance.csv).
 
 Tables written:
-  table_s5.csv                     detection and mean expression by cell type (Table S5),
-                                   four decimal places
-  table_s5_printed.csv             Table S5 as printed in the Supplementary Information
-                                   (nuclei labelled "cell" omitted; detection to three and
-                                   mean expression to four decimal places, rounded from
-                                   the unrounded values)
-  by_celltype.csv                  the same in long format (Figure 5a)
-  vcm_by_study_chemistry.csv       ventricular cardiomyocytes, by study and library chemistry (Figure 5b)
-  vcm_chaffin_by_disease.csv       ventricular cardiomyocytes in Chaffin et al., by disease state (Figure 5c)
+  table_s5.csv                     detection and mean expression by cell type
+                                   (Table 1A), four decimal places
+  table_s5_printed.csv             Table 1A as printed (nuclei labelled "cell"
+                                   omitted; detection to three and mean expression
+                                   to four decimal places)
+  by_celltype.csv                  the same in long format
+  vcm_by_study_chemistry.csv       ventricular cardiomyocytes, by study and library chemistry
+  vcm_chaffin_by_disease.csv       ventricular cardiomyocytes in Chaffin et al., by disease state
   by_study.csv, by_chemistry.csv,
-  by_region.csv, by_disease.csv    all nuclei, by stratum (Figure S3a-d)
+  by_region.csv, by_disease.csv    all nuclei, by stratum
   donor_support.csv                percentage of donors with any detection, by cell type
   matrix_concordance.csv           detection in each cached matrix
-  atlas_summary.csv                for each cached obs column, the number of distinct values
-                                   and of nuclei with and without a value
-  text_values.csv                  the single-nucleus values reported in the main text and
-                                   the Figure 5 legend, unrounded (checked by 04_check_table_s5.py)
+  atlas_summary.csv                per cached obs column, distinct values and nuclei
+                                   with and without a value
+  text_values.csv                  the single-nucleus values reported in the main
+                                   text, unrounded (checked by 04_check_table_s5.py)
 
 Other groupings: --by column [column ...], optionally with --subset column=value.
 """
@@ -45,7 +42,6 @@ UNRESOLVED = "cell"     # atlas label of nuclei without a resolved cell type
 
 
 def wide(long, key, genes, decimals=4):
-    """One row per group with detection and mean expression for each gene."""
     out = None
     for g in genes:
         part = (long[long["gene"] == g][[key, "detection_pct", "mean_expr"]]
@@ -55,15 +51,12 @@ def wide(long, key, genes, decimals=4):
 
 
 def detection_pivot(long, index, genes):
-    """Detection (%) with one row per group and one column per gene."""
     table = long.pivot_table(index=index, columns="gene", values="detection_pct", observed=True)
     return table[[g for g in genes if g in table.columns]]
 
 
 def printed_table_s5(by_cell_type, genes):
-    """Table S5 in the layout of the Supplementary Information, formatted from
-    the unrounded values: detection (%) to three and mean expression to four
-    decimal places; nuclei without a resolved cell type are omitted."""
+    """Table 1A as printed: detection (%) to three and mean expression to four decimals; unresolved nuclei omitted."""
     t = wide(by_cell_type, io.CELL_TYPE, genes, decimals=None)
     t = t[t[io.CELL_TYPE].astype(str) != UNRESOLVED].sort_values(io.CELL_TYPE)
     out = pd.DataFrame({"Cell type": [c[:1].upper() + c[1:] for c in t[io.CELL_TYPE].astype(str)]})
@@ -75,7 +68,6 @@ def printed_table_s5(by_cell_type, genes):
 
 
 def atlas_summary(meta, n_nuclei):
-    """Distinct values and nuclei with and without a value, per cached obs column."""
     rows = []
     for column in meta.columns:
         present = int(meta[column].notna().sum())
@@ -85,7 +77,7 @@ def atlas_summary(meta, n_nuclei):
 
 
 def text_values(meta, n_nuclei, by_cell_type, chaffin_by_disease):
-    """Values reported in the main text and the Figure 5 legend, unrounded."""
+    """Values reported in the main text, unrounded."""
     rows = []
 
     def add(item, value, description, source):
@@ -145,7 +137,6 @@ def main():
     genes = [g for g in io.GENES if g in cached_genes]
     print(f"{len(meta):,} nuclei; matrix {args.matrix}", file=sys.stderr)
 
-    # Custom grouping.
     if args.by:
         long = io.summarise(meta, values, genes, args.by)
         tag = "_".join(args.by + [re.sub(r"\W+", "-", s) for s in args.subset])
@@ -153,12 +144,11 @@ def main():
         print(detection_pivot(long, args.by, genes).round(4).to_string())
         return
 
-    # Structure of the cached metadata (of the subset, if --subset is given).
+    # Structure of the cached metadata (of the subset, if given).
     summary = atlas_summary(meta, len(meta))
     summary.to_csv(os.path.join(out, "atlas_summary.csv"), index=False)
     print("Cached obs columns\n" + summary.to_string(index=False) + "\n")
 
-    # Concordance of detection between matrices.
     if len(matrices) > 1:
         rows = [{"gene": g, **{name: 100 * (vals[g] > 0).mean()
                                for name, (_, vals) in matrices.items()}} for g in genes]
@@ -166,7 +156,7 @@ def main():
         concordance.to_csv(os.path.join(out, "matrix_concordance.csv"), index=False)
         print("Detection (%) by matrix\n" + concordance.to_string(index=False) + "\n")
 
-    # Table S5 and Figure 5a.
+    # Table 1A
     by_cell_type = io.summarise(meta, values, genes, [io.CELL_TYPE])
     by_cell_type.rename(columns={io.CELL_TYPE: "cell_type"}).to_csv(
         os.path.join(out, "by_celltype.csv"), index=False)
@@ -177,7 +167,7 @@ def main():
     print("Detection (%) by cell type\n"
           + detection_pivot(by_cell_type, io.CELL_TYPE, genes).round(4).to_string() + "\n")
 
-    # Figure 5b and 5c: ventricular cardiomyocytes.
+    # Ventricular cardiomyocytes.
     vcm = (meta[io.CELL_TYPE].astype(str) == io.VENTRICULAR_CM).to_numpy()
     vcm_meta = meta[vcm].reset_index(drop=True)
     vcm_values = {g: v[vcm] for g, v in values.items()}
@@ -191,7 +181,7 @@ def main():
     print(f"Ventricular cardiomyocytes, Chaffin et al. ({int(chaffin.sum()):,} nuclei), detection (%)\n"
           + detection_pivot(chaffin_by_disease, io.DISEASE, genes).round(4).to_string() + "\n")
 
-    # Figure S3: all nuclei by stratum.
+    # All nuclei by stratum.
     for column, name in [(io.STUDY, "by_study"), (io.CHEMISTRY, "by_chemistry"),
                          (io.REGION, "by_region"), (io.DISEASE, "by_disease")]:
         io.summarise(meta, values, genes, [column]).to_csv(
@@ -207,7 +197,6 @@ def main():
     support["donor_pct"] = (100 * support["donors_detecting"] / support["donors_total"]).round(1)
     support.to_csv(os.path.join(out, "donor_support.csv"), index=False)
 
-    # Values reported in the text.
     text = text_values(meta, len(meta), by_cell_type, chaffin_by_disease)
     text.to_csv(os.path.join(out, "text_values.csv"), index=False)
     print("Values reported in the text (unrounded)\n"

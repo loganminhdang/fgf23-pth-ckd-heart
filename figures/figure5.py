@@ -1,20 +1,17 @@
-"""Figure 5: FGF receptor and Klotho transcripts in the human heart atlas.
+"""Dot plots of FGF receptor and Klotho transcripts in the human heart atlas (Broad Institute Single Cell Portal, SCP3689).
 
-Drawn from the tables written by single_cell/03_analyse.py
-(outputs/single_cell/tables, or a folder given as the first argument). Dot
-size is the percentage of nuclei in which the transcript was detected; colour
-is mean expression, on one scale per panel.
-  a  Each gene by cardiac cell type (by_celltype.csv). Nuclei without an
-     assigned cell type (atlas label "cell") are not shown.
-  b  FGFR1, FGFR4 and FGF23 in ventricular cardiomyocytes by library chemistry,
-     all studies pooled, then each study that used two chemistries
-     (vcm_by_study_chemistry.csv).
-  c  Ventricular cardiomyocytes in one study (Chaffin et al.) by disease state
-     (vcm_chaffin_by_disease.csv).
+Reads the tables written by single_cell/03_analyse.py (outputs/single_cell/tables,
+or a folder given as the first argument). Dot size is the percentage of nuclei
+with the transcript detected; colour is mean expression, one scale per panel.
+  panel_a  Each gene by cardiac cell type (by_celltype.csv); nuclei without a
+           cell type (atlas label "cell") are omitted.
+  panel_b  FGFR1, FGFR4 and FGF23 in ventricular cardiomyocytes by library
+           chemistry, all studies pooled, then each study that used two
+           chemistries (vcm_by_study_chemistry.csv).
+  panel_c  Ventricular cardiomyocytes in one study (Chaffin et al.) by disease
+           state (vcm_chaffin_by_disease.csv).
 
-The atlas is public (Broad Institute Single Cell Portal, SCP3689), so the
-values drawn can be obtained from it directly. Written to
-outputs/figures/submission/ as TIFF (500 dpi), PNG, PDF and SVG.
+Writes TIFF (500 dpi), PNG, PDF and SVG to outputs/figures/submission/.
 """
 
 import sys
@@ -61,19 +58,16 @@ def mm_axes(fig, size, left, top, width, height):
 
 
 def letter(fig, figsize, label, x, baseline, fontsize=FS_LETTER):
-    """Bold panel letter, its baseline at x, baseline (mm from the top left)."""
     fig.text(x / figsize[0], 1 - baseline / figsize[1], label, fontsize=fontsize,
              fontweight="bold", va="baseline", ha="left", color="black")
 
 
 def title(fig, text, centre, baseline):
-    """Panel title, centred at centre mm, baseline at baseline mm from the top."""
     fig.text(centre / SIZE[0], 1 - baseline / SIZE[1], text, fontsize=FS_TITLE,
              color=TITLE_COLOUR, ha="center", va="baseline")
 
 
 def write(fig, name):
-    """Save SVG, PDF, PNG and TIFF (500 dpi) to outputs/figures/submission/."""
     DEST.mkdir(parents=True, exist_ok=True)
     for extension in ("svg", "pdf"):
         fig.savefig(DEST / f"{name}.{extension}")
@@ -85,7 +79,6 @@ def write(fig, name):
 
 
 def frame(ax, genes, groups, fontsize):
-    """Gene names along x, groups along y, light grid."""
     ax.set_xticks(range(len(genes)))
     ax.set_xticklabels(genes, rotation=45, ha="right", fontsize=fontsize, color=INK)
     ax.set_yticks(range(len(groups)))
@@ -101,7 +94,6 @@ def frame(ax, genes, groups, fontsize):
 
 
 def colourbar(fig, cax, norm, cmap, ticksize, ticklength=1.4, tickpad=1.8):
-    """Colour scale for mean expression."""
     bar = fig.colorbar(ScalarMappable(norm=norm, cmap=cmap), cax=cax)
     bar.set_label("Mean expression", fontsize=FS_TINY, labelpad=2.5)
     bar.outline.set_linewidth(0.35)
@@ -123,7 +115,6 @@ def size_key(fig, ax, values, area, anchor, ncol, fontsize, **kw):
 # --------------------------------------------------------------------------- panels
 
 def panel_a(fig, tables):
-    """Dot plot: genes by cardiac cell type, ventricular then atrial cells first."""
     t = pd.read_csv(tables / "by_celltype.csv")
     t = t[t["gene"].isin(GENES) & (t["cell_type"] != "cell")]
     wide = {v: t.pivot(index="cell_type", columns="gene", values=v)
@@ -147,13 +138,11 @@ def panel_a(fig, tables):
 
 
 def panel_b(fig, tables):
-    """Dot plot: ventricular cardiomyocytes by library chemistry."""
     t = pd.read_csv(tables / "vcm_by_study_chemistry.csv")
     t = t[t["gene"].isin(GENES_B)].copy()
     t["sum_expr"] = t["mean_expr"] * t["n_nuclei"]
 
     def pool(frame_, keys):
-        """Combine groups: total nuclei, nuclei detected and mean expression."""
         g = frame_.groupby(keys, as_index=False)[["n_nuclei", "n_detected", "sum_expr"]].sum()
         g["detection_pct"] = 100.0 * g["n_detected"] / g["n_nuclei"]
         g["mean_expr"] = g["sum_expr"] / g["n_nuclei"]
@@ -191,7 +180,6 @@ def panel_b(fig, tables):
 
 
 def panel_c(fig, tables):
-    """Dot plot: ventricular cardiomyocytes in Chaffin et al. by disease state."""
     t = pd.read_csv(tables / "vcm_chaffin_by_disease.csv")
     t["disease"] = t[DISEASE].str.lower().str.strip().map(DISEASES)
     t = t.dropna(subset=["disease"])

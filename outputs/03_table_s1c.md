@@ -17,4 +17,4 @@
 | Septal thickness, diastole (mm) | 8.7 (199)   | —           | 8.8 (169)   | —           | 8.8 (155)   |
 | LV diameter, diastole (mm)      | 45.4 (199)  | —           | 45.1 (169)  | —           | 45.1 (155)  |
 
-(c) Values are median (n) except LV measures, mean (n). Echocardiography was scheduled at visits 1, 3 and 5 only (—). LV measures are from the 523 echocardiograms passing prespecified quality control. Assay batches contributing to each visit are shown in Supplementary Figure S1.
+(c) Values are median (n) except LV measures, mean (n). Echocardiography was scheduled at visits 1, 3 and 5 only (—). LV measures are from the 523 echocardiograms passing prespecified quality control. Assay batches contributing to each visit are shown in Supplementary Fig. 5A.

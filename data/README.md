@@ -1,9 +1,8 @@
 # Data dictionary
 
-The study data are not public. The pseudonymized dataset is available from the
-corresponding author on reasonable request (see the Data Sharing Statement of
-the manuscript). To run the analyses, place the three files below in this
-folder. Participants are identified only by a study pseudonym.
+The study data are not public; the pseudonymized dataset is available from the
+corresponding author on reasonable request. To run the analyses, place the three
+files below in this folder.
 
 ## visits.csv
 

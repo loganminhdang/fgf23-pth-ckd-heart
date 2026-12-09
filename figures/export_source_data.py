@@ -1,10 +1,7 @@
-"""Copy the source data of Figures 1 to 4 and Supplementary Figures S1 and S2
-from outputs/ to figure_source_data/ (file names listed in
-figure_source_data/README.md).
+"""Copy the figure source data from outputs/ to figure_source_data/ (files listed in figure_source_data/README.md).
 
 Run after the analysis and figure scripts (run_all.sh does this). The files
-hold summary values only (counts, histograms, estimates, fitted curves), no
-participant-level data.
+hold summary values only, no participant-level data.
 """
 
 import shutil

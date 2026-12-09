@@ -1,16 +1,14 @@
-"""Supplementary Figure S3: FGFR4 and FGF23 detection across groups of the
-human heart atlas (all nuclei).
+"""FGFR4 and FGF23 detection across groups of the human heart atlas (all nuclei).
 
-Drawn from the tables written by single_cell/03_analyse.py
-(outputs/single_cell/tables, or a folder given as the first argument):
-  a  by_study.csv       contributing study
-  b  by_chemistry.csv   library chemistry
-  c  by_region.csv      cardiac region
-  d  by_disease.csv     disease state
-Each panel shows the percentage of nuclei with an FGFR4 transcript (circles)
-and, for comparison, an FGF23 transcript (squares; FGF23 is mainly made in
-bone), groups in alphabetical order from the bottom. Written to outputs/figures/submission/ as TIFF (500 dpi), PNG, PDF
-and SVG.
+Reads the tables written by single_cell/03_analyse.py (outputs/single_cell/tables,
+or a folder given as the first argument), one panel each:
+  by_study.csv       contributing study
+  by_chemistry.csv   library chemistry
+  by_region.csv      cardiac region
+  by_disease.csv     disease state
+Each panel shows the percentage of nuclei with an FGFR4 transcript (circles) and
+an FGF23 transcript (squares), groups in alphabetical order from the bottom.
+Writes TIFF (500 dpi), PNG, PDF and SVG to outputs/figures/submission/.
 """
 
 import sys
@@ -31,8 +29,7 @@ LABELS = {"FGFR4": "FGFR4", "FGF23": "FGF23 (negative reference)"}
 TICK_TEXT, AXIS, GRID = "#3A3A3C", "#6B6C6E", "#DBDCDD"
 FS_Y, FS_X, FS_XLAB, FS_TITLE, FS_LEGEND, FS_LETTER = 5.0, 5.8, 6.8, 8.0, 5.6, 12.0
 
-# file, title, axes (left, top, right, bottom in mm), title centre and baseline (mm), letter (mm),
-# x-axis tick spacing (% of nuclei)
+# file, title, axes box, title position, letter position (mm), x tick spacing
 PANELS = [
     ("by_study.csv", "By constituent study", (27.69, 14.43, 91.03, 40.30), (47.2, 11.75), ("a", 6.4, 10.25), 0.05),
     ("by_chemistry.csv", "By library chemistry", (117.45, 14.43, 180.75, 40.30), (144.5, 10.28), ("b", 102.15, 10.96), 0.05),
@@ -66,7 +63,7 @@ def panel(fig, table, title, box, title_at, letter_at, tick_step):
     ax.tick_params(axis="x", length=1.75, width=0.6, color=TICK_TEXT, pad=2.2,
                    labelsize=FS_X, labelcolor=TICK_TEXT)
     ax.set_xlabel("Nuclei detected (%)", fontsize=FS_XLAB, color=TICK_TEXT, labelpad=3.1)
-    ax.xaxis.label.set_x(0.5 - 1.3 / (right - left))     # as submitted, 1.3 mm left of centre
+    ax.xaxis.label.set_x(0.5 - 1.3 / (right - left))
     ax.grid(axis="x", color=GRID, lw=0.4)
     ax.set_axisbelow(True)
     for side in ("top", "right", "left"):

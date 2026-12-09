@@ -1,19 +1,19 @@
 #!/usr/bin/env bash
-# Runs all analyses and draws Figures 1-4 and Supplementary Figures S1-S2.
+# Runs all analyses of the clinical cohort and draws its figure panels.
 # Needs the study data files in data/ (not public; see data/README.md).
-# The single-nucleus analysis (Figure 5, Supplementary Figure S3, Table S5)
-# is run separately: bash single_cell/run_single_cell.sh
+# The single-nucleus atlas analysis is run separately: bash single_cell/run_single_cell.sh
+# FIGURE_MAP.md lists which script draws each panel.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")" && pwd)"
 
-# 1. Analyses: each script writes its tables to outputs/ and stops if a result
-#    differs from the value reported in the manuscript.
+# 1. Analyses: each script writes tables to outputs/ and stops if a result differs from the manuscript.
 cd "${ROOT}/code"
 for script in 01_primary_models.py 03_make_table_s1c.py \
               04_marker_comparison.py 05_spline_and_contrasts.py \
               06_diastolic_analyses.py 07_assay_batches_and_quantification.py \
               08_descriptives.py 09_pth_anatomy_and_robustness.py \
-              10_lv_mass_decomposition.py; do
+              10_lv_mass_decomposition.py 12_fgf23_assay_validity.py \
+              13_fgf23_measurement_error.py; do
     echo "=== ${script} ==="
     python3 "${script}"
 done

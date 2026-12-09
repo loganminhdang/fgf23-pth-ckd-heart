@@ -1,0 +1,22 @@
+donor	sex	age_range	HF_etiology	eGFR	LVEF_pct	LVEDD_cm	IVS_cm	PW_cm	height_cm	weight_kg	BSA_Mosteller_m2	LV_mass_g	hypertension	diabetes	LVMI_g_m2	RWT	LVH_threshold_g_m2	LVH	concentric	geometry
+DTX031	Male	60-69	Ischemic	102	18	5.5	0.9	0.9	167.6	63.1	1.71396	185.838	Yes	Yes	108.426	0.327273	115	False	False	normal geometry
+DTX065	Female	20-29	Ischemic	85	15	6.2	1.1	1.2	163	77	1.86719	313.263	Yes	Yes	167.773	0.387097	95	True	False	eccentric hypertrophy
+DTX081	Male	50-59	Ischemic	27	25	6	0.9	0.9	185.42	101	2.2808	215.715	Yes	Yes	94.5787	0.3	115	False	False	normal geometry
+DTX096	Male	60-69	Ischemic	40	29	6.3	1.1	0.9	185.4	124.3	2.53011	268.288	Yes	Yes	106.038	0.285714	115	False	False	normal geometry
+DTX114	Male	60-69	Ischemic	37	21	4.5	1.2	0.9	180	80.9	2.01122	163.981	No	Yes	81.533	0.4	115	False	False	normal geometry
+DTX027	Male	60-69	Ischemic	38	14	7.9			175.3	96.6	2.16884			No			115	False	False	no echo
+DTX077	Male	40-49	Ischemic	73	25	6.8	0.9	0.9	177.8	109.2	2.32234	268.191	Yes	No	115.483	0.264706	115	True	False	eccentric hypertrophy
+DTX087	Male	60-69	Ischemic	49	10	8.5	1	1.1	188	94.4	2.22031	480.573	Yes	No	216.444	0.258824	115	True	False	eccentric hypertrophy
+DTX091	Male	70-79	Ischemic	47	37	4.5	1.2	1.2	165.2	71.9	1.81643	198.103	Yes	No	109.062	0.533333	115	False	True	concentric remodelling
+DTX119	Male	30-39	Ischemic	107	25	5.9	1	1	185	119.5	2.4781	239.933	No	No	96.8215	0.338983	115	False	False	normal geometry
+DTX037	Male	60-69	Non-ischemic	118	11	6.5	0.8	1	178	98	2.20126	247.839	Yes	Yes	112.589	0.307692	115	False	False	normal geometry
+DTX088	Male	40-49	Non-ischemic	50	35	4.9	0.8	0.7	188	77	2.00527	120.82	No	Yes	60.2511	0.285714	115	False	False	normal geometry
+DTX093	Male	60-69	Non-ischemic	38	14	7.3	0.8	0.9	188	95.9	2.23788	283.466	Yes	Yes	126.667	0.246575	115	True	False	eccentric hypertrophy
+DTX105	Male	50-59	Non-ischemic	57	17	4.7			172.7	68.5	1.81276		Yes	Yes			115	False	False	no echo
+DTX017	Male	60-69	Non-ischemic	66	10	6.7	0.6	0.9	170	77	1.90686	209.103	No	No	109.659	0.268657	115	False	False	normal geometry
+DTX060	Male	60-69	Non-ischemic	42	22	7.4	0.7	0.8	190	83	2.09298	249.988	No	No	119.441	0.216216	115	True	False	eccentric hypertrophy
+DTX089	Female	60-69	Non-ischemic	60	21	6	0.5	0.6	162.6	66.5	1.73308	118.67	Yes	No	68.4732	0.2	95	False	False	normal geometry
+DTX078	Male	50-59	Ischemic	78	18	6	0.9	0.6	185	83	2.06525	171.888	No	Yes	83.2285	0.2	115	False	False	normal geometry
+DTX054	Female	20-29	Ischemic	69	27	5.5	0.9	0.9	167	106	2.21748	185.838	Yes	Yes	83.806	0.327273	95	False	False	normal geometry
+DTX026	Male	60-69	Ischemic	75	15	8.2			170.2	56.8	1.63871		No	No			115	False	False	no echo
+DTX023	Male	60-69	Ischemic	61	26	5.9			167.6	99.8	2.15551		No	No			115	False	False	no echo

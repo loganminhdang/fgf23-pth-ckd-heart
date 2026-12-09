@@ -1,42 +1,35 @@
 """PTH, wall and cavity dimensions, and robustness of the PTH association
-(Supplementary Tables S4a, S4b, S4d; Figure 4c; Supplementary Figure S2a).
+(Supplementary Table 10A).
 
-  S4a  log10 PTH against each wall and cavity dimension, all echocardiograms.
-  S4b  The same in echocardiograms with normal LV geometry.
-  S4d  log10 PTH against LV mass index under alternative model specifications.
+  table_s4a  log10 PTH against each wall and cavity dimension, all echocardiograms.
+  table_s4b  The same in echocardiograms with normal LV geometry.
+  table_s4d  log10 PTH against LV mass index under alternative specifications
+             (Supplementary Table 10A).
 
-Estimates are per 10-fold higher PTH, in mm for dimensions and g/m2 for LV
-mass index. Models are adjusted for the primary covariates unless stated, with
-patient-clustered standard errors.
+table_s4a and table_s4b are not tabulated in the paper.
 
-Specifications in S4d:
+Estimates are per 10-fold higher PTH (mm; g/m2 for LV mass index), adjusted for
+the primary covariates unless stated, with patient-clustered standard errors.
+
+Specifications in 10A:
   Prespecified covariates   age, sex, BMI, systolic blood pressure, eGFR
   Visit 1, 3, 5             one echocardiographic visit at a time
   Non-hypertrophic only     echocardiograms without LVH
   Normal LV geometry        no LVH and relative wall thickness 0.42 or less
   Volume proxies adjusted   primary covariates plus weight, albumin and calcium
-  Patient means             one row per patient, all variables averaged
-  Between, within patients  each patient's mean log10 PTH, and each visit's
-                            difference from that mean, in the same model
+  Patient means             one row per patient, variables averaged
+  Between, within patients  patient mean log10 PTH and each visit's deviation from it, in one model
   Visit-adjusted            primary covariates plus study visit
   Adjusted for FGF23, phosphate and calcium
-  LV mass indexed to height^2.7
-                            LV mass (LV mass index x body surface area)
-                            divided by height^2.7, in g/m^2.7
+  LV mass indexed to height^2.7   LV mass divided by height^2.7, in g/m^2.7
 
-Also written:
-  09_within_visit_adjusted.csv  within-patient estimate adjusted for study
-                                visit (Supplementary Methods S4)
-  09_kidney_function.csv        eGFR in the primary model with and without
-                                PTH (per 10 ml/min/1.73 m2), the PTH x eGFR
-                                interaction, and the PTH association at eGFR
-                                60, 45, 30 and 15 ml/min/1.73 m2
-
-The script stops if any estimate differs from the reported value.
+Stops if any estimate differs from the REPORTED_ values.
 
 Writes outputs/09_table_s4a.csv, 09_table_s4b.csv, 09_table_s4d.csv,
-09_within_visit_adjusted.csv and 09_kidney_function.csv (rounded), and the
-same tables unrounded to outputs/unrounded/.
+09_within_visit_adjusted.csv (within-patient estimate adjusted for visit) and
+09_kidney_function.csv (eGFR with and without PTH per 10 ml/min/1.73 m2, the
+PTH x eGFR interaction, and the PTH association at eGFR 60, 45, 30 and 15),
+rounded, and unrounded in outputs/unrounded/.
 """
 
 from pathlib import Path
@@ -91,8 +84,6 @@ EGFR_POINTS = (60, 45, 30, 15)
 
 
 def fit(data, outcome, exposure, covariates):
-    """Linear regression with patient-clustered standard errors; returns n,
-    patients, estimate, 95% CI and P of the exposure."""
     data = data.dropna(subset=[outcome, exposure] + [c for c in covariates if not c.startswith("C(")])
     formula = f"{outcome} ~ {exposure} + " + " + ".join(covariates)
     model = smf.ols(formula, data=data).fit(
@@ -104,14 +95,12 @@ def fit(data, outcome, exposure, covariates):
 
 
 def check(row, reported, label):
-    """Stop if an estimate or CI limit differs from the reported value."""
     got = (row["estimate"], row["ci_low"], row["ci_high"])
     assert all(abs(g - p) <= TOLERANCE for g, p in zip(got, reported)), \
         f"{label}: {tuple(round(g, 2) for g in got)} differs from reported {reported}"
 
 
 def table(rows):
-    """Round estimates to 2 decimals and P to 3 significant figures."""
     out = pd.DataFrame(rows)
     out[["estimate", "ci_low", "ci_high"]] = out[["estimate", "ci_low", "ci_high"]].round(2)
     out["p"] = out["p"].map(lambda v: float(f"{v:.3g}"))
@@ -119,9 +108,10 @@ def table(rows):
 
 
 def kidney_function(d, covs):
-    """eGFR with and without PTH in the model, and the PTH x eGFR interaction.
-    The interaction model is refitted with eGFR centred at 60, 45, 30 and 15,
-    so that the PTH term gives the PTH association at that eGFR."""
+    """eGFR with and without PTH, and the PTH x eGFR interaction.
+
+    The interaction model is refitted with eGFR centred at each point, so the
+    PTH term is the association at that eGFR."""
     others = [c for c in covs if c != "eGFR"]
     d = d.assign(eGFR10=d["eGFR"] / 10)
     rows = [{"Analysis": "eGFR per 10 ml/min/1.73 m2 higher, without PTH",
@@ -151,7 +141,7 @@ def main():
     covs = prep.PRIMARY_COVS
     normal = qc[qc["geometry"] == "Normal geometry"]
 
-    # S4a and S4b: PTH against each dimension.
+    # table_s4a and table_s4b
     a, b = [], []
     for column, label in DIMENSIONS:
         for rows, data, reported in ((a, qc, REPORTED_S4A), (b, normal, REPORTED_S4B)):
@@ -159,7 +149,7 @@ def main():
             check(row, reported[column], label)
             rows.append({"Outcome": label, **row})
 
-    # S4d: the primary model and its alternative specifications.
+    # 10A
     d = qc.dropna(subset=["LVMI", "logPTH"] + covs).copy()
     d["mean_lp"] = d.groupby("Patient_ID")["logPTH"].transform("mean")
     d["dev_lp"] = d["logPTH"] - d["mean_lp"]
@@ -190,7 +180,6 @@ def main():
         check(row, REPORTED_S4D[label], label)
         s4d.append({"Specification": label, **row})
 
-    # Within-patient estimate adjusted for study visit, and kidney function.
     within_visit = fit(d, "LVMI", "dev_lp", covs + ["mean_lp", "C(visit)"])
     check(within_visit, REPORTED_WITHIN_VISIT, "Within patients, visit-adjusted")
 
@@ -199,7 +188,6 @@ def main():
     for row in kidney:
         check(row, REPORTED_KIDNEY[row["Analysis"]], row["Analysis"])
 
-    # Write the tables.
     OUT.mkdir(exist_ok=True)
     table([{"Specification": "Within patients, visit-adjusted", **within_visit}]).to_csv(
         OUT / "09_within_visit_adjusted.csv", index=False)
@@ -212,8 +200,8 @@ def main():
         out = table(rows)
         out.to_csv(OUT / f"09_table_s4{name}.csv", index=False)
         pd.DataFrame(rows).to_csv(OUT / "unrounded" / f"09_table_s4{name}.csv", index=False)
-        print(f"--- Table S4{name} ---\n{out.to_string(index=False)}\n")
-    print("Tables S4a, S4b and S4d reproduced.")
+        print(f"--- {dict(a='table_s4a', b='table_s4b', d='Table 10A')[name]} ---\n{out.to_string(index=False)}\n")
+    print("table_s4a, table_s4b and Table 10A reproduced.")
 
 
 if __name__ == "__main__":

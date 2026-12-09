@@ -1,39 +1,31 @@
-"""Tables of the manuscript and the Supplementary Information, as printed.
+"""Write the printed manuscript and supplementary tables to outputs/tables/, one CSV per table.
 
-Writes Table 1 and Supplementary Tables S1b to S5 to outputs/tables/, one CSV
-file per printed table, with the printed headers, row labels, row order and
-cell text. The manuscript tables are filled from these files.
+Headers, row labels, row order and cell text are as printed. Numbers are rounded
+half-up (0.125 -> 0.13) from outputs/unrounded/: 2 decimals for estimates and CI
+limits (3 where printed so), 3 for P, shown as <0.001 below 0.001. Negative
+numbers use the typographic minus sign.
 
-Numbers are rounded half-up (0.125 -> 0.13) from the unrounded results in
-outputs/unrounded/. Estimates and CI limits have 2 decimals, or 3 where printed
-so (Tables S3c and S3d except the LV mass index rows, and the age rows of
-Table S4c); P values have 3 decimals, and are shown as <0.001 below 0.001.
-Negative numbers use the typographic minus sign.
+  table_1.csv       outputs/unrounded/08_table1.csv
+  table_s1b.csv     outputs/unrounded/08_table_s1b.csv (lists participants; not
+                    in the public repository)
+  table_s1c.csv     outputs/03_table_s1c.csv
+  table_s2.csv      outputs/unrounded/07_table_s2.csv and the assay-batch row of
+                    outputs/unrounded/07_figure2d.csv
+  table_s3a.csv to  outputs/unrounded/04_table_s3a.csv to 04_table_s3d.csv and,
+  table_s3d.csv     for table_s3b.csv, the baseline row of
+                    outputs/unrounded/04_figure3b.csv
+  table_s4a.csv     outputs/unrounded/09_table_s4a.csv
+  table_s4b.csv     outputs/unrounded/09_table_s4b.csv
+  table_s4c.csv     outputs/unrounded/06_table_s4c.csv
+  table_s4d.csv     outputs/unrounded/09_table_s4d.csv
+  table_s4e.csv     outputs/unrounded/05_spline_contrasts.csv
+  table_s5.csv      outputs/single_cell/tables/table_s5.csv and by_celltype.csv;
+                    written only after single_cell/run_single_cell.sh, so run
+                    this script again after it
 
-  table_1.csv          Table 1          outputs/unrounded/08_table1.csv
-  table_s1b.csv        Table S1b        outputs/unrounded/08_table_s1b.csv
-                                        (lists participants; not in the public repository)
-  table_s1c.csv        Table S1c        outputs/03_table_s1c.csv
-  table_s2.csv         Table S2         outputs/unrounded/07_table_s2.csv, and the
-                                        assay-batch row of outputs/unrounded/07_figure2d.csv
-  table_s3a.csv to     Tables S3a-S3d   outputs/unrounded/04_table_s3a.csv to
-  table_s3d.csv                         04_table_s3d.csv, and the baseline row of
-                                        Table S3b from outputs/unrounded/04_figure3b.csv
-  table_s4a.csv,       Tables S4a, S4b, outputs/unrounded/09_table_s4a.csv,
-  table_s4b.csv,       S4d              09_table_s4b.csv, 09_table_s4d.csv
-  table_s4d.csv
-  table_s4c.csv        Table S4c        outputs/unrounded/06_table_s4c.csv
-  table_s4e.csv        Table S4e        outputs/unrounded/05_spline_contrasts.csv
-  table_s5.csv         Table S5         outputs/single_cell/tables/table_s5.csv and
-                                        by_celltype.csv (single-cell analysis)
-
-Table S1a (patients excluded at screening) comes from the screening log and is
-not produced by this public code. Table S5 is written only after
-single_cell/run_single_cell.sh has been run; run this script again after it.
-
-Before formatting, each unrounded table is checked against the rounded table
-of the same name in outputs/ (same rows, values agreeing to rounding), and
-every row of each input must be either printed or listed here as not printed.
+Each unrounded table is first checked against the rounded table of the same name
+in outputs/ (same rows, values agreeing to rounding), and every input row must
+be printed or listed as not printed.
 """
 
 import csv
@@ -69,36 +61,29 @@ def fixed(value, decimals):
 
 
 def p_value(value):
-    """P to 3 decimals, <0.001 below 0.001."""
     return "<0.001" if Decimal(str(value).strip()) < Decimal("0.001") else fixed(value, 3)
 
 
 def estimate_ci(row, decimals, estimate="estimate"):
-    """Estimate and 95% CI as printed: estimate (low to high)."""
     return (f"{fixed(row[estimate], decimals)} ({fixed(row['ci_low'], decimals)} to "
             f"{fixed(row['ci_high'], decimals)})")
 
 
 def n_patients(row):
-    """n (patients): echocardiograms, and the patients they come from."""
     return f"{row['n']} ({row['patients']})"
 
 
 # Inputs and checks ---------------------------------------------------------
 
 def read(path):
-    """Read a CSV file as text, so that values are not changed on reading."""
     return pd.read_csv(path, dtype=str, keep_default_na=False, encoding="utf-8")
 
 
 def unrounded(name):
-    """An unrounded table, checked against the rounded table of the same name.
+    """Read an unrounded table and check it against the rounded table of the same name.
 
-    The two must have the same rows, and each number of the unrounded table
-    must lie within rounding of the rounded one (half a unit in the last
-    decimal written, or equal at 3 significant figures for P values written in
-    exponent notation). This catches unrounded and rounded tables that come
-    from different runs.
+    Rows must match and values agree to rounding (P values in exponent notation at
+    3 significant figures), which catches tables from different runs.
     """
     exact, rounded = read(UNROUNDED / name), read(OUTPUTS / name)
     if len(exact) != len(rounded):
@@ -124,8 +109,7 @@ def unrounded(name):
 
 
 def select(table, column, printed, omitted=(), name=""):
-    """Rows of `table` in the order of `printed` (a mapping from source label
-    to printed label), checking that every source row is printed or omitted."""
+    """Rows of `table` in the order of `printed` (source label to printed label); every source row must be printed or omitted."""
     labels = list(table[column])
     unexpected = [x for x in labels if x not in printed and x not in omitted]
     missing = [x for x in printed if x not in labels]
@@ -136,7 +120,6 @@ def select(table, column, printed, omitted=(), name=""):
 
 
 def write(name, header, rows):
-    """Write one printed table to outputs/tables/."""
     TABLES.mkdir(parents=True, exist_ok=True)
     width = len(header)
     assert all(len(r) == width for r in rows), f"{name}: rows of unequal length"
@@ -148,8 +131,7 @@ def write(name, header, rows):
 
 
 def absent(name, reason):
-    """Say that a table cannot be written (its input is missing) and remove any
-    old copy of it."""
+    """Report that a table cannot be written (input missing) and remove any old copy."""
     stale = TABLES / name
     if stale.exists():
         stale.unlink()
@@ -157,10 +139,9 @@ def absent(name, reason):
     print(f"outputs/tables/{name} not written: {reason}")
 
 
-# Table 1 -------------------------------------------------------------------
+# table_1.csv -------------------------------------------------------------
 
-# Printed label, label in outputs/08_table1.csv (None: a heading added in
-# print), and decimals (None: heading or count).
+# Printed label, source label (None: heading added in print), decimals (None: heading or count).
 TABLE_1 = [
     ("Participants", "Participants", None),
     ("Demographic and anthropometric", "Demographic and anthropometric", None),
@@ -213,8 +194,6 @@ TABLE_1_NOT_PRINTED = ["LV mass index, g m⁻²˙⁷"]   # LV mass / height^2.7
 
 
 def table1_value(text, decimals):
-    """Round one unrounded Table 1 value: "mean ± SD", "median (Q1–Q3)" or
-    "count (percentage)"."""
     if decimals is None:
         return text
     if " ± " in text:
@@ -228,8 +207,6 @@ def table1_value(text, decimals):
 
 
 def table_1():
-    """Table 1, rounded half-up from the unrounded values; any value that
-    differs from outputs/08_table1.csv is reported on screen."""
     exact, rounded = read(UNROUNDED / "08_table1.csv"), read(OUTPUTS / "08_table1.csv")
     assert list(exact["Characteristic"]) == list(rounded["Characteristic"]), \
         "outputs/unrounded/08_table1.csv and outputs/08_table1.csv differ in rows"
@@ -249,7 +226,7 @@ def table_1():
     write("table_1.csv", ["Characteristic", "Value", "n"], rows)
 
 
-# Table S1 ------------------------------------------------------------------
+# table_s1b.csv, table_s1c.csv ---------------------------------------------
 
 def table_s1b():
     table = unrounded("08_table_s1b.csv")
@@ -284,11 +261,11 @@ def table_s1c():
     visits = [f"Visit {v}" for v in range(1, 6)]
     assert list(table.columns) == ["Variable"] + visits, list(table.columns)
     rows = [[label] + [r[v] for v in visits]
-            for label, r in select(table, "Variable", S1C_ROWS, name="Table S1c")]
+            for label, r in select(table, "Variable", S1C_ROWS, name="Table 7C")]
     write("table_s1c.csv", ["Variable"] + visits, rows)
 
 
-# Table S2 ------------------------------------------------------------------
+# table_s2.csv ------------------------------------------------------------
 
 def table_s2():
     low, high = prep.CALIBRATED_RANGE
@@ -308,17 +285,17 @@ def table_s2():
         "Normal LV geometry": "Normal LV geometry",
     }
     rows = [[label, n_patients(r), estimate_ci(r, 2), p_value(r["p"])]
-            for label, r in select(table, "Specification", printed, name="Table S2")]
+            for label, r in select(table, "Specification", printed, name="Table 8B")]
     write("table_s2.csv", ["Specification", N_PATIENTS, CI, "P"], rows)
 
 
-# Table S3 ------------------------------------------------------------------
+# table_s3a.csv to table_s3d.csv ------------------------------------------
 
 def table_s3a():
     table = unrounded("04_table_s3a.csv")
     markers = ["PTH", "Phosphate", "Calcium", "eGFR", "Albumin", "FGF23"]
     rows = [[label, n_patients(r), estimate_ci(r, 2), p_value(r["p"])]
-            for label, r in select(table, "Marker", {m: m for m in markers}, name="Table S3a")]
+            for label, r in select(table, "Marker", {m: m for m in markers}, name="Table 9A")]
     write("table_s3a.csv", ["Marker", N_PATIENTS, "Estimate (95% CI), g/m² per SD", "P"], rows)
 
 
@@ -330,7 +307,7 @@ def table_s3b():
     sets = ["All observations", "Without LVH", "Normal LV geometry", "Baseline only"]
     rows = [[label, n_patients(r), estimate_ci(r, 2, "difference"), DASH]
             for label, r in select(table, "Observations", {s: s for s in sets},
-                                   name="Table S3b")]
+                                   name="Table 9B")]
     write("table_s3b.csv", ["Observations", N_PATIENTS,
                             "Difference, PTH − FGF23 (95% CI), g/m² per SD", "P"], rows)
 
@@ -344,7 +321,7 @@ def table_s3c():
     table["key"] = table["Marker"] + " | " + table["Outcome"]
     keys = [f"{m} | {o}" for m in ["PTH", "Phosphate", "Calcium", "Albumin"] for o in S3_OUTCOMES]
     rows = [[r["Marker"], r["Outcome"], n_patients(r), estimate_ci(r, 3), p_value(r["p"])]
-            for _, r in select(table, "key", {k: k for k in keys}, name="Table S3c")]
+            for _, r in select(table, "key", {k: k for k in keys}, name="Table 9C")]
     write("table_s3c.csv", ["Marker", "Outcome", N_PATIENTS,
                             "Estimate (95% CI), native units per SD", "P"], rows)
 
@@ -355,16 +332,16 @@ def table_s3d():
     keys = [f"{o} | {e}" for o in S3_OUTCOMES + ["LV mass index"] for e in ["PTH", "Phosphate"]]
     rows = [[r["Outcome"], r["Exposure"],
              estimate_ci(r, 2 if r["Outcome"] == "LV mass index" else 3), p_value(r["p"])]
-            for _, r in select(table, "key", {k: k for k in keys}, name="Table S3d")]
+            for _, r in select(table, "key", {k: k for k in keys}, name="Table 9D")]
     write("table_s3d.csv", ["Outcome", "Exposure", CI, "P"], rows)
 
 
-# Table S4 ------------------------------------------------------------------
+# table_s4a.csv to table_s4e.csv ------------------------------------------
 
 def table_s4ab(name, printed):
     table = unrounded(f"09_table_s4{name}.csv")
     rows = [[label, n_patients(r), estimate_ci(r, 2), p_value(r["p"])]
-            for label, r in select(table, "Outcome", printed, name=f"Table S4{name}")]
+            for label, r in select(table, "Outcome", printed, name="Table " + {"a": "10B", "b": "10C"}[name])]
     write(f"table_s4{name}.csv", ["Outcome", N_PATIENTS,
                                   "Estimate (95% CI), mm per 10-fold PTH", "P"], rows)
 
@@ -400,7 +377,7 @@ def table_s4c():
     omitted = [f"{AGE} | {o} | primary" for o in ["LA volume index", "E/A (derived)"]]
     rows = [[r["Exposure"], S4C_OUTCOMES[r["Outcome"]], r["Covariates"], r["n"],
              estimate_ci(r, 3 if r["Exposure"] == AGE else 2), p_value(r["p"])]
-            for _, r in select(table, "key", {k: k for k in keys}, omitted, "Table S4c")]
+            for _, r in select(table, "key", {k: k for k in keys}, omitted, "Table 10B")]
     write("table_s4c.csv", ["Exposure", "Outcome", "Covariates", "n", CI, "P"], rows)
 
 
@@ -413,7 +390,7 @@ def table_s4d():
                "Adjusted for FGF23, phosphate and calcium": "FGF23, phosphate and calcium adjusted",
                "LV mass indexed to height^2.7": "Indexed to height²·⁷ (g/m²·⁷)"}
     rows = [[label, n_patients(r), estimate_ci(r, 2), p_value(r["p"])]
-            for label, r in select(table, "Specification", printed, name="Table S4d")]
+            for label, r in select(table, "Specification", printed, name="Table 10A")]
     write("table_s4d.csv", ["Specification", N_PATIENTS,
                             "Estimate (95% CI), g/m² per 10-fold PTH", "P"], rows)
 
@@ -423,11 +400,11 @@ def table_s4e():
     printed = {c: c.replace("pg/mL", "pg/ml") for c in table["contrast"]}
     assert list(printed) == [f"PTH {v} vs 65 pg/mL" for v in (100, 150, 200, 300)], list(printed)
     rows = [[label, f"p{fixed(r['cohort_percentile'], 0)}", estimate_ci(r, 2)]
-            for label, r in select(table, "contrast", printed, name="Table S4e")]
+            for label, r in select(table, "contrast", printed, name="Table 10C")]
     write("table_s4e.csv", ["Contrast", "Cohort percentile", "Estimate (95% CI), g/m²"], rows)
 
 
-# Table S5 ------------------------------------------------------------------
+# table_s5.csv ------------------------------------------------------------
 
 S5_GENES = ["FGFR1", "FGFR2", "FGFR3", "KLB", "KL", "FGFR4", "FGF23"]
 S5_NOT_PRINTED = ["cell"]   # atlas label of nuclei without a resolved cell type
@@ -448,7 +425,7 @@ def table_s5():
     values = table.set_index("cell_type")
     long = SINGLE_CELL / "by_celltype.csv"
     if long.exists():
-        # Unrounded values; table_s5.csv holds them to 4 decimals.
+        # table_s5.csv holds these values to 4 decimals.
         exact = read(long)
         exact = exact[exact["gene"].isin(S5_GENES)].set_index(["cell_type", "gene"])
         for cell_type in values.index:
@@ -456,11 +433,11 @@ def table_s5():
                 for column, field in ((f"{g}_detect%", "detection_pct"), (f"{g}_mean", "mean_expr")):
                     u = exact.loc[(cell_type, g), field]
                     if abs(float(u) - float(values.loc[cell_type, column])) > 0.00005 + 1e-9:
-                        raise SystemExit(f"Table S5, {cell_type}, {column}: by_celltype.csv "
+                        raise SystemExit(f"Table 1A, {cell_type}, {column}: by_celltype.csv "
                                          f"has {u}, table_s5.csv {values.loc[cell_type, column]}")
                     values.loc[cell_type, column] = u
     else:
-        print("  Table S5: by_celltype.csv not found; detection percentages rounded to 3 "
+        print("  Table 1A: by_celltype.csv not found; detection percentages rounded to 3 "
               "decimals from the 4 decimals of table_s5.csv")
     header = (["Cell type"] + [f"{g} detected (%)" for g in S5_GENES]
               + [f"{g} mean" for g in S5_GENES])

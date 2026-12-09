@@ -1,0 +1,8 @@
+Cluster,Endothelial,Fibroblasts,Lymphatic endothelial,Mesothelial,Myeloid,Neuronal/glial,Pericytes,Ventricular cardiomyocytes
+Endothelial,814,0,26,0,1,0,0,19
+Fibroblasts,1,447,0,0,0,0,0,1
+Mesothelial,0,0,0,11,0,0,0,0
+Myeloid,0,1,0,0,269,0,0,0
+Neuronal/glial,2,4,0,0,0,48,1,0
+Pericytes,0,0,0,0,0,0,139,0
+Ventricular cardiomyocytes,1,0,0,0,8,0,0,681

@@ -1,17 +1,16 @@
-"""Figure 2: FGF23 and LV structure (panel functions and source data).
+"""FGF23 and LV structure: panel functions, and a four-panel layout with source data.
 
-  a  Adjusted LV mass index against FGF23 (partial residuals), with the fitted
-     line and its 95% confidence band.
-  b  Per-SD associations of log10 FGF23 with LV mass index, wall thickness,
-     relative wall thickness, LV internal dimensions and fractional shortening.
-  c  The FGF23 association at each echocardiographic visit, and its
-     between-patient and within-patient parts.
-  d  Sensitivity to assay handling (from outputs/07_figure2d.csv).
+  panel_a  Adjusted LV mass index against FGF23 (partial residuals), with the
+           fitted line and 95% confidence band.
+  panel_b  Per-SD associations of log10 FGF23 with LV mass index, wall
+           thickness, relative wall thickness, LV internal dimensions and
+           fractional shortening.
+  panel_c  The FGF23 association at each echocardiographic visit, and its
+           between- and within-patient parts.
+  panel_d  Assay sensitivity analyses (from outputs/07_figure2d.csv).
 
-submission_figures.py draws the submitted figure with these panel functions.
-Running this script writes the source data of panels a to c (and a draft
-layout of the figure). The points in panel a are individual echocardiograms
-and are not written to the source data.
+submission_figures.py reuses the panel functions. Running this script writes the
+source data of panels a to c; the points of panel a are not written.
 """
 
 import sys
@@ -37,8 +36,7 @@ PHENOTYPES = [("LVMI", "LV mass index"), ("IVSd", "Septum, diastole"),
 
 
 def term(frame_, outcome, exposures, index):
-    """Estimate and 95% CI of exposures[index], adjusted for the primary
-    covariates, with patient-clustered standard errors."""
+    """Estimate and 95% CI of exposures[index], adjusted for the primary covariates, with patient-clustered SEs."""
     y = frame_[outcome].to_numpy(float)
     columns = [frame_[c] for c in COVS] + [frame_[e] for e in exposures]
     beta, V = prep.cluster_ols(y, columns, frame_["Patient_ID"].to_numpy())
@@ -48,7 +46,6 @@ def term(frame_, outcome, exposures, index):
 
 
 def panel_a(ax, qc):
-    """Partial-residual plot of LV mass index against FGF23."""
     s = qc.dropna(subset=["LVMI", "logFGF23"] + COVS)
     beta, V, b, lo, hi = term(s, "LVMI", ["logFGF23"], 0)
     i = 1 + len(COVS)
@@ -71,7 +68,6 @@ def panel_a(ax, qc):
 
 
 def panel_b(ax, qc):
-    """Forest plot: FGF23 against each cardiac measure, in SD units."""
     rows, records = [], []
     for column, label in PHENOTYPES:
         s = qc.dropna(subset=[column, "logFGF23"] + COVS).copy()
@@ -86,7 +82,6 @@ def panel_b(ax, qc):
 
 
 def panel_c(ax, qc):
-    """Forest plot: FGF23 by visit, and between and within patients."""
     rows, records = [], []
     for visit in (1, 3, 5):
         s = qc[qc["visit"] == visit].dropna(subset=["LVMI", "logFGF23"] + COVS)
@@ -107,7 +102,6 @@ def panel_c(ax, qc):
 
 
 def panel_d(ax):
-    """Forest plot: assay sensitivity analyses."""
     t = pd.read_csv(TABLES / "07_figure2d.csv")
     rows = [(r.Specification, r.estimate, r.ci_low, r.ci_high, NEUTRAL) for r in t.itertuples()]
     forest(ax, rows, XLAB_G, "Assay-aware sensitivity")

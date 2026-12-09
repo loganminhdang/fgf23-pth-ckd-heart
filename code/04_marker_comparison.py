@@ -1,21 +1,17 @@
-"""Mineral-metabolism markers and LV structure (Figure 3, Supplementary Table S3).
+"""Mineral-metabolism markers and LV structure (Supplementary Tables 9A-9D).
 
-  S3a  Each marker against LV mass index, per standard deviation (SD) of the
-       marker.
-  S3b  PTH and FGF23 in the same model: the difference between their per-SD
-       associations, with a 95% CI from 2,000 bootstrap samples of patients.
-  S3c  Each marker against each wall and cavity dimension, in mm (or RWT units)
-       per SD of the marker.
-  S3d  PTH and phosphate in the same model.
+  9A   Each marker against LV mass index, per SD of the marker.
+  9B   PTH and FGF23 in one model: difference of their per-SD associations,
+       with a 95% CI from 2,000 bootstrap samples of patients.
+  9C   Each marker against each wall and cavity dimension, per SD of the marker.
+  9D   PTH and phosphate in one model.
 
-PTH and FGF23 are analysed as log10. All models are adjusted for the primary
-covariates (a covariate that is itself the marker is left out) with
-patient-clustered standard errors. Figure 3b adds a fourth set, baseline
-echocardiograms only; it is run after the three sets of Table S3b so that
-those three use the same bootstrap samples.
+PTH and FGF23 are log10. Models use the primary covariates (minus the marker
+itself) and patient-clustered standard errors. A fourth bootstrap set
+(baseline echocardiograms only) is run after the three sets of 9B, which
+therefore use the same bootstrap samples.
 
-The script stops if any estimate differs from the value reported in the
-Supplementary Tables (the REPORTED_ values below).
+Stops if any estimate differs from the REPORTED_ values (the Supplementary Tables).
 
 Writes outputs/04_table_s3a.csv to 04_table_s3d.csv and 04_figure3b.csv
 (rounded), and the same tables unrounded to outputs/unrounded/.
@@ -45,7 +41,7 @@ REPORTED_S3B = {'All observations': (3.62, 0.76, 6.33),
                  'Without LVH': (3.15, 1.02, 5.26),
                  'Normal LV geometry': (2.41, 0.23, 4.65)}
 
-# Tables S3c and S3d are reported to three decimals (mm, or RWT units, per SD).
+# 9C and 9D are reported to three decimals.
 TOLERANCE_3DP = 0.0006
 REPORTED_S3C = {
     'PTH': {'Septum, diastole': (0.203, 0.052, 0.354),
@@ -92,7 +88,6 @@ REPORTED_S3D = {  # (outcome, exposure): estimate, CI; LV mass index to two deci
 
 
 def check(got, reported, label, tolerance=TOLERANCE):
-    """Stop if an estimate or CI limit differs from the reported value."""
     assert all(abs(g - p) <= tolerance for g, p in zip(got, reported)), \
         f"{label}: {tuple(round(g, 2) for g in got)} differs from reported {reported}"
 
@@ -107,7 +102,6 @@ DIMENSIONS = {"Septum, diastole": "IVSd", "Septum, systole": "IVSs",
 
 
 def standardise(frame, columns):
-    """Add z_<column>: the column in SD units."""
     out = frame.copy()
     for c in columns:
         out[f"z_{c}"] = (out[c] - out[c].mean()) / out[c].std()
@@ -115,14 +109,11 @@ def standardise(frame, columns):
 
 
 def adjustment_set(exposure_column):
-    """Primary covariates, excluding the exposure if it is one of them."""
     return [c for c in prep.PRIMARY_COVS if c != exposure_column]
 
 
 def fit(outcome, exposure, data, covariates):
-    """Linear regression with patient-clustered standard errors. Rows missing
-    the outcome are dropped first, so that the patient clusters match the rows
-    used."""
+    """Linear regression with patient-clustered SEs, after dropping rows missing the outcome."""
     data = data.dropna(subset=[outcome])
     formula = f"{outcome} ~ {exposure}" + ("".join(f" + {c}" for c in covariates))
     model = smf.ols(formula, data=data).fit(
@@ -137,11 +128,11 @@ def main():
     d = standardise(qc, [v for v in MARKERS.values()])
     d = d.dropna(subset=[f"z_{v}" for v in MARKERS.values()] + prep.PRIMARY_COVS)
 
-    # S3a: each marker against LV mass index.
+    # 9A
     rows, raw = [], []
     for name, col in MARKERS.items():
         est, lo, hi, p, n = fit("LVMI", f"z_{col}", d, adjustment_set(col))
-        check((est, lo, hi), REPORTED_S3A[name], f"Table S3a, {name}")
+        check((est, lo, hi), REPORTED_S3A[name], f"Table 9A, {name}")
         rows.append({"Marker": name, "n": n, "patients": d.Patient_ID.nunique(),
                      "estimate": round(est, 2), "ci_low": round(lo, 2),
                      "ci_high": round(hi, 2), "p": float(f"{p:.3g}")})
@@ -149,13 +140,10 @@ def main():
                     "estimate": est, "ci_low": lo, "ci_high": hi, "p": p})
     a, a_raw = pd.DataFrame(rows), pd.DataFrame(raw)
 
-    # S3b: PTH and FGF23 in one model; difference of their per-SD estimates.
-    # PTH and FGF23 are put in SD units within each set of echocardiograms and
-    # within each bootstrap sample.
+    # 9B: PTH and FGF23 are standardised within each subset and bootstrap sample.
     columns = prep.PRIMARY_COVS + ["logPTH", "logFGF23"]
 
     def difference(frame):
-        """PTH estimate minus FGF23 estimate, both per SD."""
         x = frame[columns].to_numpy(float).copy()
         x[:, -2:] = (x[:, -2:] - x[:, -2:].mean(axis=0)) / x[:, -2:].std(axis=0, ddof=1)
         X = np.column_stack([np.ones(len(x)), x])
@@ -175,14 +163,14 @@ def main():
         patients = frame["Patient_ID"].unique()
         rows_of = {pid: np.flatnonzero(frame["Patient_ID"].to_numpy() == pid)
                    for pid in patients}
-        # Bootstrap: resample whole patients (all their echocardiograms).
+        # Bootstrap: resample whole patients.
         draws = np.empty(N_BOOT)
         for i in range(N_BOOT):
             picked = rng.choice(patients, size=len(patients), replace=True)
             draws[i] = difference(frame.iloc[np.concatenate([rows_of[p] for p in picked])])
         lo, hi = np.percentile(draws, [2.5, 97.5])
         if label in REPORTED_S3B:
-            check((point, lo, hi), REPORTED_S3B[label], f"Table S3b, {label}")
+            check((point, lo, hi), REPORTED_S3B[label], f"Table 9B, {label}")
         rows.append({"Observations": label, "n": len(frame),
                      "patients": frame["Patient_ID"].nunique(),
                      "difference": round(point, 2), "ci_low": round(lo, 2),
@@ -194,14 +182,14 @@ def main():
     b = figure3b[figure3b["Observations"].isin(REPORTED_S3B)]
     b_raw = figure3b_raw[figure3b_raw["Observations"].isin(REPORTED_S3B)]
 
-    # S3c: each marker against each wall and cavity dimension.
+    # 9C
     rows, raw = [], []
     for marker in ["PTH", "Phosphate", "Calcium", "Albumin"]:
         col = MARKERS[marker]
         for label, outcome in DIMENSIONS.items():
             est, lo, hi, p, n = fit(outcome, f"z_{col}", d, adjustment_set(col))
             check((est, lo, hi), REPORTED_S3C[marker][label],
-                  f"Table S3c, {marker}, {label}", TOLERANCE_3DP)
+                  f"Table 9C, {marker}, {label}", TOLERANCE_3DP)
             rows.append({"Marker": marker, "Outcome": label, "n": n,
                          "estimate": round(est, 3), "ci_low": round(lo, 3),
                          "ci_high": round(hi, 3), "p": float(f"{p:.3g}")})
@@ -210,7 +198,7 @@ def main():
                         "estimate": est, "ci_low": lo, "ci_high": hi, "p": p})
     c, c_raw = pd.DataFrame(rows), pd.DataFrame(raw)
 
-    # S3d: PTH and phosphate in the same model.
+    # 9D
     rows, raw = [], []
     for label, outcome in {**DIMENSIONS, "LV mass index": "LVMI"}.items():
         for exposure, other in (("z_logPTH", "z_Phosphate"),
@@ -218,7 +206,7 @@ def main():
             covs = adjustment_set("logPTH" if exposure == "z_logPTH" else "Phosphate")
             est, lo, hi, p, n = fit(outcome, exposure, d, covs + [other])
             name = "PTH" if exposure == "z_logPTH" else "Phosphate"
-            check((est, lo, hi), REPORTED_S3D[(label, name)], f"Table S3d, {label}, {name}",
+            check((est, lo, hi), REPORTED_S3D[(label, name)], f"Table 9D, {label}, {name}",
                   TOLERANCE if outcome == "LVMI" else TOLERANCE_3DP)
             rows.append({"Outcome": label,
                          "Exposure": name,
@@ -229,7 +217,6 @@ def main():
                         "estimate": est, "ci_low": lo, "ci_high": hi, "p": p})
     dd, dd_raw = pd.DataFrame(rows), pd.DataFrame(raw)
 
-    # Write the rounded and unrounded tables.
     OUT.mkdir(exist_ok=True)
     UNROUNDED.mkdir(exist_ok=True)
     figure3b.to_csv(OUT / "04_figure3b.csv", index=False)
@@ -238,9 +225,9 @@ def main():
                                    ("d", dd, dd_raw)):
         table.to_csv(OUT / f"04_table_s3{name}.csv", index=False)
         unrounded.to_csv(UNROUNDED / f"04_table_s3{name}.csv", index=False)
-        print(f"--- Table S3{name} ---")
+        print(f"--- Table 9{name.upper()} ---")
         print(table.to_string(index=False), "\n")
-    print("Tables S3a to S3d reproduced.")
+    print("Tables 9A to 9D reproduced.")
 
 
 if __name__ == "__main__":

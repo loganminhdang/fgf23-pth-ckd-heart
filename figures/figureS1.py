@@ -1,11 +1,8 @@
-"""Supplementary Figure S1: FGF23 assay batches and study visits (panels).
+"""FGF23 assay batches and study visits.
 
-  a  Number of FGF23 measurements by assay batch and study visit
-     (outputs/07_batch_by_visit.csv).
-  b  FGF23 by assay batch, all 865 measurements, including values reported
-     below the limit of quantification (outputs/07_batch_distribution.csv).
-
-submission_figures.py stacks the two panels into the submitted figure.
+  panel_a  Measurements by assay batch and study visit (outputs/07_batch_by_visit.csv).
+  panel_b  FGF23 by assay batch, all 865 measurements including values below the
+           limit of quantification (outputs/07_batch_distribution.csv).
 """
 
 import pandas as pd
@@ -16,7 +13,6 @@ WIDTH = 6.35   # inches
 
 
 def panel_a(counts, labels):
-    """Heat map of measurements per batch and visit, with the counts written in."""
     M = counts.to_numpy(float)
     fig = plt.figure(figsize=(WIDTH, 3.6))
     ax = fig.add_axes([0.27, 0.13, 0.70, 0.76])
@@ -40,7 +36,6 @@ def panel_a(counts, labels):
 
 
 def panel_b(dist):
-    """Box plots of log10 FGF23 by batch (whiskers at 1.5 x IQR, no outliers)."""
     boxes = [{"med": r.log10_med, "q1": r.log10_q1, "q3": r.log10_q3,
               "whislo": r.log10_whislo, "whishi": r.log10_whishi, "fliers": []}
              for r in dist.itertuples()]

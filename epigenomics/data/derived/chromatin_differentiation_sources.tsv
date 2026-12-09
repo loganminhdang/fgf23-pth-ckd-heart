@@ -1,0 +1,25 @@
+term	assay	target	exp	cls	summary	n_files	files
+H1	ChIP-seq	H3K4me1	ENCSR271TFS	cell line	Homo sapiens H1	2	ENCFF644FXV,ENCFF164XHJ
+H1	ChIP-seq	H3K4me1	ENCSR991BTY	cell line	Homo sapiens H1	2	ENCFF877CNP,ENCFF560RYA
+H1	ChIP-seq	H3K4me1	ENCSR631RJR	cell line	Homo sapiens H1	2	ENCFF417QMR,ENCFF753ZAB
+H1	ChIP-seq	H3K4me1	ENCSR000ANA	cell line	Homo sapiens H1	1	ENCFF706CHK
+H1	ChIP-seq	H3K27ac	ENCSR880SUY	cell line	Homo sapiens H1	2	ENCFF103PND,ENCFF390JIZ
+H1	ChIP-seq	H3K27ac	ENCSR000ANP	cell line	Homo sapiens H1	2	ENCFF455PUU,ENCFF771GNB
+mesodermal cell	ChIP-seq	H3K4me1	ENCSR410FIQ	in vitro differentiated cells	Homo sapiens mesodermal cell originated from HUES64	1	ENCFF373XPI
+mesodermal cell	ChIP-seq	H3K27ac	ENCSR931WLE	in vitro differentiated cells	Homo sapiens mesodermal cell originated from HUES64	1	ENCFF223DEZ
+cardiac muscle cell	ChIP-seq	H3K4me1	ENCSR276OLB	in vitro differentiated cells	Homo sapiens cardiac muscle cell originated from RUES2	1	ENCFF906NGA
+cardiac muscle cell	ChIP-seq	H3K27ac	ENCSR000NPF	in vitro differentiated cells	Homo sapiens cardiac muscle cell originated from RUES2	2	ENCFF210RZO,ENCFF910OED
+cardiac muscle cell	ChIP-seq	H3K27me3	ENCSR864LRY	in vitro differentiated cells	Homo sapiens cardiac muscle cell originated from RUES2	2	ENCFF174FGS,ENCFF939BZF
+cardiac muscle cell	ChIP-seq	H3K27me3	ENCSR000DSM	in vitro differentiated cells	Homo sapiens cardiac muscle cell originated from H7 tr	2	ENCFF414RZL,ENCFF547NJV
+cardiac muscle cell	DNase-seq	-	ENCSR842KCP	in vitro differentiated cells	Homo sapiens cardiac muscle cell originated from RUES2	2	ENCFF446JBL,ENCFF648XPS
+cardiac muscle cell	DNase-seq	-	ENCSR000ENJ	primary cell	Homo sapiens cardiac muscle cell	2	ENCFF484UXW,ENCFF724UXE
+cardiac muscle cell	DNase-seq	-	ENCSR000EMY	in vitro differentiated cells	Homo sapiens cardiac muscle cell originated from H7 tr	2	ENCFF788IGZ,ENCFF682ATU
+heart	ChIP-seq	H3K4me1	ENCSR480OFK	tissue	Homo sapiens heart tissue male embryo (105 days)	2	ENCFF321CLG,ENCFF594XOS
+heart	ChIP-seq	H3K4me1	ENCSR676ZKW	tissue	Homo sapiens heart tissue male embryo (91 days)	1	ENCFF452QHK
+heart	ChIP-seq	H3K9ac	ENCSR085FXN	tissue	Homo sapiens heart tissue male embryo (105 days)	2	ENCFF607VCM,ENCFF087SMW
+heart	ChIP-seq	H3K4me3	ENCSR358RVW	tissue	Homo sapiens heart tissue male embryo (91 days)	2	ENCFF864KLB,ENCFF662PIX
+heart	ChIP-seq	H3K27me3	ENCSR281JXC	tissue	Homo sapiens heart tissue embryo (101 days)	2	ENCFF089NNB,ENCFF795DJP
+skeletal muscle myoblast	ChIP-seq	H3K4me1	ENCSR000ANI	primary cell	Homo sapiens skeletal muscle myoblast male adult (22 y	2	ENCFF231LDG,ENCFF232NCT
+skeletal muscle myoblast	ChIP-seq	H3K27ac	ENCSR000ANF	primary cell	Homo sapiens skeletal muscle myoblast male adult (22 y	2	ENCFF323TRL,ENCFF446DQZ
+myotube	ChIP-seq	H3K4me1	ENCSR000ANX	in vitro differentiated cells	Homo sapiens myotube originated from skeletal muscle m	2	ENCFF707WRO,ENCFF784XXX
+myotube	ChIP-seq	H3K27ac	ENCSR000ANV	in vitro differentiated cells	Homo sapiens myotube originated from skeletal muscle m	2	ENCFF989KGT,ENCFF505UBN

@@ -1,0 +1,4 @@
+# Needed beyond numpy and pandas for fetch_30_fetal_atlas.py and fetch_31_proteomics.py
+pyBigWig>=0.3.22   # fetch_30: reads the HDMA per-cluster bigWig signal tracks (stats over regions and bins)
+scipy>=1.11        # fetch_31: scipy.stats.rankdata for the percentile rank of DVP intensities
+openpyxl>=3.1      # fetch_31: pandas.read_excel for the CellSurfer .xlsx supplement

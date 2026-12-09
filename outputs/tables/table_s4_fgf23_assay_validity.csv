@@ -1,0 +1,16 @@
+Measure,n (visits),Value (95% CI)
+"Spearman correlation with eGFR, all visits",865,-0.38
+Visit 1,200,-0.34
+Visit 2,179,-0.31
+Visit 3,169,-0.47
+Visit 4,162,-0.45
+Visit 5,155,-0.43
+Quantifiable values only,628,-0.23
+"Spearman correlation with phosphate, all visits",865,0.27
+"Spearman correlation with PTH, all visits",864,0.28
+"Median FGF23 (pg/ml), eGFR >=60",237,40.6
+"Median FGF23 (pg/ml), eGFR 45-59",196,119.8
+"Median FGF23 (pg/ml), eGFR 30-44",191,117.3
+"Median FGF23 (pg/ml), eGFR <30",241,336.0
+"Difference in FGF23 per 10 ml/min/1.73 m2 higher eGFR, visit-adjusted",865,-26.7% (-34.5% to -18.0%)
+"Difference in FGF23 per 10 ml/min/1.73 m2 higher eGFR, visit- and batch-adjusted",865,-25.8% (-33.6% to -17.1%)

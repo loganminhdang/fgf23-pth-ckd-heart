@@ -1,12 +1,8 @@
-"""Shared steps used by every analysis and figure script.
+"""Shared loading, quality control and derived variables for the analysis and figure scripts.
 
-Reads the study dataset (data/visits.csv, one row per participant visit),
-applies the echocardiographic quality control and adds the derived variables
-(log PTH, log FGF23, body surface area, LVH, LV geometry). Nothing is written
-to disk.
-
-Age, eGFR, BMI, relative wall thickness and LV mass index are taken from the
-dataset as they are:
+Reads data/visits.csv (one row per participant visit), applies the
+echocardiographic quality control and adds log PTH, log FGF23, body surface
+area, LVH and LV geometry. Writes nothing. Taken from the dataset as they are:
   Age    completed years at the visit
   eGFR   CKD-EPI 2021 creatinine equation without race
   BMI    weight / height squared
@@ -23,8 +19,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 
-# Covariates of the primary model, of the prespecified (smaller) model, and the
-# extra covariates of the "volume proxies" sensitivity analysis.
+# Covariate sets.
 PRIMARY_COVS = ["Age", "male", "BMI", "SBP", "DBP", "Heart_rate", "eGFR"]
 PRESPECIFIED_COVS = ["Age", "male", "BMI", "SBP", "eGFR"]
 VOLUME_PROXIES = ["Weight", "Albumin", "Calcium"]
@@ -34,34 +29,28 @@ VOLUME_PROXIES = ["Weight", "Albumin", "Calcium"]
 LVH_THRESHOLD = {1: 115.0, 0: 95.0}   # key: 1 = male, 0 = female
 RWT_INCREASED = 0.42
 
-# Numeric columns of data/visits.csv. E/A is recalculated from the E and A
-# velocities rather than taken from the reported ratio (EA_reported).
+# Numeric columns of data/visits.csv. E/A is recalculated from E and A, not taken from EA_reported.
 NUMERIC = ["Age", "Height", "Weight", "BMI", "SBP", "DBP", "Heart_rate",
            "Creatinine", "Calcium", "Phosphate", "Albumin", "eGFR", "PTH", "FGF23",
            "LVIDd", "LVIDs", "IVSd", "IVSs", "PWd_used", "LVMI", "RWT",
            "E", "A", "EA_reported", "e_septal", "e_lateral", "E_e_avg", "TRV", "LAVI", "GLS"]
 REQUIRED = ["Patient_ID", "Visit", "Sex"] + NUMERIC
 
-# Participant flow for Figure 1a: patients screened, excluded at screening,
-# enrolled and analysed. These counts come from the screening log, which is not
-# public; the file holds the four counts only.
+# Participant flow: the screening log is not public, so the file holds the four counts only.
 FLOW_FILE = ROOT / "outputs" / "02_participant_flow.csv"
 FLOW_STAGES = ["screened", "excluded_at_screening", "enrolled", "analysed"]
 
 # FGF23 assay: calibrated range of the standard curve (pg/mL).
 CALIBRATED_RANGE = (78.1, 5000.0)
 
-# PTH assay (Architect i2000, Abbott): upper limit of the reference interval
-# (15.00-68.30 pg/mL).
+# PTH assay (Architect i2000, Abbott): upper reference limit (interval 15.00-68.30 pg/mL).
 PTH_UPPER_REFERENCE = 68.3
 
-# Echocardiographic quality control: plausible range of each measurement (mm),
-# set before the analyses were run.
+# Plausible range of each echocardiographic measurement (mm).
 QC_RANGES = {"IVSd": (5, 20), "IVSs": (6, 25), "LVIDd": (30, 60), "LVIDs": (15, 45)}
 
 
 def read_visits(path=None):
-    """Read data/visits.csv and check that every required column is present."""
     df = pd.read_csv(path or DATA / "visits.csv", encoding="utf-8")
     df.columns = [c.strip() for c in df.columns]
     missing = [c for c in REQUIRED if c not in df.columns]
@@ -71,7 +60,7 @@ def read_visits(path=None):
 
 
 def read_flow(path=None):
-    """Participant flow counts for Figure 1a, checked to add up."""
+    """Participant flow counts, checked to add up."""
     flow = pd.read_csv(path or FLOW_FILE, dtype={"stage": str, "n": int})
     if list(flow.columns) != ["stage", "n"] or list(flow["stage"]) != FLOW_STAGES:
         raise ValueError("outputs/02_participant_flow.csv: unexpected layout")
@@ -83,8 +72,6 @@ def read_flow(path=None):
 
 
 def enrolment_counts(path=None, flow_path=None):
-    """Participants enrolled (from the flow counts) and analysed (counted in
-    data/visits.csv); the two must agree."""
     flow = read_flow(flow_path)
     analysed = read_visits(path)["Patient_ID"].nunique()
     if analysed != flow["analysed"]:
@@ -94,28 +81,23 @@ def enrolment_counts(path=None, flow_path=None):
 
 
 def load_visits(path=None):
-    """Load all visits (one row per participant visit) and add the derived
-    variables used in the analyses."""
     df = read_visits(path).copy()
     df["visit"] = pd.to_numeric(df["Visit"], errors="raise").astype(int)
     for c in NUMERIC:
         df[c] = pd.to_numeric(df[c], errors="coerce")
 
-    # Sex: "Male" or "Female" in every row.
     sex = df["Sex"].str.strip().str.lower()
     if not sex.isin(["male", "female"]).all():
         raise ValueError("Sex must be Male or Female in every row")
     df["male"] = (sex == "male").astype(int)
 
-    # Biomarkers on the log10 scale, and simple derived measures.
     df["logPTH"] = np.log10(df["PTH"])
     df["logFGF23"] = np.log10(df["FGF23"])
     df["PWTd"] = df["PWd_used"]
     df["FS"] = 100 * (df["LVIDd"] - df["LVIDs"]) / df["LVIDd"]   # fractional shortening, %
     df["EA"] = df["E"] / df["A"]
 
-    # Body surface area (Du Bois), LVH by the sex-specific threshold, and
-    # LV geometry from LVH and relative wall thickness.
+    # Body surface area (Du Bois); LVH by sex-specific threshold; LV geometry from LVH and RWT.
     df["BSA"] = 0.007184 * df["Height"] ** 0.725 * df["Weight"] ** 0.425
     df["lvh_threshold"] = df["male"].map(LVH_THRESHOLD)
     df["LVH"] = (df["LVMI"] > df["lvh_threshold"]).astype("Int64").where(df["LVMI"].notna())
@@ -131,12 +113,11 @@ def load_visits(path=None):
 
 
 def echo_qc(df):
-    """Return all echocardiograms and those that pass quality control.
+    """Return all echocardiograms and those passing quality control.
 
-    An echocardiogram is a visit with LV internal dimension in diastole
-    recorded (visits 1, 3 and 5). It passes when each measurement is within its
-    range in QC_RANGES (a missing systolic septal thickness is allowed) and LV
-    mass index is recorded. The script stops if these two conditions disagree.
+    An echocardiogram is a visit with LVIDd recorded (visits 1, 3 and 5). It
+    passes when each measurement is within its QC_RANGES range (a missing IVSs is
+    allowed) and LV mass index is recorded; stops if these two conditions disagree.
     """
     echo = df[df["LVIDd"].notna()].copy()
     ok = pd.Series(True, index=echo.index)
@@ -149,14 +130,14 @@ def echo_qc(df):
 
 
 def load_linkage(path=None):
-    """Load the FGF23 assay batch of each measurement (data/lab_linked_v2.csv).
+    """Load the FGF23 assay batch of each of the 865 measurements (data/lab_linked_v2.csv).
 
-    One row per FGF23 measurement (865). Columns used:
+    Columns used:
       pid, tp          participant and study visit
       batch            assay batch, B01 to B15 in the order assayed
-      plate_year       year in which the sample was assayed
+      plate_year       year the sample was assayed
       limit, bound     "below" and the limit of quantification, for values
-                       reported below that limit
+                       reported below it
     """
     link = pd.read_csv(path or DATA / "lab_linked_v2.csv",
                        dtype={"pid": str, "batch": str, "limit": str})
@@ -173,12 +154,7 @@ def load_linkage(path=None):
 
 
 def cluster_ols(y, columns, groups):
-    """Linear regression with standard errors that allow for repeated
-    echocardiograms of the same patient (patient-clustered, small-sample
-    corrected).
-
-    Returns the coefficients (intercept first) and their covariance matrix.
-    """
+    """Linear regression with small-sample-corrected patient-clustered SEs; returns coefficients (intercept first) and covariance."""
     X = np.column_stack([np.ones(len(y))] + [np.asarray(c, dtype=float) for c in columns])
     n, k = X.shape
     beta = np.linalg.lstsq(X, y, rcond=None)[0]
@@ -195,9 +171,7 @@ def cluster_ols(y, columns, groups):
 
 
 def primary_frame(qc):
-    """Echocardiograms with complete primary-model covariates, with each
-    patient's mean log10 PTH and each visit's difference from that mean
-    (used to separate between-patient from within-patient associations)."""
+    """Echocardiograms with complete primary-model covariates, plus each patient's mean log10 PTH and each visit's deviation from it."""
     covs = ["logPTH", "Age", "BMI", "SBP", "DBP", "Heart_rate", "eGFR"]
     d = qc.dropna(subset=covs).copy()
     d["mean_lp"] = d.groupby("Patient_ID")["logPTH"].transform("mean")

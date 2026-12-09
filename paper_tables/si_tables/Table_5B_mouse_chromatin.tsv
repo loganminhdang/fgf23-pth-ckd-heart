@@ -1,0 +1,8 @@
+Part	Tissue	Mark	Stage	Strain/biosample	Experiment	Files averaged	Window median	Promoter signal	Promoter ÷ window median	X5 signal	X5 ÷ window median	E7 signal	E7 ÷ window median	E8 signal	E8 ÷ window median
+B. Chromatin	heart	H3K27ac	14.5 days	Mus musculus strain B6NTac;B6NCrl/Lap heart tissue embryo (14.5 days)	ENCSR360ANE	2	0.0913	0.196	2.15	0.0796	0.873	0.198	2.17	0.685	7.50
+B. Chromatin	heart	H3K27ac	2 months	Mus musculus strain B6NCrl heart tissue male adult (2 months)	ENCSR000CDF	2	0.0597	0.0435	0.729	0.0155	0.259	0.128	2.15	2.10	35.2
+B. Chromatin	heart	H3K4me1	14.5 days	Mus musculus strain B6NTac;B6NCrl/Lap heart tissue embryo (14.5 days)	ENCSR080GQM	2	0.0966	1.51	15.6	0.320	3.31	0.358	3.71	0.463	4.80
+B. Chromatin	heart	H3K4me1	2 months	Mus musculus strain B6NCrl heart tissue male adult (2 months)	ENCSR000CAE	2	0.0803	0.372	4.63	0.291	3.62	0.195	2.43	0.774	9.63
+B. Chromatin	limb	H3K27ac	15.5 days	Mus musculus strain B6NCrl limb tissue embryo (15.5 days)	ENCSR988BRP	2	0.264	1.98	7.50	0.703	2.67	0.450	1.71	3.53	13.4
+B. Chromatin	limb	H3K4me1	15.5 days	Mus musculus strain B6NCrl limb tissue embryo (15.5 days)	ENCSR810EOA	2	0.164	4.86	29.7	0.849	5.18	0.231	1.41	2.21	13.5
+B. Chromatin	gastrocnemius	H3K27ac	2 months	Mus musculus strain B6CASTF1/J gastrocnemius tissue female adult (2 months)	ENCSR714ZJT	1	0.0710	3.91	55.1	0.941	13.3	0.124	1.74	89.6	1262

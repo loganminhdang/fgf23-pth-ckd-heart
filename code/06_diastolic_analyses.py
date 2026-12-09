@@ -1,16 +1,11 @@
-"""Diastolic function and mineral metabolism (Figure 4d, Supplementary Table S4c).
+"""Diastolic function and mineral metabolism (Supplementary Table 10B).
 
-Baseline (visit 1) echocardiograms of participants with normal LV geometry.
-Outcomes: average E/e' (primary), septal e', lateral e', left atrial volume
-index and E/A (calculated from the E and A velocities).
-
-Exposures: log10 PTH and log10 FGF23. Outcomes are in SD units, so each
-estimate is the change in SD per 10-fold higher PTH or FGF23. Age is included
-as a positive control (a known determinant of diastolic function), in native
-units per year; Table S4c shows age for E/e', septal e' and lateral e' only.
-
-Each model is run with the primary covariates and with the prespecified
-(smaller) covariate set: age, sex, BMI, systolic blood pressure and eGFR.
+Baseline (visit 1) echocardiograms with normal LV geometry. Outcomes: average
+E/e', septal e', lateral e', left atrial volume index and E/A (from the E and A
+velocities), in SD units; exposures: log10 PTH and log10 FGF23, so estimates are
+SD change per 10-fold higher exposure. Age is a positive control, in native
+units per year. Each model uses the primary covariates and the prespecified set
+(age, sex, BMI, systolic blood pressure, eGFR).
 
 Writes outputs/06_table_s4c.csv (rounded) and outputs/unrounded/06_table_s4c.csv.
 """
@@ -37,7 +32,6 @@ def main():
     _, qc = prep.echo_qc(df)
     baseline = qc[(qc["visit"] == 1) & (qc["geometry"] == "Normal geometry")].copy()
 
-    # One model per exposure, covariate set and outcome.
     rows, raw = [], []
     for exposure_label, exposure in EXPOSURES.items():
         for set_label, covariates in COVARIATE_SETS.items():
@@ -63,7 +57,7 @@ def main():
                             "ci_low": lo, "ci_high": hi, "p": model.pvalues[exposure]})
 
     def reported(table):
-        # Age is reported under the primary covariate set only.
+        # Age is kept under the primary covariate set only.
         return table[~((table["Exposure"].str.startswith("Age"))
                        & (table["Covariates"] == "prespecified"))]
 

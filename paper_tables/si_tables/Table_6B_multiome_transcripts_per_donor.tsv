@@ -1,0 +1,28 @@
+Part	Donor	eGFR band	eGFR	vCM nuclei	Median UMI per nucleus	FGFR4 positive nuclei	FGFR4 (%)	PTH1R (%)	FGFR1 (%)	PTH1R positive nuclei	FGFR1 positive nuclei	LV mass index (g/m2)	Relative wall thickness	LV hypertrophy	LV geometry
+B. Ventricular cardiomyocyte transcripts per donor	D35	non-failing		681	5617.0	0	0	0.294	38.5	2	262				
+B. Ventricular cardiomyocyte transcripts per donor	D36	non-failing		356	5174.0	0	0	0	40.4	0	144				
+B. Ventricular cardiomyocyte transcripts per donor	D37	non-failing		1678	4860.0	0	0	0.358	28.7	6	482				
+B. Ventricular cardiomyocyte transcripts per donor	D38	non-failing		2022	4575.5	1	0.0495	0.0989	38.5	2	778				
+B. Ventricular cardiomyocyte transcripts per donor	D40	non-failing		1058	5345.0	0	0	0.189	42.0	2	444				
+B. Ventricular cardiomyocyte transcripts per donor	D47	non-failing		683	6941.0	0	0	0.293	42.5	2	290				
+B. Ventricular cardiomyocyte transcripts per donor	D51	non-failing		2074	5879.5	1	0.0482	0.338	40.1	7	832				
+B. Ventricular cardiomyocyte transcripts per donor	D52	non-failing		2002	5668.0	0	0	0.150	43.9	3	878				
+B. Ventricular cardiomyocyte transcripts per donor	D53	non-failing		2862	5377.0	1	0.0349	0.140	38.0	4	1088				
+B. Ventricular cardiomyocyte transcripts per donor	D55	non-failing		656	6484.0	0	0	0	43.4	0	285				
+B. Ventricular cardiomyocyte transcripts per donor	DTX017	>=60	66.0	734	6936.5	0	0	0.545	36.0	4	264	109.7	0.27	no	normal geometry
+B. Ventricular cardiomyocyte transcripts per donor	DTX027	<45	38.0	146	11342.5	0	0	2.05	43.2	3	63			no echocardiogram	no echocardiogram
+B. Ventricular cardiomyocyte transcripts per donor	DTX031	>=60	102.0	338	6538.5	1	0.296	1.18	34.9	4	118	108.4	0.33	no	normal geometry
+B. Ventricular cardiomyocyte transcripts per donor	DTX037	>=60	118.0	773	8114.0	0	0	0.388	44.2	3	342	112.6	0.31	no	normal geometry
+B. Ventricular cardiomyocyte transcripts per donor	DTX060	<45	42.0	230	8896.0	0	0	2.17	37.8	5	87	119.4	0.22	yes	eccentric hypertrophy
+B. Ventricular cardiomyocyte transcripts per donor	DTX065	>=60	85.0	384	5631.5	0	0	1.30	33.6	5	129	167.8	0.39	yes	eccentric hypertrophy
+B. Ventricular cardiomyocyte transcripts per donor	DTX077	>=60	73.0	612	8937.5	1	0.163	0.490	23.9	3	146	115.5	0.26	yes	eccentric hypertrophy
+B. Ventricular cardiomyocyte transcripts per donor	DTX081	<45	27.0	234	8492.5	0	0	0.855	42.7	2	100	94.6	0.30	no	normal geometry
+B. Ventricular cardiomyocyte transcripts per donor	DTX087	45-59	49.0	415	8681.0	1	0.241	3.13	43.4	13	180	216.4	0.26	yes	eccentric hypertrophy
+B. Ventricular cardiomyocyte transcripts per donor	DTX088	45-59	50.0	353	9385.0	1	0.283	2.55	28.9	9	102	60.3	0.29	no	normal geometry
+B. Ventricular cardiomyocyte transcripts per donor	DTX089	>=60	60.0	952	7688.5	2	0.210	0.840	37.9	8	361	68.5	0.20	no	normal geometry
+B. Ventricular cardiomyocyte transcripts per donor	DTX091	45-59	47.0	767	8712.0	1	0.130	0.522	51.1	4	392	109.1	0.53	no	concentric remodelling
+B. Ventricular cardiomyocyte transcripts per donor	DTX093	<45	38.0	113	7972.0	0	0	1.77	46.0	2	52	126.7	0.25	yes	eccentric hypertrophy
+B. Ventricular cardiomyocyte transcripts per donor	DTX096	<45	40.0	416	10088.0	0	0	0.962	51.9	4	216	106.0	0.29	no	normal geometry
+B. Ventricular cardiomyocyte transcripts per donor	DTX105	45-59	57.0	521	9555.0	0	0	2.69	34.7	14	181			no echocardiogram	no echocardiogram
+B. Ventricular cardiomyocyte transcripts per donor	DTX114	<45	37.0	617	8966.0	0	0	0.648	37.4	4	231	81.5	0.40	no	normal geometry
+B. Ventricular cardiomyocyte transcripts per donor	DTX119	>=60	107.0	503	8040.0	0	0	0.199	42.1	1	212	96.8	0.34	no	normal geometry

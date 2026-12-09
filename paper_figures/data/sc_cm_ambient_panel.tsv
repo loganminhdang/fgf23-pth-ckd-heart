@@ -1,0 +1,1417 @@
+disease	gene	donor	dataset	n_cells	n_pos	pct_pos	median_raw_sum
+hypertrophic cardiomyopathy	PTH1R	HCM1	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	241	18	7.468879668049793	61024.0
+hypertrophic cardiomyopathy	PTH1R	HCM2	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	127	5	3.937007874015748	74809.0
+hypertrophic cardiomyopathy	PTH1R	HCM3	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	62	2	3.225806451612903	79883.0
+hypertrophic cardiomyopathy	PTH1R	HCM4	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	160	6	3.75	122499.0
+hypertrophic cardiomyopathy	PTH1R	HCM5	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	219	6	2.73972602739726	100332.0
+hypertrophic cardiomyopathy	PTH1R	HCM6	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	227	3	1.3215859030837005	83835.0
+hypertrophic cardiomyopathy	PTH1R	HCM7	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	122	5	4.098360655737705	85829.0
+hypertrophic cardiomyopathy	RGS5	HCM1	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	241	240	99.5850622406639	61024.0
+hypertrophic cardiomyopathy	RGS5	HCM2	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	127	114	89.76377952755905	74809.0
+hypertrophic cardiomyopathy	RGS5	HCM3	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	62	62	100.0	79883.0
+hypertrophic cardiomyopathy	RGS5	HCM4	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	160	157	98.125	122499.0
+hypertrophic cardiomyopathy	RGS5	HCM5	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	219	181	82.64840182648402	100332.0
+hypertrophic cardiomyopathy	RGS5	HCM6	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	227	207	91.18942731277532	83835.0
+hypertrophic cardiomyopathy	RGS5	HCM7	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	122	115	94.26229508196722	85829.0
+hypertrophic cardiomyopathy	NOTCH3	HCM1	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	241	90	37.344398340248965	61024.0
+hypertrophic cardiomyopathy	NOTCH3	HCM2	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	127	24	18.89763779527559	74809.0
+hypertrophic cardiomyopathy	NOTCH3	HCM3	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	62	25	40.32258064516129	79883.0
+hypertrophic cardiomyopathy	NOTCH3	HCM4	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	160	38	23.75	122499.0
+hypertrophic cardiomyopathy	NOTCH3	HCM5	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	219	27	12.32876712328767	100332.0
+hypertrophic cardiomyopathy	NOTCH3	HCM6	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	227	40	17.62114537444934	83835.0
+hypertrophic cardiomyopathy	NOTCH3	HCM7	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	122	22	18.0327868852459	85829.0
+hypertrophic cardiomyopathy	DCN	HCM1	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	241	232	96.2655601659751	61024.0
+hypertrophic cardiomyopathy	DCN	HCM2	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	127	112	88.18897637795276	74809.0
+hypertrophic cardiomyopathy	DCN	HCM3	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	62	58	93.5483870967742	79883.0
+hypertrophic cardiomyopathy	DCN	HCM4	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	160	159	99.375	122499.0
+hypertrophic cardiomyopathy	DCN	HCM5	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	219	184	84.01826484018264	100332.0
+hypertrophic cardiomyopathy	DCN	HCM6	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	227	201	88.54625550660793	83835.0
+hypertrophic cardiomyopathy	DCN	HCM7	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	122	113	92.62295081967213	85829.0
+hypertrophic cardiomyopathy	ALB	HCM1	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	241	0	0.0	61024.0
+hypertrophic cardiomyopathy	ALB	HCM2	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	127	0	0.0	74809.0
+hypertrophic cardiomyopathy	ALB	HCM3	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	62	0	0.0	79883.0
+hypertrophic cardiomyopathy	ALB	HCM4	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	160	0	0.0	122499.0
+hypertrophic cardiomyopathy	ALB	HCM5	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	219	1	0.45662100456621	100332.0
+hypertrophic cardiomyopathy	ALB	HCM6	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	227	2	0.881057268722467	83835.0
+hypertrophic cardiomyopathy	ALB	HCM7	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	122	1	0.819672131147541	85829.0
+hypertrophic cardiomyopathy	RYR2	HCM1	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	241	241	100.0	61024.0
+hypertrophic cardiomyopathy	RYR2	HCM2	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	127	127	100.0	74809.0
+hypertrophic cardiomyopathy	RYR2	HCM3	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	62	62	100.0	79883.0
+hypertrophic cardiomyopathy	RYR2	HCM4	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	160	160	100.0	122499.0
+hypertrophic cardiomyopathy	RYR2	HCM5	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	219	219	100.0	100332.0
+hypertrophic cardiomyopathy	RYR2	HCM6	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	227	227	100.0	83835.0
+hypertrophic cardiomyopathy	RYR2	HCM7	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	122	122	100.0	85829.0
+non-compaction cardiomyopathy	PTH1R	H84	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3074	69	2.2446324007807417	7522.5
+non-compaction cardiomyopathy	RGS5	H84	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3074	209	6.798959011060507	7522.5
+non-compaction cardiomyopathy	NOTCH3	H84	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3074	24	0.7807417046193884	7522.5
+non-compaction cardiomyopathy	DCN	H84	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3074	508	16.52569941444372	7522.5
+non-compaction cardiomyopathy	ALB	H84	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3074	1	0.0325309043591411	7522.5
+non-compaction cardiomyopathy	RYR2	H84	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3074	3063	99.64216005204943	7522.5
+arrhythmogenic right ventricular cardiomyopathy	PTH1R	H07	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2440	24	0.9836065573770492	5966.5
+arrhythmogenic right ventricular cardiomyopathy	PTH1R	H08	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	6146	158	2.570777741620566	6774.5
+arrhythmogenic right ventricular cardiomyopathy	PTH1R	H09	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1464	56	3.825136612021858	7511.0
+arrhythmogenic right ventricular cardiomyopathy	PTH1R	H10	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3955	140	3.5398230088495577	6308.0
+arrhythmogenic right ventricular cardiomyopathy	PTH1R	H11	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2901	81	2.792140641158221	5700.0
+arrhythmogenic right ventricular cardiomyopathy	PTH1R	H29	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4201	75	1.7852892168531302	7701.0
+arrhythmogenic right ventricular cardiomyopathy	PTH1R	H42	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2240	51	2.276785714285714	8473.5
+arrhythmogenic right ventricular cardiomyopathy	PTH1R	H44	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	226	1	0.4424778761061947	5103.0
+arrhythmogenic right ventricular cardiomyopathy	RGS5	H07	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2440	116	4.754098360655737	5966.5
+arrhythmogenic right ventricular cardiomyopathy	RGS5	H08	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	6146	447	7.273023104458185	6774.5
+arrhythmogenic right ventricular cardiomyopathy	RGS5	H09	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1464	115	7.855191256830602	7511.0
+arrhythmogenic right ventricular cardiomyopathy	RGS5	H10	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3955	253	6.396965865992415	6308.0
+arrhythmogenic right ventricular cardiomyopathy	RGS5	H11	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2901	211	7.273354015856601	5700.0
+arrhythmogenic right ventricular cardiomyopathy	RGS5	H29	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4201	245	5.831944775053559	7701.0
+arrhythmogenic right ventricular cardiomyopathy	RGS5	H42	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2240	184	8.214285714285714	8473.5
+arrhythmogenic right ventricular cardiomyopathy	RGS5	H44	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	226	10	4.424778761061947	5103.0
+arrhythmogenic right ventricular cardiomyopathy	NOTCH3	H07	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2440	18	0.7377049180327869	5966.5
+arrhythmogenic right ventricular cardiomyopathy	NOTCH3	H08	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	6146	38	0.6182883176049463	6774.5
+arrhythmogenic right ventricular cardiomyopathy	NOTCH3	H09	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1464	7	0.4781420765027322	7511.0
+arrhythmogenic right ventricular cardiomyopathy	NOTCH3	H10	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3955	38	0.9608091024020228	6308.0
+arrhythmogenic right ventricular cardiomyopathy	NOTCH3	H11	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2901	24	0.8273009307135472	5700.0
+arrhythmogenic right ventricular cardiomyopathy	NOTCH3	H29	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4201	13	0.3094501309212092	7701.0
+arrhythmogenic right ventricular cardiomyopathy	NOTCH3	H42	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2240	20	0.8928571428571428	8473.5
+arrhythmogenic right ventricular cardiomyopathy	NOTCH3	H44	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	226	0	0.0	5103.0
+arrhythmogenic right ventricular cardiomyopathy	DCN	H07	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2440	655	26.84426229508197	5966.5
+arrhythmogenic right ventricular cardiomyopathy	DCN	H08	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	6146	628	10.218027985681744	6774.5
+arrhythmogenic right ventricular cardiomyopathy	DCN	H09	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1464	318	21.721311475409838	7511.0
+arrhythmogenic right ventricular cardiomyopathy	DCN	H10	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3955	469	11.858407079646016	6308.0
+arrhythmogenic right ventricular cardiomyopathy	DCN	H11	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2901	612	21.09617373319545	5700.0
+arrhythmogenic right ventricular cardiomyopathy	DCN	H29	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4201	529	12.592239942870744	7701.0
+arrhythmogenic right ventricular cardiomyopathy	DCN	H42	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2240	488	21.785714285714285	8473.5
+arrhythmogenic right ventricular cardiomyopathy	DCN	H44	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	226	10	4.424778761061947	5103.0
+arrhythmogenic right ventricular cardiomyopathy	ALB	H07	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2440	3	0.1229508196721311	5966.5
+arrhythmogenic right ventricular cardiomyopathy	ALB	H08	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	6146	5	0.0813537260006508	6774.5
+arrhythmogenic right ventricular cardiomyopathy	ALB	H09	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1464	1	0.0683060109289617	7511.0
+arrhythmogenic right ventricular cardiomyopathy	ALB	H10	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3955	0	0.0	6308.0
+arrhythmogenic right ventricular cardiomyopathy	ALB	H11	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2901	2	0.0689417442261289	5700.0
+arrhythmogenic right ventricular cardiomyopathy	ALB	H29	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4201	0	0.0	7701.0
+arrhythmogenic right ventricular cardiomyopathy	ALB	H42	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2240	1	0.0446428571428571	8473.5
+arrhythmogenic right ventricular cardiomyopathy	ALB	H44	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	226	0	0.0	5103.0
+arrhythmogenic right ventricular cardiomyopathy	RYR2	H07	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2440	2428	99.50819672131146	5966.5
+arrhythmogenic right ventricular cardiomyopathy	RYR2	H08	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	6146	6118	99.54441913439636	6774.5
+arrhythmogenic right ventricular cardiomyopathy	RYR2	H09	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1464	1312	89.61748633879782	7511.0
+arrhythmogenic right ventricular cardiomyopathy	RYR2	H10	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3955	3872	97.90139064475348	6308.0
+arrhythmogenic right ventricular cardiomyopathy	RYR2	H11	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2901	2869	98.89693209238196	5700.0
+arrhythmogenic right ventricular cardiomyopathy	RYR2	H29	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4201	4187	99.66674601285408	7701.0
+arrhythmogenic right ventricular cardiomyopathy	RYR2	H42	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2240	2232	99.64285714285714	8473.5
+arrhythmogenic right ventricular cardiomyopathy	RYR2	H44	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	226	225	99.5575221238938	5103.0
+dilated cardiomyopathy	PTH1R	DL2	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2569	6	0.2335539120280264	1612.0
+dilated cardiomyopathy	PTH1R	DL3	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	66	2	3.0303030303030303	1238.5
+dilated cardiomyopathy	PTH1R	DO1	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	214	4	1.8691588785046729	7018.0
+dilated cardiomyopathy	PTH1R	DP1	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2629	45	1.7116774438950173	2358.0
+dilated cardiomyopathy	PTH1R	DP2	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1338	38	2.8400597907324365	5978.5
+dilated cardiomyopathy	PTH1R	DS3	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	363	12	3.3057851239669422	4946.0
+dilated cardiomyopathy	PTH1R	DT4	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3979	27	0.6785624528776074	4542.0
+dilated cardiomyopathy	PTH1R	H01	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2913	136	4.668726398901476	4654.0
+dilated cardiomyopathy	PTH1R	H02	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1854	23	1.2405609492988134	6405.5
+dilated cardiomyopathy	PTH1R	H03	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3194	96	3.005635566687539	4570.5
+dilated cardiomyopathy	PTH1R	H04	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1736	26	1.497695852534562	7197.5
+dilated cardiomyopathy	PTH1R	H05	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4094	58	1.416707376648754	5240.0
+dilated cardiomyopathy	PTH1R	H06	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3726	185	4.9651100375738055	5475.0
+dilated cardiomyopathy	PTH1R	H12	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	8993	411	4.570221283220283	7188.0
+dilated cardiomyopathy	PTH1R	H13	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4384	183	4.174270072992701	6211.0
+dilated cardiomyopathy	PTH1R	H14	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3533	74	2.0945372204924992	8456.0
+dilated cardiomyopathy	PTH1R	H15	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	534	47	8.801498127340825	7562.0
+dilated cardiomyopathy	PTH1R	H16	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2202	18	0.8174386920980926	9077.0
+dilated cardiomyopathy	PTH1R	H17	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1818	45	2.4752475247524752	7478.5
+dilated cardiomyopathy	PTH1R	H18	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	952	17	1.7857142857142856	8640.0
+dilated cardiomyopathy	PTH1R	H19	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2400	70	2.9166666666666665	7261.5
+dilated cardiomyopathy	PTH1R	H20	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2835	87	3.068783068783069	6753.0
+dilated cardiomyopathy	PTH1R	H21	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	186	6	3.225806451612903	9242.0
+dilated cardiomyopathy	PTH1R	H22	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3334	98	2.9394121175764845	7120.0
+dilated cardiomyopathy	PTH1R	H24	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3366	188	5.585264408793821	4814.5
+dilated cardiomyopathy	PTH1R	H25	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	5071	251	4.949714060343128	5294.0
+dilated cardiomyopathy	PTH1R	H26	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3909	151	3.8628805321053976	5508.0
+dilated cardiomyopathy	PTH1R	H27	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3771	96	2.5457438345266508	6961.0
+dilated cardiomyopathy	PTH1R	H28	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4036	215	5.327056491575818	6665.5
+dilated cardiomyopathy	PTH1R	H31	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	7505	232	3.091272485009993	5960.0
+dilated cardiomyopathy	PTH1R	H32	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	213	1	0.4694835680751174	6555.0
+dilated cardiomyopathy	PTH1R	H33	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4947	63	1.2734990903577923	5000.0
+dilated cardiomyopathy	PTH1R	H34	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4402	417	9.47296683325761	6762.5
+dilated cardiomyopathy	PTH1R	H35	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3885	94	2.4195624195624195	7700.0
+dilated cardiomyopathy	PTH1R	H36	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2557	123	4.810324599139617	7057.0
+dilated cardiomyopathy	PTH1R	H37	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1864	98	5.257510729613734	7841.5
+dilated cardiomyopathy	PTH1R	H39	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3215	198	6.158631415241057	8733.0
+dilated cardiomyopathy	PTH1R	H40	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2127	98	4.60742830277386	7234.0
+dilated cardiomyopathy	PTH1R	H41	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4454	126	2.828917826672654	7624.5
+dilated cardiomyopathy	PTH1R	H56	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	585	12	2.051282051282051	9976.0
+dilated cardiomyopathy	PTH1R	H57	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	326	7	2.147239263803681	10126.5
+dilated cardiomyopathy	PTH1R	H58	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	60	0	0.0	2919.5
+dilated cardiomyopathy	PTH1R	H59	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	797	23	2.8858218318695106	5468.0
+dilated cardiomyopathy	PTH1R	H73	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	752	2	0.2659574468085106	4995.5
+dilated cardiomyopathy	PTH1R	H78	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1214	40	3.2948929159802307	9450.0
+dilated cardiomyopathy	PTH1R	H79	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	12609	193	1.5306527083829011	4204.0
+dilated cardiomyopathy	PTH1R	H80	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	5839	157	2.6888165781811955	7309.0
+dilated cardiomyopathy	PTH1R	H81	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2180	18	0.8256880733944955	8221.0
+dilated cardiomyopathy	PTH1R	IC_H01	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	868	11	1.2672811059907834	7634.5
+dilated cardiomyopathy	PTH1R	IC_H02	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1624	20	1.2315270935960592	8190.5
+dilated cardiomyopathy	PTH1R	IC_H03	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	35	0	0.0	3040.0
+dilated cardiomyopathy	PTH1R	IC_H04	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	889	15	1.687289088863892	4122.0
+dilated cardiomyopathy	RGS5	DL2	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2569	102	3.9704165044764497	1612.0
+dilated cardiomyopathy	RGS5	DL3	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	66	5	7.575757575757576	1238.5
+dilated cardiomyopathy	RGS5	DO1	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	214	24	11.214953271028037	7018.0
+dilated cardiomyopathy	RGS5	DP1	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2629	293	11.144922023583112	2358.0
+dilated cardiomyopathy	RGS5	DP2	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1338	88	6.576980568011958	5978.5
+dilated cardiomyopathy	RGS5	DS3	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	363	27	7.43801652892562	4946.0
+dilated cardiomyopathy	RGS5	DT4	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3979	295	7.41392309625534	4542.0
+dilated cardiomyopathy	RGS5	H01	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2913	131	4.497082046000687	4654.0
+dilated cardiomyopathy	RGS5	H02	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1854	120	6.472491909385113	6405.5
+dilated cardiomyopathy	RGS5	H03	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3194	187	5.854727614276769	4570.5
+dilated cardiomyopathy	RGS5	H04	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1736	82	4.723502304147465	7197.5
+dilated cardiomyopathy	RGS5	H05	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4094	140	3.419638495359062	5240.0
+dilated cardiomyopathy	RGS5	H06	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3726	170	4.562533548040794	5475.0
+dilated cardiomyopathy	RGS5	H12	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	8993	698	7.761592349605248	7188.0
+dilated cardiomyopathy	RGS5	H13	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4384	323	7.367700729927007	6211.0
+dilated cardiomyopathy	RGS5	H14	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3533	212	6.000566091140674	8456.0
+dilated cardiomyopathy	RGS5	H15	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	534	27	5.056179775280898	7562.0
+dilated cardiomyopathy	RGS5	H16	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2202	151	6.857402361489555	9077.0
+dilated cardiomyopathy	RGS5	H17	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1818	125	6.875687568756876	7478.5
+dilated cardiomyopathy	RGS5	H18	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	952	39	4.0966386554621845	8640.0
+dilated cardiomyopathy	RGS5	H19	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2400	125	5.208333333333334	7261.5
+dilated cardiomyopathy	RGS5	H20	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2835	150	5.291005291005291	6753.0
+dilated cardiomyopathy	RGS5	H21	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	186	10	5.376344086021505	9242.0
+dilated cardiomyopathy	RGS5	H22	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3334	181	5.428914217156568	7120.0
+dilated cardiomyopathy	RGS5	H24	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3366	218	6.47653000594177	4814.5
+dilated cardiomyopathy	RGS5	H25	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	5071	209	4.121475054229935	5294.0
+dilated cardiomyopathy	RGS5	H26	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3909	132	3.376822716807368	5508.0
+dilated cardiomyopathy	RGS5	H27	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3771	178	4.720233359851498	6961.0
+dilated cardiomyopathy	RGS5	H28	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4036	241	5.971258671952428	6665.5
+dilated cardiomyopathy	RGS5	H31	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	7505	305	4.063957361758828	5960.0
+dilated cardiomyopathy	RGS5	H32	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	213	16	7.511737089201878	6555.0
+dilated cardiomyopathy	RGS5	H33	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4947	218	4.406711138063473	5000.0
+dilated cardiomyopathy	RGS5	H34	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4402	300	6.815084052703317	6762.5
+dilated cardiomyopathy	RGS5	H35	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3885	250	6.435006435006435	7700.0
+dilated cardiomyopathy	RGS5	H36	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2557	170	6.648416112631991	7057.0
+dilated cardiomyopathy	RGS5	H37	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1864	104	5.579399141630901	7841.5
+dilated cardiomyopathy	RGS5	H39	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3215	235	7.309486780715396	8733.0
+dilated cardiomyopathy	RGS5	H40	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2127	126	5.923836389280677	7234.0
+dilated cardiomyopathy	RGS5	H41	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4454	140	3.1432420296362817	7624.5
+dilated cardiomyopathy	RGS5	H56	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	585	40	6.837606837606838	9976.0
+dilated cardiomyopathy	RGS5	H57	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	326	23	7.05521472392638	10126.5
+dilated cardiomyopathy	RGS5	H58	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	60	4	6.666666666666667	2919.5
+dilated cardiomyopathy	RGS5	H59	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	797	39	4.893350062735257	5468.0
+dilated cardiomyopathy	RGS5	H73	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	752	49	6.515957446808511	4995.5
+dilated cardiomyopathy	RGS5	H78	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1214	98	8.072487644151565	9450.0
+dilated cardiomyopathy	RGS5	H79	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	12609	872	6.915695138393212	4204.0
+dilated cardiomyopathy	RGS5	H80	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	5839	295	5.052234971741736	7309.0
+dilated cardiomyopathy	RGS5	H81	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2180	95	4.357798165137615	8221.0
+dilated cardiomyopathy	RGS5	IC_H01	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	868	56	6.451612903225806	7634.5
+dilated cardiomyopathy	RGS5	IC_H02	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1624	89	5.480295566502464	8190.5
+dilated cardiomyopathy	RGS5	IC_H03	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	35	4	11.428571428571429	3040.0
+dilated cardiomyopathy	RGS5	IC_H04	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	889	32	3.59955005624297	4122.0
+dilated cardiomyopathy	NOTCH3	DL2	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2569	14	0.544959128065395	1612.0
+dilated cardiomyopathy	NOTCH3	DL3	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	66	0	0.0	1238.5
+dilated cardiomyopathy	NOTCH3	DO1	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	214	7	3.2710280373831773	7018.0
+dilated cardiomyopathy	NOTCH3	DP1	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2629	143	5.439330543933055	2358.0
+dilated cardiomyopathy	NOTCH3	DP2	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1338	24	1.7937219730941705	5978.5
+dilated cardiomyopathy	NOTCH3	DS3	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	363	4	1.1019283746556474	4946.0
+dilated cardiomyopathy	NOTCH3	DT4	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3979	48	1.206333249560191	4542.0
+dilated cardiomyopathy	NOTCH3	H01	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2913	25	0.8582217645039478	4654.0
+dilated cardiomyopathy	NOTCH3	H02	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1854	16	0.8629989212513484	6405.5
+dilated cardiomyopathy	NOTCH3	H03	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3194	18	0.5635566687539135	4570.5
+dilated cardiomyopathy	NOTCH3	H04	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1736	16	0.9216589861751152	7197.5
+dilated cardiomyopathy	NOTCH3	H05	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4094	12	0.2931118710307767	5240.0
+dilated cardiomyopathy	NOTCH3	H06	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3726	26	0.6977992485238862	5475.0
+dilated cardiomyopathy	NOTCH3	H12	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	8993	87	0.9674191037473592	7188.0
+dilated cardiomyopathy	NOTCH3	H13	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4384	41	0.93521897810219	6211.0
+dilated cardiomyopathy	NOTCH3	H14	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3533	40	1.1321822813472968	8456.0
+dilated cardiomyopathy	NOTCH3	H15	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	534	8	1.49812734082397	7562.0
+dilated cardiomyopathy	NOTCH3	H16	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2202	16	0.7266121707538601	9077.0
+dilated cardiomyopathy	NOTCH3	H17	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1818	20	1.1001100110011002	7478.5
+dilated cardiomyopathy	NOTCH3	H18	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	952	12	1.2605042016806722	8640.0
+dilated cardiomyopathy	NOTCH3	H19	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2400	11	0.4583333333333333	7261.5
+dilated cardiomyopathy	NOTCH3	H20	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2835	23	0.8112874779541446	6753.0
+dilated cardiomyopathy	NOTCH3	H21	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	186	1	0.5376344086021506	9242.0
+dilated cardiomyopathy	NOTCH3	H22	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3334	30	0.8998200359928014	7120.0
+dilated cardiomyopathy	NOTCH3	H24	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3366	28	0.8318478906714201	4814.5
+dilated cardiomyopathy	NOTCH3	H25	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	5071	30	0.5915992900808519	5294.0
+dilated cardiomyopathy	NOTCH3	H26	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3909	19	0.4860578152980302	5508.0
+dilated cardiomyopathy	NOTCH3	H27	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3771	31	0.8220631132325642	6961.0
+dilated cardiomyopathy	NOTCH3	H28	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4036	26	0.6442021803766105	6665.5
+dilated cardiomyopathy	NOTCH3	H31	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	7505	41	0.5463024650233178	5960.0
+dilated cardiomyopathy	NOTCH3	H32	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	213	2	0.9389671361502347	6555.0
+dilated cardiomyopathy	NOTCH3	H33	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4947	30	0.6064281382656156	5000.0
+dilated cardiomyopathy	NOTCH3	H34	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4402	37	0.8405270331667424	6762.5
+dilated cardiomyopathy	NOTCH3	H35	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3885	25	0.6435006435006435	7700.0
+dilated cardiomyopathy	NOTCH3	H36	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2557	21	0.8212749315604223	7057.0
+dilated cardiomyopathy	NOTCH3	H37	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1864	12	0.6437768240343348	7841.5
+dilated cardiomyopathy	NOTCH3	H39	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3215	13	0.4043545878693624	8733.0
+dilated cardiomyopathy	NOTCH3	H40	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2127	30	1.4104372355430184	7234.0
+dilated cardiomyopathy	NOTCH3	H41	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4454	35	0.7858105074090704	7624.5
+dilated cardiomyopathy	NOTCH3	H56	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	585	10	1.7094017094017095	9976.0
+dilated cardiomyopathy	NOTCH3	H57	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	326	2	0.6134969325153374	10126.5
+dilated cardiomyopathy	NOTCH3	H58	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	60	0	0.0	2919.5
+dilated cardiomyopathy	NOTCH3	H59	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	797	9	1.1292346298619824	5468.0
+dilated cardiomyopathy	NOTCH3	H73	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	752	9	1.196808510638298	4995.5
+dilated cardiomyopathy	NOTCH3	H78	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1214	17	1.400329489291598	9450.0
+dilated cardiomyopathy	NOTCH3	H79	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	12609	43	0.3410262510904909	4204.0
+dilated cardiomyopathy	NOTCH3	H80	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	5839	40	0.6850488097276931	7309.0
+dilated cardiomyopathy	NOTCH3	H81	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2180	14	0.6422018348623854	8221.0
+dilated cardiomyopathy	NOTCH3	IC_H01	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	868	7	0.8064516129032258	7634.5
+dilated cardiomyopathy	NOTCH3	IC_H02	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1624	7	0.4310344827586206	8190.5
+dilated cardiomyopathy	NOTCH3	IC_H03	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	35	0	0.0	3040.0
+dilated cardiomyopathy	NOTCH3	IC_H04	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	889	21	2.3622047244094486	4122.0
+dilated cardiomyopathy	DCN	DL2	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2569	283	11.015959517321914	1612.0
+dilated cardiomyopathy	DCN	DL3	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	66	20	30.303030303030305	1238.5
+dilated cardiomyopathy	DCN	DO1	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	214	20	9.345794392523365	7018.0
+dilated cardiomyopathy	DCN	DP1	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2629	548	20.844427538988207	2358.0
+dilated cardiomyopathy	DCN	DP2	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1338	176	13.153961136023916	5978.5
+dilated cardiomyopathy	DCN	DS3	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	363	75	20.66115702479339	4946.0
+dilated cardiomyopathy	DCN	DT4	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3979	575	14.450867052023122	4542.0
+dilated cardiomyopathy	DCN	H01	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2913	564	19.361483007209063	4654.0
+dilated cardiomyopathy	DCN	H02	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1854	458	24.70334412081985	6405.5
+dilated cardiomyopathy	DCN	H03	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3194	318	9.956167814652474	4570.5
+dilated cardiomyopathy	DCN	H04	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1736	100	5.76036866359447	7197.5
+dilated cardiomyopathy	DCN	H05	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4094	255	6.228627259404005	5240.0
+dilated cardiomyopathy	DCN	H06	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3726	430	11.540526033279656	5475.0
+dilated cardiomyopathy	DCN	H12	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	8993	1711	19.025909040364727	7188.0
+dilated cardiomyopathy	DCN	H13	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4384	660	15.054744525547443	6211.0
+dilated cardiomyopathy	DCN	H14	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3533	407	11.519954712708746	8456.0
+dilated cardiomyopathy	DCN	H15	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	534	211	39.51310861423221	7562.0
+dilated cardiomyopathy	DCN	H16	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2202	209	9.491371480472298	9077.0
+dilated cardiomyopathy	DCN	H17	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1818	393	21.61716171617162	7478.5
+dilated cardiomyopathy	DCN	H18	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	952	164	17.22689075630252	8640.0
+dilated cardiomyopathy	DCN	H19	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2400	348	14.499999999999998	7261.5
+dilated cardiomyopathy	DCN	H20	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2835	310	10.9347442680776	6753.0
+dilated cardiomyopathy	DCN	H21	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	186	103	55.376344086021504	9242.0
+dilated cardiomyopathy	DCN	H22	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3334	561	16.82663467306539	7120.0
+dilated cardiomyopathy	DCN	H24	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3366	435	12.923351158645277	4814.5
+dilated cardiomyopathy	DCN	H25	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	5071	573	11.29954644054427	5294.0
+dilated cardiomyopathy	DCN	H26	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3909	91	2.327961115374776	5508.0
+dilated cardiomyopathy	DCN	H27	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3771	479	12.702201007690268	6961.0
+dilated cardiomyopathy	DCN	H28	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4036	903	22.373637264618434	6665.5
+dilated cardiomyopathy	DCN	H31	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	7505	488	6.502331778814124	5960.0
+dilated cardiomyopathy	DCN	H32	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	213	83	38.96713615023474	6555.0
+dilated cardiomyopathy	DCN	H33	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4947	887	17.9300586213867	5000.0
+dilated cardiomyopathy	DCN	H34	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4402	221	5.02044525215811	6762.5
+dilated cardiomyopathy	DCN	H35	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3885	458	11.788931788931787	7700.0
+dilated cardiomyopathy	DCN	H36	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2557	284	11.106765741102857	7057.0
+dilated cardiomyopathy	DCN	H37	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1864	600	32.18884120171674	7841.5
+dilated cardiomyopathy	DCN	H39	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3215	212	6.594090202177294	8733.0
+dilated cardiomyopathy	DCN	H40	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2127	322	15.138692994828396	7234.0
+dilated cardiomyopathy	DCN	H41	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4454	999	22.429277054333184	7624.5
+dilated cardiomyopathy	DCN	H56	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	585	100	17.094017094017094	9976.0
+dilated cardiomyopathy	DCN	H57	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	326	14	4.294478527607362	10126.5
+dilated cardiomyopathy	DCN	H58	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	60	10	16.666666666666664	2919.5
+dilated cardiomyopathy	DCN	H59	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	797	48	6.022584692597239	5468.0
+dilated cardiomyopathy	DCN	H73	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	752	42	5.585106382978723	4995.5
+dilated cardiomyopathy	DCN	H78	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1214	192	15.815485996705108	9450.0
+dilated cardiomyopathy	DCN	H79	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	12609	213	1.6892695693552224	4204.0
+dilated cardiomyopathy	DCN	H80	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	5839	544	9.316663812296628	7309.0
+dilated cardiomyopathy	DCN	H81	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2180	128	5.871559633027523	8221.0
+dilated cardiomyopathy	DCN	IC_H01	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	868	94	10.829493087557603	7634.5
+dilated cardiomyopathy	DCN	IC_H02	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1624	104	6.403940886699508	8190.5
+dilated cardiomyopathy	DCN	IC_H03	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	35	5	14.285714285714285	3040.0
+dilated cardiomyopathy	DCN	IC_H04	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	889	54	6.074240719910011	4122.0
+dilated cardiomyopathy	ALB	DL2	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2569	0	0.0	1612.0
+dilated cardiomyopathy	ALB	DL3	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	66	0	0.0	1238.5
+dilated cardiomyopathy	ALB	DO1	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	214	0	0.0	7018.0
+dilated cardiomyopathy	ALB	DP1	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2629	0	0.0	2358.0
+dilated cardiomyopathy	ALB	DP2	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1338	1	0.0747384155455904	5978.5
+dilated cardiomyopathy	ALB	DS3	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	363	0	0.0	4946.0
+dilated cardiomyopathy	ALB	DT4	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3979	0	0.0	4542.0
+dilated cardiomyopathy	ALB	H01	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2913	1	0.0343288705801579	4654.0
+dilated cardiomyopathy	ALB	H02	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1854	3	0.1618122977346278	6405.5
+dilated cardiomyopathy	ALB	H03	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3194	0	0.0	4570.5
+dilated cardiomyopathy	ALB	H04	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1736	3	0.1728110599078341	7197.5
+dilated cardiomyopathy	ALB	H05	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4094	2	0.0488519785051294	5240.0
+dilated cardiomyopathy	ALB	H06	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3726	2	0.0536768652710681	5475.0
+dilated cardiomyopathy	ALB	H12	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	8993	5	0.0555987990659401	7188.0
+dilated cardiomyopathy	ALB	H13	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4384	3	0.0684306569343065	6211.0
+dilated cardiomyopathy	ALB	H14	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3533	3	0.0849136711010472	8456.0
+dilated cardiomyopathy	ALB	H15	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	534	0	0.0	7562.0
+dilated cardiomyopathy	ALB	H16	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2202	1	0.0454132606721162	9077.0
+dilated cardiomyopathy	ALB	H17	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1818	0	0.0	7478.5
+dilated cardiomyopathy	ALB	H18	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	952	0	0.0	8640.0
+dilated cardiomyopathy	ALB	H19	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2400	1	0.0416666666666666	7261.5
+dilated cardiomyopathy	ALB	H20	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2835	1	0.0352733686067019	6753.0
+dilated cardiomyopathy	ALB	H21	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	186	0	0.0	9242.0
+dilated cardiomyopathy	ALB	H22	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3334	1	0.02999400119976	7120.0
+dilated cardiomyopathy	ALB	H24	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3366	2	0.05941770647653	4814.5
+dilated cardiomyopathy	ALB	H25	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	5071	1	0.0197199763360284	5294.0
+dilated cardiomyopathy	ALB	H26	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3909	2	0.0511639805576873	5508.0
+dilated cardiomyopathy	ALB	H27	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3771	3	0.0795544948289578	6961.0
+dilated cardiomyopathy	ALB	H28	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4036	3	0.0743310208126858	6665.5
+dilated cardiomyopathy	ALB	H31	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	7505	3	0.0399733510992671	5960.0
+dilated cardiomyopathy	ALB	H32	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	213	0	0.0	6555.0
+dilated cardiomyopathy	ALB	H33	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4947	2	0.040428542551041	5000.0
+dilated cardiomyopathy	ALB	H34	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4402	0	0.0	6762.5
+dilated cardiomyopathy	ALB	H35	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3885	1	0.0257400257400257	7700.0
+dilated cardiomyopathy	ALB	H36	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2557	0	0.0	7057.0
+dilated cardiomyopathy	ALB	H37	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1864	0	0.0	7841.5
+dilated cardiomyopathy	ALB	H39	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3215	0	0.0	8733.0
+dilated cardiomyopathy	ALB	H40	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2127	0	0.0	7234.0
+dilated cardiomyopathy	ALB	H41	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4454	1	0.0224517287831162	7624.5
+dilated cardiomyopathy	ALB	H56	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	585	1	0.1709401709401709	9976.0
+dilated cardiomyopathy	ALB	H57	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	326	0	0.0	10126.5
+dilated cardiomyopathy	ALB	H58	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	60	0	0.0	2919.5
+dilated cardiomyopathy	ALB	H59	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	797	1	0.1254705144291091	5468.0
+dilated cardiomyopathy	ALB	H73	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	752	0	0.0	4995.5
+dilated cardiomyopathy	ALB	H78	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1214	0	0.0	9450.0
+dilated cardiomyopathy	ALB	H79	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	12609	3	0.0237925291458482	4204.0
+dilated cardiomyopathy	ALB	H80	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	5839	2	0.0342524404863846	7309.0
+dilated cardiomyopathy	ALB	H81	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2180	0	0.0	8221.0
+dilated cardiomyopathy	ALB	IC_H01	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	868	0	0.0	7634.5
+dilated cardiomyopathy	ALB	IC_H02	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1624	0	0.0	8190.5
+dilated cardiomyopathy	ALB	IC_H03	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	35	0	0.0	3040.0
+dilated cardiomyopathy	ALB	IC_H04	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	889	0	0.0	4122.0
+dilated cardiomyopathy	RYR2	DL2	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2569	2513	97.82016348773844	1612.0
+dilated cardiomyopathy	RYR2	DL3	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	66	51	77.27272727272727	1238.5
+dilated cardiomyopathy	RYR2	DO1	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	214	199	92.99065420560748	7018.0
+dilated cardiomyopathy	RYR2	DP1	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2629	2433	92.54469379992392	2358.0
+dilated cardiomyopathy	RYR2	DP2	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1338	1306	97.60837070254112	5978.5
+dilated cardiomyopathy	RYR2	DS3	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	363	351	96.69421487603306	4946.0
+dilated cardiomyopathy	RYR2	DT4	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3979	3949	99.24604171902487	4542.0
+dilated cardiomyopathy	RYR2	H01	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2913	2681	92.03570202540337	4654.0
+dilated cardiomyopathy	RYR2	H02	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1854	1817	98.00431499460626	6405.5
+dilated cardiomyopathy	RYR2	H03	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3194	3126	97.871008140263	4570.5
+dilated cardiomyopathy	RYR2	H04	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1736	1705	98.21428571428572	7197.5
+dilated cardiomyopathy	RYR2	H05	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4094	3956	96.62921348314607	5240.0
+dilated cardiomyopathy	RYR2	H06	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3726	3526	94.6323134728932	5475.0
+dilated cardiomyopathy	RYR2	H12	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	8993	8971	99.75536528410989	7188.0
+dilated cardiomyopathy	RYR2	H13	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4384	4340	98.9963503649635	6211.0
+dilated cardiomyopathy	RYR2	H14	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3533	3515	99.49051797339372	8456.0
+dilated cardiomyopathy	RYR2	H15	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	534	522	97.75280898876404	7562.0
+dilated cardiomyopathy	RYR2	H16	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2202	2198	99.81834695731152	9077.0
+dilated cardiomyopathy	RYR2	H17	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1818	1811	99.61496149614962	7478.5
+dilated cardiomyopathy	RYR2	H18	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	952	945	99.26470588235294	8640.0
+dilated cardiomyopathy	RYR2	H19	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2400	2361	98.375	7261.5
+dilated cardiomyopathy	RYR2	H20	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2835	2811	99.15343915343917	6753.0
+dilated cardiomyopathy	RYR2	H21	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	186	179	96.23655913978494	9242.0
+dilated cardiomyopathy	RYR2	H22	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3334	3303	99.07018596280744	7120.0
+dilated cardiomyopathy	RYR2	H24	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3366	3288	97.68270944741532	4814.5
+dilated cardiomyopathy	RYR2	H25	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	5071	4937	97.3575231709722	5294.0
+dilated cardiomyopathy	RYR2	H26	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3909	3874	99.10463034024048	5508.0
+dilated cardiomyopathy	RYR2	H27	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3771	3640	96.52612039246884	6961.0
+dilated cardiomyopathy	RYR2	H28	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4036	3938	97.57185332011892	6665.5
+dilated cardiomyopathy	RYR2	H31	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	7505	7409	98.72085276482343	5960.0
+dilated cardiomyopathy	RYR2	H32	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	213	205	96.24413145539906	6555.0
+dilated cardiomyopathy	RYR2	H33	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4947	4881	98.66585809581564	5000.0
+dilated cardiomyopathy	RYR2	H34	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4402	4400	99.95456610631533	6762.5
+dilated cardiomyopathy	RYR2	H35	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3885	3858	99.3050193050193	7700.0
+dilated cardiomyopathy	RYR2	H36	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2557	2534	99.10050840829096	7057.0
+dilated cardiomyopathy	RYR2	H37	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1864	1846	99.0343347639485	7841.5
+dilated cardiomyopathy	RYR2	H39	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3215	3214	99.96889580093313	8733.0
+dilated cardiomyopathy	RYR2	H40	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2127	2111	99.2477668077104	7234.0
+dilated cardiomyopathy	RYR2	H41	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	4454	4410	99.01212393354288	7624.5
+dilated cardiomyopathy	RYR2	H56	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	585	577	98.63247863247864	9976.0
+dilated cardiomyopathy	RYR2	H57	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	326	324	99.38650306748468	10126.5
+dilated cardiomyopathy	RYR2	H58	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	60	55	91.66666666666666	2919.5
+dilated cardiomyopathy	RYR2	H59	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	797	783	98.24341279799246	5468.0
+dilated cardiomyopathy	RYR2	H73	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	752	741	98.5372340425532	4995.5
+dilated cardiomyopathy	RYR2	H78	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1214	1204	99.17627677100496	9450.0
+dilated cardiomyopathy	RYR2	H79	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	12609	12607	99.98413831390278	4204.0
+dilated cardiomyopathy	RYR2	H80	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	5839	5809	99.48621339270424	7309.0
+dilated cardiomyopathy	RYR2	H81	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2180	2175	99.77064220183486	8221.0
+dilated cardiomyopathy	RYR2	IC_H01	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	868	860	99.07834101382488	7634.5
+dilated cardiomyopathy	RYR2	IC_H02	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1624	1620	99.75369458128078	8190.5
+dilated cardiomyopathy	RYR2	IC_H03	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	35	31	88.57142857142857	3040.0
+dilated cardiomyopathy	RYR2	IC_H04	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	889	881	99.10011248593926	4122.0
+normal	PTH1R	1221	364bd0c7-f7fd-48ed-99c1-ae26872b1042	11909	162	1.360315727600974	1344.0
+normal	PTH1R	1600	364bd0c7-f7fd-48ed-99c1-ae26872b1042	10078	155	1.5380035721373289	643.0
+normal	PTH1R	1666	364bd0c7-f7fd-48ed-99c1-ae26872b1042	7028	65	0.9248719408081958	963.0
+normal	PTH1R	1681	364bd0c7-f7fd-48ed-99c1-ae26872b1042	24450	247	1.0102249488752555	953.0
+normal	PTH1R	1702	364bd0c7-f7fd-48ed-99c1-ae26872b1042	23836	233	0.977513005537842	987.0
+normal	PTH1R	1708	364bd0c7-f7fd-48ed-99c1-ae26872b1042	20700	222	1.072463768115942	874.0
+normal	PTH1R	1723	364bd0c7-f7fd-48ed-99c1-ae26872b1042	23879	292	1.2228317768750785	957.0
+normal	PTH1R	A61	d567b692-c374-4628-a508-8008f6778f22	15085	348	2.306927411335764	7125.0
+normal	PTH1R	AH1	d567b692-c374-4628-a508-8008f6778f22	22247	227	1.0203622960399157	6260.0
+normal	PTH1R	AH2	d567b692-c374-4628-a508-8008f6778f22	2768	144	5.202312138728324	9764.0
+normal	PTH1R	AV10	d567b692-c374-4628-a508-8008f6778f22	447	45	10.06711409395973	6654.0
+normal	PTH1R	AV13	d567b692-c374-4628-a508-8008f6778f22	2960	31	1.0472972972972974	4131.5
+normal	PTH1R	AV14	d567b692-c374-4628-a508-8008f6778f22	1427	56	3.9243167484232657	6548.0
+normal	PTH1R	AV3	d567b692-c374-4628-a508-8008f6778f22	870	227	26.091954022988507	10737.0
+normal	PTH1R	BRC2251	5500c673-1610-40a0-86d9-64d987ae50e6	783	92	11.749680715197956	6249.0
+normal	PTH1R	BRC2252	5500c673-1610-40a0-86d9-64d987ae50e6	926	208	22.4622030237581	8416.5
+normal	PTH1R	BRC2256	5500c673-1610-40a0-86d9-64d987ae50e6	535	49	9.158878504672897	6811.0
+normal	PTH1R	BRC2260	5500c673-1610-40a0-86d9-64d987ae50e6	364	11	3.021978021978022	3110.0
+normal	PTH1R	BRC2262	5500c673-1610-40a0-86d9-64d987ae50e6	541	48	8.872458410351202	3487.0
+normal	PTH1R	BRC2263	5500c673-1610-40a0-86d9-64d987ae50e6	265	48	18.11320754716981	7417.0
+normal	PTH1R	CB-A04	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	681	34	4.992657856093979	2470.0
+normal	PTH1R	CB-B61	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	620	26	4.193548387096775	3010.5
+normal	PTH1R	CB-B84	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	902	6	0.6651884700665188	1011.0
+normal	PTH1R	CB-C53	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1465	32	2.1843003412969284	4305.0
+normal	PTH1R	CB-C58	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	534	13	2.4344569288389515	3702.5
+normal	PTH1R	CB-D39	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1529	34	2.2236756049705693	4172.0
+normal	PTH1R	CB-E46	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1361	25	1.836884643644379	1853.0
+normal	PTH1R	CB-F35	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	781	14	1.792573623559539	4591.0
+normal	PTH1R	CB-F42	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	815	23	2.8220858895705523	3678.0
+normal	PTH1R	CB-F45	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	718	33	4.596100278551532	1825.5
+normal	PTH1R	CB-G25	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	913	20	2.190580503833516	2497.0
+normal	PTH1R	CB-G43	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1238	36	2.9079159935379644	4637.0
+normal	PTH1R	CB-H69	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	109	0	0.0	2203.0
+normal	PTH1R	CB-H80	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	757	7	0.9247027741083224	3634.0
+normal	PTH1R	CB-K68	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1615	51	3.1578947368421053	5692.0
+normal	PTH1R	CB-L45	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	973	37	3.802672147995889	3577.0
+normal	PTH1R	CB-M68	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	320	15	4.6875	2557.5
+normal	PTH1R	CB-N27	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1571	22	1.4003819223424572	1893.0
+normal	PTH1R	CB-O20	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	895	19	2.1229050279329607	1730.0
+normal	PTH1R	CB-O80	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1143	28	2.4496937882764653	5553.0
+normal	PTH1R	CB-P69	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1570	45	2.8662420382165608	7077.0
+normal	PTH1R	CB-Q34	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	767	15	1.955671447196871	2320.0
+normal	PTH1R	CB-Q37	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1098	66	6.0109289617486334	3302.5
+normal	PTH1R	CB-Q68	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	192	8	4.166666666666666	1057.0
+normal	PTH1R	CB-R32	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	583	28	4.802744425385934	4748.0
+normal	PTH1R	CB-S05	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	626	5	0.7987220447284344	4170.5
+normal	PTH1R	CB-S44	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	342	4	1.1695906432748535	6947.0
+normal	PTH1R	CB-S72	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1131	41	3.6251105216622457	3712.0
+normal	PTH1R	CB-U39	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1464	40	2.73224043715847	2582.5
+normal	PTH1R	CB-V27	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	2380	56	2.3529411764705883	3170.5
+normal	PTH1R	CB-Y27	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	391	33	8.439897698209718	3770.0
+normal	PTH1R	CB-Z78	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	980	60	6.122448979591836	3871.5
+normal	PTH1R	D1	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	8093	28	0.3459780056839244	3624.0
+normal	PTH1R	D11	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	4939	23	0.465681312006479	4935.0
+normal	PTH1R	D2	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	15030	111	0.7385229540918163	3628.5
+normal	PTH1R	D3	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	7483	66	0.8819991981825471	2739.0
+normal	PTH1R	D3	d567b692-c374-4628-a508-8008f6778f22	1377	34	2.469135802469136	8780.0
+normal	PTH1R	D4	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	9947	73	0.7338896149592842	3910.0
+normal	PTH1R	D5	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	10644	40	0.3757985719654265	2748.0
+normal	PTH1R	D6	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	7607	58	0.7624556329696333	3854.0
+normal	PTH1R	D7	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	8630	95	1.100811123986095	3150.0
+normal	PTH1R	D7	d567b692-c374-4628-a508-8008f6778f22	4975	69	1.3869346733668342	4438.0
+normal	PTH1R	D8	d567b692-c374-4628-a508-8008f6778f22	15135	369	2.4380574826560952	13317.0
+normal	PTH1R	Donor11	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	925	4	0.4324324324324324	641.0
+normal	PTH1R	Donor13	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	2071	7	0.3380009657170449	491.0
+normal	PTH1R	Donor24	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	6	0	0.0	476.0
+normal	PTH1R	Donor25	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	2	0	0.0	463.5
+normal	PTH1R	GTEX-13N11	4ed927e9-c099-49af-b8ce-a2652d069333	3117	56	1.7965992941931346	5104.0
+normal	PTH1R	GTEX-15RIE	4ed927e9-c099-49af-b8ce-a2652d069333	2526	84	3.32541567695962	2925.5
+normal	PTH1R	GTEX-1ICG6	4ed927e9-c099-49af-b8ce-a2652d069333	3976	47	1.182092555331992	2327.0
+normal	PTH1R	H2	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	6237	107	1.7155683822350487	3229.0
+normal	PTH1R	H26547	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	2928	18	0.6147540983606558	404.0
+normal	PTH1R	H27098	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	4138	8	0.1933301111648139	358.0
+normal	PTH1R	H27295	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	12149	30	0.2469339040250226	374.0
+normal	PTH1R	H27423	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	7061	25	0.3540574989378275	394.0
+normal	PTH1R	H27431	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	17191	23	0.1337909371182595	380.0
+normal	PTH1R	H27464	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	2779	7	0.2518891687657431	389.0
+normal	PTH1R	H27471	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	8796	28	0.3183265120509322	363.0
+normal	PTH1R	H27472	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	4336	12	0.2767527675276752	352.0
+normal	PTH1R	H27473	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	8498	36	0.4236290891974582	470.0
+normal	PTH1R	H3	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	11847	242	2.042711234911792	3623.0
+normal	PTH1R	H4	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	10277	238	2.315850929259512	3487.0
+normal	PTH1R	H46	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	5355	53	0.9897292250233426	6368.0
+normal	PTH1R	H49	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	8531	80	0.9377564177704842	6421.0
+normal	PTH1R	H5	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	19604	252	1.285451948581922	3527.0
+normal	PTH1R	H51	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3812	32	0.8394543546694648	9275.0
+normal	PTH1R	H53	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	5307	46	0.8667797248916526	7729.0
+normal	PTH1R	H55	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2942	22	0.7477906186267845	7785.5
+normal	PTH1R	H6	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	13858	191	1.3782652619425602	3967.5
+normal	PTH1R	H67	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1781	20	1.1229646266142617	8381.0
+normal	PTH1R	H7	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	14576	210	1.440724478594951	3066.0
+normal	PTH1R	H_ZC-11-292	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1810	4	0.2209944751381215	4063.5
+normal	PTH1R	NC1	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	377	8	2.122015915119363	69768.0
+normal	PTH1R	NC2	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	436	20	4.587155963302752	93911.5
+normal	PTH1R	P1	1c739a3e-c3f5-49d5-98e0-73975e751201	3880	31	0.7989690721649484	9071.5
+normal	PTH1R	P17	1c739a3e-c3f5-49d5-98e0-73975e751201	3996	28	0.7007007007007007	11451.0
+normal	PTH1R	P7	1c739a3e-c3f5-49d5-98e0-73975e751201	6478	49	0.7564062982401976	9124.5
+normal	PTH1R	P8	1c739a3e-c3f5-49d5-98e0-73975e751201	3956	34	0.8594539939332658	12095.0
+normal	PTH1R	PH-A45	f1606894-59df-4794-a37f-baa7c6fb6de1	1830	32	1.7486338797814207	3094.0
+normal	PTH1R	PH-A75	f1606894-59df-4794-a37f-baa7c6fb6de1	1918	46	2.398331595411887	2540.5
+normal	PTH1R	PH-A77	f1606894-59df-4794-a37f-baa7c6fb6de1	1965	48	2.442748091603053	2575.0
+normal	PTH1R	PH-A91	f1606894-59df-4794-a37f-baa7c6fb6de1	3541	114	3.219429539678057	2432.0
+normal	PTH1R	PH-B54	f1606894-59df-4794-a37f-baa7c6fb6de1	1396	32	2.292263610315186	4215.5
+normal	PTH1R	PH-D97	f1606894-59df-4794-a37f-baa7c6fb6de1	1460	39	2.671232876712329	4712.0
+normal	PTH1R	PH-E78	f1606894-59df-4794-a37f-baa7c6fb6de1	970	46	4.742268041237113	6812.0
+normal	PTH1R	PH-F24	f1606894-59df-4794-a37f-baa7c6fb6de1	1611	31	1.9242706393544384	2743.0
+normal	PTH1R	PH-G23	f1606894-59df-4794-a37f-baa7c6fb6de1	1386	31	2.236652236652237	3056.5
+normal	PTH1R	PH-G50	f1606894-59df-4794-a37f-baa7c6fb6de1	1967	63	3.202846975088968	2719.0
+normal	PTH1R	PH-G54	f1606894-59df-4794-a37f-baa7c6fb6de1	1706	51	2.9894490035169987	2133.0
+normal	PTH1R	PH-H39	f1606894-59df-4794-a37f-baa7c6fb6de1	1665	47	2.8228228228228227	3473.0
+normal	PTH1R	PH-H91	f1606894-59df-4794-a37f-baa7c6fb6de1	1574	35	2.223634053367217	3460.0
+normal	PTH1R	PH-I18	f1606894-59df-4794-a37f-baa7c6fb6de1	2223	74	3.3288349077822765	2648.0
+normal	PTH1R	PH-I28	f1606894-59df-4794-a37f-baa7c6fb6de1	1351	42	3.1088082901554404	4946.0
+normal	PTH1R	PH-I32	f1606894-59df-4794-a37f-baa7c6fb6de1	1612	92	5.707196029776675	2715.5
+normal	PTH1R	PH-K48	f1606894-59df-4794-a37f-baa7c6fb6de1	1706	50	2.9308323563892147	2772.5
+normal	PTH1R	PH-L16	f1606894-59df-4794-a37f-baa7c6fb6de1	843	20	2.372479240806643	2213.0
+normal	PTH1R	PH-L22	f1606894-59df-4794-a37f-baa7c6fb6de1	1354	31	2.2895125553914326	2209.5
+normal	PTH1R	PH-N33	f1606894-59df-4794-a37f-baa7c6fb6de1	1838	42	2.2850924918389555	2321.5
+normal	PTH1R	PH-O14	f1606894-59df-4794-a37f-baa7c6fb6de1	1301	19	1.4604150653343582	1956.0
+normal	PTH1R	PH-P12	f1606894-59df-4794-a37f-baa7c6fb6de1	1658	74	4.463208685162847	3445.5
+normal	PTH1R	PH-P77	f1606894-59df-4794-a37f-baa7c6fb6de1	1734	43	2.4798154555940024	3076.5
+normal	PTH1R	PH-P86	f1606894-59df-4794-a37f-baa7c6fb6de1	1349	44	3.261675315048184	3426.0
+normal	PTH1R	PH-Q25	f1606894-59df-4794-a37f-baa7c6fb6de1	864	70	8.101851851851851	2903.5
+normal	PTH1R	PH-R16	f1606894-59df-4794-a37f-baa7c6fb6de1	1994	37	1.855566700100301	2345.5
+normal	PTH1R	PH-T38	f1606894-59df-4794-a37f-baa7c6fb6de1	1201	49	4.079933388842632	2759.0
+normal	PTH1R	PH-X61	f1606894-59df-4794-a37f-baa7c6fb6de1	1218	36	2.955665024630542	4886.5
+normal	PTH1R	PH-Y87	f1606894-59df-4794-a37f-baa7c6fb6de1	2724	78	2.8634361233480177	4867.0
+normal	PTH1R	SAMN15889151	99e317c0-1fab-4f73-b511-859e752fd1c3	3639	268	7.364660621049738	4484.0
+normal	PTH1R	SAMN15889152	99e317c0-1fab-4f73-b511-859e752fd1c3	2180	46	2.1100917431192663	17191.5
+normal	PTH1R	SAMN15889153	99e317c0-1fab-4f73-b511-859e752fd1c3	1057	10	0.9460737937559128	13101.0
+normal	PTH1R	SAMN15889154	99e317c0-1fab-4f73-b511-859e752fd1c3	5097	242	4.747890916225231	14783.0
+normal	PTH1R	SAMN15889155	99e317c0-1fab-4f73-b511-859e752fd1c3	8550	281	3.286549707602339	10132.0
+normal	PTH1R	SAMN15889156	99e317c0-1fab-4f73-b511-859e752fd1c3	5471	148	2.705172728934381	11328.0
+normal	PTH1R	SAMN15889157	99e317c0-1fab-4f73-b511-859e752fd1c3	348	28	8.045977011494253	6137.0
+normal	PTH1R	SAMN15889158	99e317c0-1fab-4f73-b511-859e752fd1c3	530	7	1.3207547169811322	34809.5
+normal	PTH1R	SAMN15889159	99e317c0-1fab-4f73-b511-859e752fd1c3	1760	13	0.7386363636363636	20735.5
+normal	PTH1R	TSP12	53d208b0-2cfd-4366-9866-c3c6114081bc	7885	3689	46.785034876347495	21355.0
+normal	PTH1R	TSP14	53d208b0-2cfd-4366-9866-c3c6114081bc	36	1	2.7777777777777777	369329.5
+normal	PTH1R	TSP2	53d208b0-2cfd-4366-9866-c3c6114081bc	4	1	25.0	8077.0
+normal	PTH1R	TSP21	53d208b0-2cfd-4366-9866-c3c6114081bc	318	11	3.459119496855346	5679.0
+normal	PTH1R	TSP25	53d208b0-2cfd-4366-9866-c3c6114081bc	75	5	6.666666666666667	5689.0
+normal	PTH1R	TSP27	53d208b0-2cfd-4366-9866-c3c6114081bc	97	2	2.061855670103093	4302.0
+normal	PTH1R	TWCM-10-68	364bd0c7-f7fd-48ed-99c1-ae26872b1042	693	2	0.2886002886002886	5893.0
+normal	PTH1R	TWCM-11-103	364bd0c7-f7fd-48ed-99c1-ae26872b1042	2656	37	1.3930722891566265	3628.5
+normal	PTH1R	TWCM-11-104	364bd0c7-f7fd-48ed-99c1-ae26872b1042	544	2	0.3676470588235294	4663.0
+normal	PTH1R	TWCM-11-192	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1178	7	0.5942275042444821	4887.5
+normal	PTH1R	TWCM-11-256	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1734	5	0.2883506343713956	5847.5
+normal	PTH1R	TWCM-11-264	364bd0c7-f7fd-48ed-99c1-ae26872b1042	3153	10	0.3171582619727244	5313.0
+normal	PTH1R	TWCM-11-41	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1834	3	0.163576881134133	3683.0
+normal	PTH1R	TWCM-11-42	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1067	13	1.218369259606373	6165.0
+normal	PTH1R	TWCM-11-74	364bd0c7-f7fd-48ed-99c1-ae26872b1042	452	0	0.0	6286.5
+normal	PTH1R	TWCM-11-78	364bd0c7-f7fd-48ed-99c1-ae26872b1042	3511	29	0.8259755055539733	5691.0
+normal	PTH1R	TWCM-11-82	364bd0c7-f7fd-48ed-99c1-ae26872b1042	856	5	0.5841121495327103	5459.0
+normal	PTH1R	TWCM-13-1	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1041	10	0.9606147934678196	5694.0
+normal	PTH1R	TWCM-13-101	364bd0c7-f7fd-48ed-99c1-ae26872b1042	2753	2	0.0726480203414457	3350.0
+normal	PTH1R	TWCM-13-104	364bd0c7-f7fd-48ed-99c1-ae26872b1042	365	1	0.273972602739726	6159.0
+normal	PTH1R	TWCM-13-132	364bd0c7-f7fd-48ed-99c1-ae26872b1042	429	4	0.9324009324009324	5267.0
+normal	PTH1R	TWCM-13-152	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1605	5	0.3115264797507788	5771.0
+normal	PTH1R	TWCM-13-168	364bd0c7-f7fd-48ed-99c1-ae26872b1042	531	3	0.5649717514124294	6127.0
+normal	PTH1R	TWCM-13-192	364bd0c7-f7fd-48ed-99c1-ae26872b1042	773	8	1.034928848641656	4556.0
+normal	PTH1R	TWCM-13-36	364bd0c7-f7fd-48ed-99c1-ae26872b1042	2624	15	0.5716463414634146	4323.5
+normal	PTH1R	TWCM-13-80	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1073	7	0.65237651444548	6009.0
+normal	PTH1R	TWCM-13-96	364bd0c7-f7fd-48ed-99c1-ae26872b1042	2053	9	0.438382854359474	4956.0
+normal	PTH1R	TWCM-14-173	364bd0c7-f7fd-48ed-99c1-ae26872b1042	991	5	0.5045408678102926	5826.0
+normal	PTH1R	alexsc	5500c673-1610-40a0-86d9-64d987ae50e6	462	17	3.67965367965368	6591.5
+normal	PTH1R	donor_2207	2e9d2f32-4cfb-49b5-b990-cbf4c241214e	1193	7	0.586756077116513	5440.0
+normal	PTH1R	donor_2336	2e9d2f32-4cfb-49b5-b990-cbf4c241214e	3264	12	0.3676470588235294	6052.5
+normal	PTH1R	donor_3231	2e9d2f32-4cfb-49b5-b990-cbf4c241214e	3675	26	0.7074829931972789	5292.0
+normal	RGS5	1221	364bd0c7-f7fd-48ed-99c1-ae26872b1042	11909	914	7.674867747082039	1344.0
+normal	RGS5	1600	364bd0c7-f7fd-48ed-99c1-ae26872b1042	10078	616	6.112323873784481	643.0
+normal	RGS5	1666	364bd0c7-f7fd-48ed-99c1-ae26872b1042	7028	407	5.791121229368241	963.0
+normal	RGS5	1681	364bd0c7-f7fd-48ed-99c1-ae26872b1042	24450	2173	8.887525562372188	953.0
+normal	RGS5	1702	364bd0c7-f7fd-48ed-99c1-ae26872b1042	23836	1295	5.432958550092297	987.0
+normal	RGS5	1708	364bd0c7-f7fd-48ed-99c1-ae26872b1042	20700	1286	6.21256038647343	874.0
+normal	RGS5	1723	364bd0c7-f7fd-48ed-99c1-ae26872b1042	23879	1371	5.741446459231961	957.0
+normal	RGS5	A61	d567b692-c374-4628-a508-8008f6778f22	15085	1428	9.466357308584689	7125.0
+normal	RGS5	AH1	d567b692-c374-4628-a508-8008f6778f22	22247	1346	6.050253966826988	6260.0
+normal	RGS5	AH2	d567b692-c374-4628-a508-8008f6778f22	2768	91	3.2875722543352603	9764.0
+normal	RGS5	AV10	d567b692-c374-4628-a508-8008f6778f22	447	21	4.697986577181208	6654.0
+normal	RGS5	AV13	d567b692-c374-4628-a508-8008f6778f22	2960	90	3.040540540540541	4131.5
+normal	RGS5	AV14	d567b692-c374-4628-a508-8008f6778f22	1427	56	3.9243167484232657	6548.0
+normal	RGS5	AV3	d567b692-c374-4628-a508-8008f6778f22	870	86	9.885057471264368	10737.0
+normal	RGS5	BRC2251	5500c673-1610-40a0-86d9-64d987ae50e6	783	194	24.776500638569605	6249.0
+normal	RGS5	BRC2252	5500c673-1610-40a0-86d9-64d987ae50e6	926	217	23.4341252699784	8416.5
+normal	RGS5	BRC2256	5500c673-1610-40a0-86d9-64d987ae50e6	535	159	29.719626168224305	6811.0
+normal	RGS5	BRC2260	5500c673-1610-40a0-86d9-64d987ae50e6	364	76	20.87912087912088	3110.0
+normal	RGS5	BRC2262	5500c673-1610-40a0-86d9-64d987ae50e6	541	67	12.384473197781883	3487.0
+normal	RGS5	BRC2263	5500c673-1610-40a0-86d9-64d987ae50e6	265	83	31.32075471698113	7417.0
+normal	RGS5	CB-A04	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	681	48	7.048458149779736	2470.0
+normal	RGS5	CB-B61	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	620	42	6.774193548387098	3010.5
+normal	RGS5	CB-B84	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	902	30	3.325942350332594	1011.0
+normal	RGS5	CB-C53	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1465	192	13.10580204778157	4305.0
+normal	RGS5	CB-C58	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	534	174	32.58426966292135	3702.5
+normal	RGS5	CB-D39	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1529	145	9.48332243296272	4172.0
+normal	RGS5	CB-E46	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1361	69	5.069801616458487	1853.0
+normal	RGS5	CB-F35	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	781	85	10.88348271446863	4591.0
+normal	RGS5	CB-F42	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	815	111	13.61963190184049	3678.0
+normal	RGS5	CB-F45	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	718	58	8.07799442896936	1825.5
+normal	RGS5	CB-G25	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	913	93	10.186199342825848	2497.0
+normal	RGS5	CB-G43	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1238	158	12.762520193861066	4637.0
+normal	RGS5	CB-H69	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	109	3	2.752293577981652	2203.0
+normal	RGS5	CB-H80	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	757	51	6.737120211360634	3634.0
+normal	RGS5	CB-K68	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1615	285	17.647058823529413	5692.0
+normal	RGS5	CB-L45	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	973	64	6.5775950668037	3577.0
+normal	RGS5	CB-M68	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	320	15	4.6875	2557.5
+normal	RGS5	CB-N27	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1571	135	8.593252705283259	1893.0
+normal	RGS5	CB-O20	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	895	112	12.513966480446928	1730.0
+normal	RGS5	CB-O80	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1143	159	13.910761154855644	5553.0
+normal	RGS5	CB-P69	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1570	255	16.24203821656051	7077.0
+normal	RGS5	CB-Q34	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	767	77	10.039113428943937	2320.0
+normal	RGS5	CB-Q37	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1098	107	9.744990892531876	3302.5
+normal	RGS5	CB-Q68	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	192	5	2.604166666666667	1057.0
+normal	RGS5	CB-R32	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	583	55	9.433962264150944	4748.0
+normal	RGS5	CB-S05	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	626	84	13.4185303514377	4170.5
+normal	RGS5	CB-S44	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	342	30	8.771929824561402	6947.0
+normal	RGS5	CB-S72	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1131	92	8.134394341290893	3712.0
+normal	RGS5	CB-U39	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1464	138	9.42622950819672	2582.5
+normal	RGS5	CB-V27	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	2380	431	18.10924369747899	3170.5
+normal	RGS5	CB-Y27	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	391	49	12.531969309462914	3770.0
+normal	RGS5	CB-Z78	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	980	84	8.571428571428571	3871.5
+normal	RGS5	D1	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	8093	215	2.6566168293587054	3624.0
+normal	RGS5	D11	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	4939	82	1.660255112370925	4935.0
+normal	RGS5	D2	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	15030	512	3.406520292747837	3628.5
+normal	RGS5	D3	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	7483	195	2.60590672190298	2739.0
+normal	RGS5	D3	d567b692-c374-4628-a508-8008f6778f22	1377	57	4.139433551198257	8780.0
+normal	RGS5	D4	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	9947	584	5.871116919674273	3910.0
+normal	RGS5	D5	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	10644	314	2.950018789928598	2748.0
+normal	RGS5	D6	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	7607	516	6.783225976074668	3854.0
+normal	RGS5	D7	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	8630	556	6.442641946697567	3150.0
+normal	RGS5	D7	d567b692-c374-4628-a508-8008f6778f22	4975	187	3.758793969849246	4438.0
+normal	RGS5	D8	d567b692-c374-4628-a508-8008f6778f22	15135	2379	15.718533201189295	13317.0
+normal	RGS5	Donor11	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	925	0	0.0	641.0
+normal	RGS5	Donor13	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	2071	0	0.0	491.0
+normal	RGS5	Donor24	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	6	0	0.0	476.0
+normal	RGS5	Donor25	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	2	0	0.0	463.5
+normal	RGS5	GTEX-13N11	4ed927e9-c099-49af-b8ce-a2652d069333	3117	153	4.908565928777671	5104.0
+normal	RGS5	GTEX-15RIE	4ed927e9-c099-49af-b8ce-a2652d069333	2526	137	5.423594615993666	2925.5
+normal	RGS5	GTEX-1ICG6	4ed927e9-c099-49af-b8ce-a2652d069333	3976	217	5.457746478873239	2327.0
+normal	RGS5	H2	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	6237	186	2.982202982202982	3229.0
+normal	RGS5	H26547	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	2928	147	5.020491803278689	404.0
+normal	RGS5	H27098	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	4138	297	7.177380376993717	358.0
+normal	RGS5	H27295	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	12149	712	5.860564655527204	374.0
+normal	RGS5	H27423	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	7061	634	8.978898173063305	394.0
+normal	RGS5	H27431	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	17191	1207	7.0211157000756215	380.0
+normal	RGS5	H27464	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	2779	150	5.397625044980209	389.0
+normal	RGS5	H27471	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	8796	560	6.366530241018645	363.0
+normal	RGS5	H27472	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	4336	327	7.541512915129152	352.0
+normal	RGS5	H27473	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	8498	798	9.390444810543658	470.0
+normal	RGS5	H3	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	11847	547	4.617202667341943	3623.0
+normal	RGS5	H4	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	10277	468	4.553858129804418	3487.0
+normal	RGS5	H46	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	5355	209	3.902894491129785	6368.0
+normal	RGS5	H49	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	8531	486	5.696870237955691	6421.0
+normal	RGS5	H5	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	19604	892	4.550091817996328	3527.0
+normal	RGS5	H51	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3812	230	6.033578174186779	9275.0
+normal	RGS5	H53	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	5307	257	4.842660636894667	7729.0
+normal	RGS5	H55	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2942	178	6.050305914343984	7785.5
+normal	RGS5	H6	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	13858	462	3.3338144032327897	3967.5
+normal	RGS5	H67	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1781	58	3.256597417181359	8381.0
+normal	RGS5	H7	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	14576	457	3.135290889132821	3066.0
+normal	RGS5	H_ZC-11-292	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1810	75	4.143646408839778	4063.5
+normal	RGS5	NC1	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	377	263	69.76127320954907	69768.0
+normal	RGS5	NC2	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	436	293	67.20183486238533	93911.5
+normal	RGS5	P1	1c739a3e-c3f5-49d5-98e0-73975e751201	3880	509	13.11855670103093	9071.5
+normal	RGS5	P17	1c739a3e-c3f5-49d5-98e0-73975e751201	3996	824	20.62062062062062	11451.0
+normal	RGS5	P7	1c739a3e-c3f5-49d5-98e0-73975e751201	6478	565	8.72182772460636	9124.5
+normal	RGS5	P8	1c739a3e-c3f5-49d5-98e0-73975e751201	3956	445	11.248736097067743	12095.0
+normal	RGS5	PH-A45	f1606894-59df-4794-a37f-baa7c6fb6de1	1830	287	15.683060109289618	3094.0
+normal	RGS5	PH-A75	f1606894-59df-4794-a37f-baa7c6fb6de1	1918	179	9.332638164754952	2540.5
+normal	RGS5	PH-A77	f1606894-59df-4794-a37f-baa7c6fb6de1	1965	138	7.022900763358779	2575.0
+normal	RGS5	PH-A91	f1606894-59df-4794-a37f-baa7c6fb6de1	3541	265	7.483761649251623	2432.0
+normal	RGS5	PH-B54	f1606894-59df-4794-a37f-baa7c6fb6de1	1396	139	9.95702005730659	4215.5
+normal	RGS5	PH-D97	f1606894-59df-4794-a37f-baa7c6fb6de1	1460	162	11.095890410958903	4712.0
+normal	RGS5	PH-E78	f1606894-59df-4794-a37f-baa7c6fb6de1	970	189	19.48453608247423	6812.0
+normal	RGS5	PH-F24	f1606894-59df-4794-a37f-baa7c6fb6de1	1611	190	11.793916821849782	2743.0
+normal	RGS5	PH-G23	f1606894-59df-4794-a37f-baa7c6fb6de1	1386	228	16.450216450216452	3056.5
+normal	RGS5	PH-G50	f1606894-59df-4794-a37f-baa7c6fb6de1	1967	294	14.94661921708185	2719.0
+normal	RGS5	PH-G54	f1606894-59df-4794-a37f-baa7c6fb6de1	1706	88	5.1582649472450175	2133.0
+normal	RGS5	PH-H39	f1606894-59df-4794-a37f-baa7c6fb6de1	1665	140	8.408408408408409	3473.0
+normal	RGS5	PH-H91	f1606894-59df-4794-a37f-baa7c6fb6de1	1574	164	10.419313850063531	3460.0
+normal	RGS5	PH-I18	f1606894-59df-4794-a37f-baa7c6fb6de1	2223	139	6.25281151596941	2648.0
+normal	RGS5	PH-I28	f1606894-59df-4794-a37f-baa7c6fb6de1	1351	333	24.64840858623242	4946.0
+normal	RGS5	PH-I32	f1606894-59df-4794-a37f-baa7c6fb6de1	1612	324	20.099255583126556	2715.5
+normal	RGS5	PH-K48	f1606894-59df-4794-a37f-baa7c6fb6de1	1706	169	9.906213364595546	2772.5
+normal	RGS5	PH-L16	f1606894-59df-4794-a37f-baa7c6fb6de1	843	49	5.812574139976276	2213.0
+normal	RGS5	PH-L22	f1606894-59df-4794-a37f-baa7c6fb6de1	1354	88	6.499261447562777	2209.5
+normal	RGS5	PH-N33	f1606894-59df-4794-a37f-baa7c6fb6de1	1838	337	18.33514689880305	2321.5
+normal	RGS5	PH-O14	f1606894-59df-4794-a37f-baa7c6fb6de1	1301	135	10.376633358954647	1956.0
+normal	RGS5	PH-P12	f1606894-59df-4794-a37f-baa7c6fb6de1	1658	378	22.798552472858866	3445.5
+normal	RGS5	PH-P77	f1606894-59df-4794-a37f-baa7c6fb6de1	1734	186	10.726643598615915	3076.5
+normal	RGS5	PH-P86	f1606894-59df-4794-a37f-baa7c6fb6de1	1349	205	15.196441808747222	3426.0
+normal	RGS5	PH-Q25	f1606894-59df-4794-a37f-baa7c6fb6de1	864	31	3.587962962962963	2903.5
+normal	RGS5	PH-R16	f1606894-59df-4794-a37f-baa7c6fb6de1	1994	176	8.826479438314944	2345.5
+normal	RGS5	PH-T38	f1606894-59df-4794-a37f-baa7c6fb6de1	1201	74	6.161532056619484	2759.0
+normal	RGS5	PH-X61	f1606894-59df-4794-a37f-baa7c6fb6de1	1218	194	15.92775041050903	4886.5
+normal	RGS5	PH-Y87	f1606894-59df-4794-a37f-baa7c6fb6de1	2724	629	23.091042584434653	4867.0
+normal	RGS5	SAMN15889151	99e317c0-1fab-4f73-b511-859e752fd1c3	3639	1234	33.91041494916186	4484.0
+normal	RGS5	SAMN15889152	99e317c0-1fab-4f73-b511-859e752fd1c3	2180	189	8.669724770642203	17191.5
+normal	RGS5	SAMN15889153	99e317c0-1fab-4f73-b511-859e752fd1c3	1057	17	1.608325449385052	13101.0
+normal	RGS5	SAMN15889154	99e317c0-1fab-4f73-b511-859e752fd1c3	5097	1037	20.34530115754365	14783.0
+normal	RGS5	SAMN15889155	99e317c0-1fab-4f73-b511-859e752fd1c3	8550	1476	17.263157894736842	10132.0
+normal	RGS5	SAMN15889156	99e317c0-1fab-4f73-b511-859e752fd1c3	5471	907	16.578322061780295	11328.0
+normal	RGS5	SAMN15889157	99e317c0-1fab-4f73-b511-859e752fd1c3	348	102	29.310344827586203	6137.0
+normal	RGS5	SAMN15889158	99e317c0-1fab-4f73-b511-859e752fd1c3	530	28	5.283018867924529	34809.5
+normal	RGS5	SAMN15889159	99e317c0-1fab-4f73-b511-859e752fd1c3	1760	44	2.5	20735.5
+normal	RGS5	TSP12	53d208b0-2cfd-4366-9866-c3c6114081bc	7885	4537	57.53963221306277	21355.0
+normal	RGS5	TSP14	53d208b0-2cfd-4366-9866-c3c6114081bc	36	1	2.7777777777777777	369329.5
+normal	RGS5	TSP2	53d208b0-2cfd-4366-9866-c3c6114081bc	4	1	25.0	8077.0
+normal	RGS5	TSP21	53d208b0-2cfd-4366-9866-c3c6114081bc	318	49	15.40880503144654	5679.0
+normal	RGS5	TSP25	53d208b0-2cfd-4366-9866-c3c6114081bc	75	6	8.0	5689.0
+normal	RGS5	TSP27	53d208b0-2cfd-4366-9866-c3c6114081bc	97	10	10.309278350515465	4302.0
+normal	RGS5	TWCM-10-68	364bd0c7-f7fd-48ed-99c1-ae26872b1042	693	54	7.792207792207792	5893.0
+normal	RGS5	TWCM-11-103	364bd0c7-f7fd-48ed-99c1-ae26872b1042	2656	146	5.496987951807228	3628.5
+normal	RGS5	TWCM-11-104	364bd0c7-f7fd-48ed-99c1-ae26872b1042	544	43	7.904411764705882	4663.0
+normal	RGS5	TWCM-11-192	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1178	75	6.36672325976231	4887.5
+normal	RGS5	TWCM-11-256	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1734	105	6.055363321799308	5847.5
+normal	RGS5	TWCM-11-264	364bd0c7-f7fd-48ed-99c1-ae26872b1042	3153	409	12.971772914684426	5313.0
+normal	RGS5	TWCM-11-41	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1834	82	4.471101417666303	3683.0
+normal	RGS5	TWCM-11-42	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1067	105	9.840674789128398	6165.0
+normal	RGS5	TWCM-11-74	364bd0c7-f7fd-48ed-99c1-ae26872b1042	452	18	3.982300884955752	6286.5
+normal	RGS5	TWCM-11-78	364bd0c7-f7fd-48ed-99c1-ae26872b1042	3511	332	9.455995442893762	5691.0
+normal	RGS5	TWCM-11-82	364bd0c7-f7fd-48ed-99c1-ae26872b1042	856	59	6.892523364485981	5459.0
+normal	RGS5	TWCM-13-1	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1041	90	8.645533141210375	5694.0
+normal	RGS5	TWCM-13-101	364bd0c7-f7fd-48ed-99c1-ae26872b1042	2753	137	4.97638939338903	3350.0
+normal	RGS5	TWCM-13-104	364bd0c7-f7fd-48ed-99c1-ae26872b1042	365	32	8.767123287671232	6159.0
+normal	RGS5	TWCM-13-132	364bd0c7-f7fd-48ed-99c1-ae26872b1042	429	23	5.361305361305361	5267.0
+normal	RGS5	TWCM-13-152	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1605	118	7.35202492211838	5771.0
+normal	RGS5	TWCM-13-168	364bd0c7-f7fd-48ed-99c1-ae26872b1042	531	71	13.370998116760829	6127.0
+normal	RGS5	TWCM-13-192	364bd0c7-f7fd-48ed-99c1-ae26872b1042	773	69	8.926261319534282	4556.0
+normal	RGS5	TWCM-13-36	364bd0c7-f7fd-48ed-99c1-ae26872b1042	2624	165	6.288109756097561	4323.5
+normal	RGS5	TWCM-13-80	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1073	100	9.319664492078283	6009.0
+normal	RGS5	TWCM-13-96	364bd0c7-f7fd-48ed-99c1-ae26872b1042	2053	103	5.01704822211398	4956.0
+normal	RGS5	TWCM-14-173	364bd0c7-f7fd-48ed-99c1-ae26872b1042	991	63	6.357214934409687	5826.0
+normal	RGS5	alexsc	5500c673-1610-40a0-86d9-64d987ae50e6	462	143	30.952380952380956	6591.5
+normal	RGS5	donor_2207	2e9d2f32-4cfb-49b5-b990-cbf4c241214e	1193	93	7.795473595976529	5440.0
+normal	RGS5	donor_2336	2e9d2f32-4cfb-49b5-b990-cbf4c241214e	3264	212	6.495098039215687	6052.5
+normal	RGS5	donor_3231	2e9d2f32-4cfb-49b5-b990-cbf4c241214e	3675	203	5.523809523809524	5292.0
+normal	NOTCH3	1221	364bd0c7-f7fd-48ed-99c1-ae26872b1042	11909	95	0.7977160130993366	1344.0
+normal	NOTCH3	1600	364bd0c7-f7fd-48ed-99c1-ae26872b1042	10078	104	1.0319507838856916	643.0
+normal	NOTCH3	1666	364bd0c7-f7fd-48ed-99c1-ae26872b1042	7028	162	2.305065452475811	963.0
+normal	NOTCH3	1681	364bd0c7-f7fd-48ed-99c1-ae26872b1042	24450	202	0.8261758691206544	953.0
+normal	NOTCH3	1702	364bd0c7-f7fd-48ed-99c1-ae26872b1042	23836	270	1.1327403926833362	987.0
+normal	NOTCH3	1708	364bd0c7-f7fd-48ed-99c1-ae26872b1042	20700	302	1.458937198067633	874.0
+normal	NOTCH3	1723	364bd0c7-f7fd-48ed-99c1-ae26872b1042	23879	235	0.9841283135809706	957.0
+normal	NOTCH3	A61	d567b692-c374-4628-a508-8008f6778f22	15085	124	0.8220086178322837	7125.0
+normal	NOTCH3	AH1	d567b692-c374-4628-a508-8008f6778f22	22247	117	0.5259136063289432	6260.0
+normal	NOTCH3	AH2	d567b692-c374-4628-a508-8008f6778f22	2768	25	0.9031791907514451	9764.0
+normal	NOTCH3	AV10	d567b692-c374-4628-a508-8008f6778f22	447	4	0.8948545861297539	6654.0
+normal	NOTCH3	AV13	d567b692-c374-4628-a508-8008f6778f22	2960	9	0.304054054054054	4131.5
+normal	NOTCH3	AV14	d567b692-c374-4628-a508-8008f6778f22	1427	10	0.7007708479327259	6548.0
+normal	NOTCH3	AV3	d567b692-c374-4628-a508-8008f6778f22	870	2	0.2298850574712643	10737.0
+normal	NOTCH3	BRC2251	5500c673-1610-40a0-86d9-64d987ae50e6	783	18	2.2988505747126435	6249.0
+normal	NOTCH3	BRC2252	5500c673-1610-40a0-86d9-64d987ae50e6	926	18	1.9438444924406049	8416.5
+normal	NOTCH3	BRC2256	5500c673-1610-40a0-86d9-64d987ae50e6	535	12	2.2429906542056077	6811.0
+normal	NOTCH3	BRC2260	5500c673-1610-40a0-86d9-64d987ae50e6	364	8	2.197802197802198	3110.0
+normal	NOTCH3	BRC2262	5500c673-1610-40a0-86d9-64d987ae50e6	541	5	0.9242144177449167	3487.0
+normal	NOTCH3	BRC2263	5500c673-1610-40a0-86d9-64d987ae50e6	265	12	4.528301886792453	7417.0
+normal	NOTCH3	CB-A04	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	681	2	0.2936857562408223	2470.0
+normal	NOTCH3	CB-B61	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	620	0	0.0	3010.5
+normal	NOTCH3	CB-B84	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	902	4	0.4434589800443459	1011.0
+normal	NOTCH3	CB-C53	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1465	27	1.8430034129692836	4305.0
+normal	NOTCH3	CB-C58	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	534	16	2.9962546816479403	3702.5
+normal	NOTCH3	CB-D39	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1529	19	1.2426422498364944	4172.0
+normal	NOTCH3	CB-E46	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1361	17	1.2490815576781775	1853.0
+normal	NOTCH3	CB-F35	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	781	20	2.560819462227913	4591.0
+normal	NOTCH3	CB-F42	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	815	12	1.4723926380368098	3678.0
+normal	NOTCH3	CB-F45	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	718	7	0.9749303621169916	1825.5
+normal	NOTCH3	CB-G25	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	913	12	1.3143483023001097	2497.0
+normal	NOTCH3	CB-G43	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1238	17	1.3731825525040386	4637.0
+normal	NOTCH3	CB-H69	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	109	0	0.0	2203.0
+normal	NOTCH3	CB-H80	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	757	4	0.5284015852047557	3634.0
+normal	NOTCH3	CB-K68	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1615	16	0.9907120743034056	5692.0
+normal	NOTCH3	CB-L45	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	973	8	0.8221993833504625	3577.0
+normal	NOTCH3	CB-M68	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	320	1	0.3125	2557.5
+normal	NOTCH3	CB-N27	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1571	8	0.5092297899427116	1893.0
+normal	NOTCH3	CB-O20	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	895	7	0.782122905027933	1730.0
+normal	NOTCH3	CB-O80	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1143	9	0.7874015748031495	5553.0
+normal	NOTCH3	CB-P69	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1570	14	0.89171974522293	7077.0
+normal	NOTCH3	CB-Q34	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	767	4	0.5215123859191656	2320.0
+normal	NOTCH3	CB-Q37	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1098	26	2.3679417122040074	3302.5
+normal	NOTCH3	CB-Q68	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	192	3	1.5625	1057.0
+normal	NOTCH3	CB-R32	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	583	2	0.3430531732418524	4748.0
+normal	NOTCH3	CB-S05	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	626	13	2.07667731629393	4170.5
+normal	NOTCH3	CB-S44	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	342	3	0.8771929824561403	6947.0
+normal	NOTCH3	CB-S72	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1131	8	0.707338638373121	3712.0
+normal	NOTCH3	CB-U39	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1464	6	0.4098360655737705	2582.5
+normal	NOTCH3	CB-V27	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	2380	26	1.092436974789916	3170.5
+normal	NOTCH3	CB-Y27	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	391	10	2.557544757033248	3770.0
+normal	NOTCH3	CB-Z78	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	980	9	0.9183673469387756	3871.5
+normal	NOTCH3	D1	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	8093	45	0.5560360805634499	3624.0
+normal	NOTCH3	D11	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	4939	21	0.4251872848754809	4935.0
+normal	NOTCH3	D2	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	15030	207	1.377245508982036	3628.5
+normal	NOTCH3	D3	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	7483	92	1.2294534277696112	2739.0
+normal	NOTCH3	D3	d567b692-c374-4628-a508-8008f6778f22	1377	38	2.7596223674655045	8780.0
+normal	NOTCH3	D4	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	9947	115	1.1561274756207902	3910.0
+normal	NOTCH3	D5	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	10644	115	1.0804208944006013	2748.0
+normal	NOTCH3	D6	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	7607	117	1.5380570527146051	3854.0
+normal	NOTCH3	D7	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	8630	244	2.827346465816918	3150.0
+normal	NOTCH3	D7	d567b692-c374-4628-a508-8008f6778f22	4975	39	0.7839195979899497	4438.0
+normal	NOTCH3	D8	d567b692-c374-4628-a508-8008f6778f22	15135	107	0.7069705979517674	13317.0
+normal	NOTCH3	Donor11	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	925	9	0.9729729729729728	641.0
+normal	NOTCH3	Donor13	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	2071	20	0.9657170449058424	491.0
+normal	NOTCH3	Donor24	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	6	0	0.0	476.0
+normal	NOTCH3	Donor25	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	2	0	0.0	463.5
+normal	NOTCH3	GTEX-13N11	4ed927e9-c099-49af-b8ce-a2652d069333	3117	45	1.4436958614051971	5104.0
+normal	NOTCH3	GTEX-15RIE	4ed927e9-c099-49af-b8ce-a2652d069333	2526	66	2.6128266033254155	2925.5
+normal	NOTCH3	GTEX-1ICG6	4ed927e9-c099-49af-b8ce-a2652d069333	3976	32	0.8048289738430584	2327.0
+normal	NOTCH3	H2	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	6237	49	0.7856341189674524	3229.0
+normal	NOTCH3	H26547	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	2928	23	0.7855191256830601	404.0
+normal	NOTCH3	H27098	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	4138	28	0.6766553890768487	358.0
+normal	NOTCH3	H27295	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	12149	89	0.7325705819409005	374.0
+normal	NOTCH3	H27423	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	7061	73	1.0338478968984564	394.0
+normal	NOTCH3	H27431	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	17191	113	0.6573206910592753	380.0
+normal	NOTCH3	H27464	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	2779	20	0.7196833393306945	389.0
+normal	NOTCH3	H27471	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	8796	63	0.7162346521145976	363.0
+normal	NOTCH3	H27472	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	4336	51	1.17619926199262	352.0
+normal	NOTCH3	H27473	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	8498	76	0.894328077194634	470.0
+normal	NOTCH3	H3	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	11847	153	1.2914661939731578	3623.0
+normal	NOTCH3	H4	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	10277	143	1.3914566507735722	3487.0
+normal	NOTCH3	H46	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	5355	25	0.4668534080298786	6368.0
+normal	NOTCH3	H49	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	8531	72	0.8439807759934357	6421.0
+normal	NOTCH3	H5	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	19604	135	0.688634972454601	3527.0
+normal	NOTCH3	H51	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3812	45	1.180482686253935	9275.0
+normal	NOTCH3	H53	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	5307	48	0.9044657998869418	7729.0
+normal	NOTCH3	H55	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2942	41	1.3936097892590074	7785.5
+normal	NOTCH3	H6	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	13858	99	0.7143888006927407	3967.5
+normal	NOTCH3	H67	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1781	16	0.8983717012914094	8381.0
+normal	NOTCH3	H7	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	14576	111	0.7615257958287597	3066.0
+normal	NOTCH3	H_ZC-11-292	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1810	12	0.6629834254143646	4063.5
+normal	NOTCH3	NC1	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	377	17	4.509283819628647	69768.0
+normal	NOTCH3	NC2	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	436	51	11.69724770642202	93911.5
+normal	NOTCH3	P1	1c739a3e-c3f5-49d5-98e0-73975e751201	3880	109	2.809278350515464	9071.5
+normal	NOTCH3	P17	1c739a3e-c3f5-49d5-98e0-73975e751201	3996	93	2.3273273273273274	11451.0
+normal	NOTCH3	P7	1c739a3e-c3f5-49d5-98e0-73975e751201	6478	155	2.392713800555727	9124.5
+normal	NOTCH3	P8	1c739a3e-c3f5-49d5-98e0-73975e751201	3956	102	2.578361981799798	12095.0
+normal	NOTCH3	PH-A45	f1606894-59df-4794-a37f-baa7c6fb6de1	1830	23	1.2568306010928962	3094.0
+normal	NOTCH3	PH-A75	f1606894-59df-4794-a37f-baa7c6fb6de1	1918	19	0.9906152241918664	2540.5
+normal	NOTCH3	PH-A77	f1606894-59df-4794-a37f-baa7c6fb6de1	1965	17	0.8651399491094147	2575.0
+normal	NOTCH3	PH-A91	f1606894-59df-4794-a37f-baa7c6fb6de1	3541	28	0.7907370799209263	2432.0
+normal	NOTCH3	PH-B54	f1606894-59df-4794-a37f-baa7c6fb6de1	1396	12	0.8595988538681949	4215.5
+normal	NOTCH3	PH-D97	f1606894-59df-4794-a37f-baa7c6fb6de1	1460	26	1.7808219178082192	4712.0
+normal	NOTCH3	PH-E78	f1606894-59df-4794-a37f-baa7c6fb6de1	970	21	2.1649484536082477	6812.0
+normal	NOTCH3	PH-F24	f1606894-59df-4794-a37f-baa7c6fb6de1	1611	28	1.7380509000620732	2743.0
+normal	NOTCH3	PH-G23	f1606894-59df-4794-a37f-baa7c6fb6de1	1386	37	2.6695526695526697	3056.5
+normal	NOTCH3	PH-G50	f1606894-59df-4794-a37f-baa7c6fb6de1	1967	42	2.135231316725979	2719.0
+normal	NOTCH3	PH-G54	f1606894-59df-4794-a37f-baa7c6fb6de1	1706	30	1.7584994138335288	2133.0
+normal	NOTCH3	PH-H39	f1606894-59df-4794-a37f-baa7c6fb6de1	1665	22	1.3213213213213213	3473.0
+normal	NOTCH3	PH-H91	f1606894-59df-4794-a37f-baa7c6fb6de1	1574	22	1.397712833545108	3460.0
+normal	NOTCH3	PH-I18	f1606894-59df-4794-a37f-baa7c6fb6de1	2223	28	1.2595591542959963	2648.0
+normal	NOTCH3	PH-I28	f1606894-59df-4794-a37f-baa7c6fb6de1	1351	49	3.6269430051813463	4946.0
+normal	NOTCH3	PH-I32	f1606894-59df-4794-a37f-baa7c6fb6de1	1612	63	3.908188585607941	2715.5
+normal	NOTCH3	PH-K48	f1606894-59df-4794-a37f-baa7c6fb6de1	1706	33	1.9343493552168816	2772.5
+normal	NOTCH3	PH-L16	f1606894-59df-4794-a37f-baa7c6fb6de1	843	20	2.372479240806643	2213.0
+normal	NOTCH3	PH-L22	f1606894-59df-4794-a37f-baa7c6fb6de1	1354	31	2.2895125553914326	2209.5
+normal	NOTCH3	PH-N33	f1606894-59df-4794-a37f-baa7c6fb6de1	1838	33	1.7954298150163224	2321.5
+normal	NOTCH3	PH-O14	f1606894-59df-4794-a37f-baa7c6fb6de1	1301	30	2.3059185242121445	1956.0
+normal	NOTCH3	PH-P12	f1606894-59df-4794-a37f-baa7c6fb6de1	1658	42	2.5331724969843186	3445.5
+normal	NOTCH3	PH-P77	f1606894-59df-4794-a37f-baa7c6fb6de1	1734	41	2.364475201845444	3076.5
+normal	NOTCH3	PH-P86	f1606894-59df-4794-a37f-baa7c6fb6de1	1349	23	1.704966641957005	3426.0
+normal	NOTCH3	PH-Q25	f1606894-59df-4794-a37f-baa7c6fb6de1	864	18	2.083333333333333	2903.5
+normal	NOTCH3	PH-R16	f1606894-59df-4794-a37f-baa7c6fb6de1	1994	24	1.2036108324974923	2345.5
+normal	NOTCH3	PH-T38	f1606894-59df-4794-a37f-baa7c6fb6de1	1201	14	1.1656952539550374	2759.0
+normal	NOTCH3	PH-X61	f1606894-59df-4794-a37f-baa7c6fb6de1	1218	22	1.80623973727422	4886.5
+normal	NOTCH3	PH-Y87	f1606894-59df-4794-a37f-baa7c6fb6de1	2724	61	2.23935389133627	4867.0
+normal	NOTCH3	SAMN15889151	99e317c0-1fab-4f73-b511-859e752fd1c3	3639	702	19.29101401483924	4484.0
+normal	NOTCH3	SAMN15889152	99e317c0-1fab-4f73-b511-859e752fd1c3	2180	48	2.201834862385321	17191.5
+normal	NOTCH3	SAMN15889153	99e317c0-1fab-4f73-b511-859e752fd1c3	1057	14	1.3245033112582782	13101.0
+normal	NOTCH3	SAMN15889154	99e317c0-1fab-4f73-b511-859e752fd1c3	5097	12	0.2354326074161271	14783.0
+normal	NOTCH3	SAMN15889155	99e317c0-1fab-4f73-b511-859e752fd1c3	8550	37	0.4327485380116959	10132.0
+normal	NOTCH3	SAMN15889156	99e317c0-1fab-4f73-b511-859e752fd1c3	5471	10	0.1827819411442149	11328.0
+normal	NOTCH3	SAMN15889157	99e317c0-1fab-4f73-b511-859e752fd1c3	348	33	9.482758620689657	6137.0
+normal	NOTCH3	SAMN15889158	99e317c0-1fab-4f73-b511-859e752fd1c3	530	10	1.8867924528301887	34809.5
+normal	NOTCH3	SAMN15889159	99e317c0-1fab-4f73-b511-859e752fd1c3	1760	17	0.9659090909090908	20735.5
+normal	NOTCH3	TSP12	53d208b0-2cfd-4366-9866-c3c6114081bc	7885	1728	21.915028535193407	21355.0
+normal	NOTCH3	TSP14	53d208b0-2cfd-4366-9866-c3c6114081bc	36	0	0.0	369329.5
+normal	NOTCH3	TSP2	53d208b0-2cfd-4366-9866-c3c6114081bc	4	0	0.0	8077.0
+normal	NOTCH3	TSP21	53d208b0-2cfd-4366-9866-c3c6114081bc	318	15	4.716981132075472	5679.0
+normal	NOTCH3	TSP25	53d208b0-2cfd-4366-9866-c3c6114081bc	75	4	5.333333333333334	5689.0
+normal	NOTCH3	TSP27	53d208b0-2cfd-4366-9866-c3c6114081bc	97	0	0.0	4302.0
+normal	NOTCH3	TWCM-10-68	364bd0c7-f7fd-48ed-99c1-ae26872b1042	693	6	0.8658008658008658	5893.0
+normal	NOTCH3	TWCM-11-103	364bd0c7-f7fd-48ed-99c1-ae26872b1042	2656	15	0.5647590361445783	3628.5
+normal	NOTCH3	TWCM-11-104	364bd0c7-f7fd-48ed-99c1-ae26872b1042	544	6	1.1029411764705883	4663.0
+normal	NOTCH3	TWCM-11-192	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1178	13	1.1035653650254669	4887.5
+normal	NOTCH3	TWCM-11-256	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1734	7	0.4036908881199538	5847.5
+normal	NOTCH3	TWCM-11-264	364bd0c7-f7fd-48ed-99c1-ae26872b1042	3153	28	0.8880431335236283	5313.0
+normal	NOTCH3	TWCM-11-41	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1834	7	0.381679389312977	3683.0
+normal	NOTCH3	TWCM-11-42	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1067	7	0.6560449859418931	6165.0
+normal	NOTCH3	TWCM-11-74	364bd0c7-f7fd-48ed-99c1-ae26872b1042	452	2	0.4424778761061947	6286.5
+normal	NOTCH3	TWCM-11-78	364bd0c7-f7fd-48ed-99c1-ae26872b1042	3511	15	0.4272287097692965	5691.0
+normal	NOTCH3	TWCM-11-82	364bd0c7-f7fd-48ed-99c1-ae26872b1042	856	5	0.5841121495327103	5459.0
+normal	NOTCH3	TWCM-13-1	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1041	5	0.4803073967339097	5694.0
+normal	NOTCH3	TWCM-13-101	364bd0c7-f7fd-48ed-99c1-ae26872b1042	2753	9	0.3269160915365056	3350.0
+normal	NOTCH3	TWCM-13-104	364bd0c7-f7fd-48ed-99c1-ae26872b1042	365	2	0.547945205479452	6159.0
+normal	NOTCH3	TWCM-13-132	364bd0c7-f7fd-48ed-99c1-ae26872b1042	429	3	0.6993006993006993	5267.0
+normal	NOTCH3	TWCM-13-152	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1605	4	0.249221183800623	5771.0
+normal	NOTCH3	TWCM-13-168	364bd0c7-f7fd-48ed-99c1-ae26872b1042	531	9	1.694915254237288	6127.0
+normal	NOTCH3	TWCM-13-192	364bd0c7-f7fd-48ed-99c1-ae26872b1042	773	6	0.7761966364812419	4556.0
+normal	NOTCH3	TWCM-13-36	364bd0c7-f7fd-48ed-99c1-ae26872b1042	2624	13	0.4954268292682927	4323.5
+normal	NOTCH3	TWCM-13-80	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1073	5	0.4659832246039142	6009.0
+normal	NOTCH3	TWCM-13-96	364bd0c7-f7fd-48ed-99c1-ae26872b1042	2053	15	0.7306380905991232	4956.0
+normal	NOTCH3	TWCM-14-173	364bd0c7-f7fd-48ed-99c1-ae26872b1042	991	6	0.6054490413723511	5826.0
+normal	NOTCH3	alexsc	5500c673-1610-40a0-86d9-64d987ae50e6	462	11	2.380952380952381	6591.5
+normal	NOTCH3	donor_2207	2e9d2f32-4cfb-49b5-b990-cbf4c241214e	1193	31	2.5984911986588437	5440.0
+normal	NOTCH3	donor_2336	2e9d2f32-4cfb-49b5-b990-cbf4c241214e	3264	24	0.7352941176470588	6052.5
+normal	NOTCH3	donor_3231	2e9d2f32-4cfb-49b5-b990-cbf4c241214e	3675	18	0.4897959183673469	5292.0
+normal	DCN	1221	364bd0c7-f7fd-48ed-99c1-ae26872b1042	11909	3200	26.870434125451336	1344.0
+normal	DCN	1600	364bd0c7-f7fd-48ed-99c1-ae26872b1042	10078	5483	54.40563603889661	643.0
+normal	DCN	1666	364bd0c7-f7fd-48ed-99c1-ae26872b1042	7028	2744	39.04382470119522	963.0
+normal	DCN	1681	364bd0c7-f7fd-48ed-99c1-ae26872b1042	24450	7569	30.95705521472393	953.0
+normal	DCN	1702	364bd0c7-f7fd-48ed-99c1-ae26872b1042	23836	8341	34.99328746433966	987.0
+normal	DCN	1708	364bd0c7-f7fd-48ed-99c1-ae26872b1042	20700	6266	30.270531400966185	874.0
+normal	DCN	1723	364bd0c7-f7fd-48ed-99c1-ae26872b1042	23879	5441	22.785711294442816	957.0
+normal	DCN	A61	d567b692-c374-4628-a508-8008f6778f22	15085	710	4.706662247265495	7125.0
+normal	DCN	AH1	d567b692-c374-4628-a508-8008f6778f22	22247	127	0.5708634872117588	6260.0
+normal	DCN	AH2	d567b692-c374-4628-a508-8008f6778f22	2768	22	0.7947976878612716	9764.0
+normal	DCN	AV10	d567b692-c374-4628-a508-8008f6778f22	447	63	14.093959731543624	6654.0
+normal	DCN	AV13	d567b692-c374-4628-a508-8008f6778f22	2960	107	3.614864864864865	4131.5
+normal	DCN	AV14	d567b692-c374-4628-a508-8008f6778f22	1427	187	13.104414856341975	6548.0
+normal	DCN	AV3	d567b692-c374-4628-a508-8008f6778f22	870	88	10.114942528735632	10737.0
+normal	DCN	BRC2251	5500c673-1610-40a0-86d9-64d987ae50e6	783	35	4.469987228607918	6249.0
+normal	DCN	BRC2252	5500c673-1610-40a0-86d9-64d987ae50e6	926	18	1.9438444924406049	8416.5
+normal	DCN	BRC2256	5500c673-1610-40a0-86d9-64d987ae50e6	535	16	2.990654205607477	6811.0
+normal	DCN	BRC2260	5500c673-1610-40a0-86d9-64d987ae50e6	364	46	12.637362637362637	3110.0
+normal	DCN	BRC2262	5500c673-1610-40a0-86d9-64d987ae50e6	541	9	1.6635859519408502	3487.0
+normal	DCN	BRC2263	5500c673-1610-40a0-86d9-64d987ae50e6	265	14	5.283018867924529	7417.0
+normal	DCN	CB-A04	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	681	348	51.10132158590308	2470.0
+normal	DCN	CB-B61	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	620	128	20.64516129032258	3010.5
+normal	DCN	CB-B84	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	902	177	19.623059866962304	1011.0
+normal	DCN	CB-C53	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1465	750	51.19453924914675	4305.0
+normal	DCN	CB-C58	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	534	354	66.29213483146067	3702.5
+normal	DCN	CB-D39	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1529	310	20.27468933943754	4172.0
+normal	DCN	CB-E46	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1361	248	18.221895664952243	1853.0
+normal	DCN	CB-F35	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	781	137	17.541613316261202	4591.0
+normal	DCN	CB-F42	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	815	413	50.67484662576687	3678.0
+normal	DCN	CB-F45	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	718	162	22.56267409470752	1825.5
+normal	DCN	CB-G25	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	913	368	40.30668127053669	2497.0
+normal	DCN	CB-G43	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1238	479	38.69143780290792	4637.0
+normal	DCN	CB-H69	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	109	7	6.422018348623854	2203.0
+normal	DCN	CB-H80	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	757	59	7.793923381770146	3634.0
+normal	DCN	CB-K68	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1615	250	15.479876160990711	5692.0
+normal	DCN	CB-L45	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	973	136	13.97738951695786	3577.0
+normal	DCN	CB-M68	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	320	16	5.0	2557.5
+normal	DCN	CB-N27	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1571	180	11.457670273711011	1893.0
+normal	DCN	CB-O20	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	895	117	13.072625698324025	1730.0
+normal	DCN	CB-O80	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1143	410	35.870516185476816	5553.0
+normal	DCN	CB-P69	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1570	416	26.496815286624205	7077.0
+normal	DCN	CB-Q34	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	767	245	31.94263363754889	2320.0
+normal	DCN	CB-Q37	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1098	786	71.58469945355192	3302.5
+normal	DCN	CB-Q68	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	192	17	8.854166666666668	1057.0
+normal	DCN	CB-R32	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	583	119	20.411663807890225	4748.0
+normal	DCN	CB-S05	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	626	105	16.773162939297126	4170.5
+normal	DCN	CB-S44	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	342	73	21.34502923976608	6947.0
+normal	DCN	CB-S72	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1131	244	21.573828470380192	3712.0
+normal	DCN	CB-U39	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1464	206	14.07103825136612	2582.5
+normal	DCN	CB-V27	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	2380	958	40.25210084033613	3170.5
+normal	DCN	CB-Y27	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	391	87	22.25063938618926	3770.0
+normal	DCN	CB-Z78	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	980	26	2.653061224489796	3871.5
+normal	DCN	D1	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	8093	978	12.084517484245644	3624.0
+normal	DCN	D11	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	4939	575	11.642032800161976	4935.0
+normal	DCN	D2	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	15030	1360	9.048569527611445	3628.5
+normal	DCN	D3	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	7483	408	5.452358679673928	2739.0
+normal	DCN	D3	d567b692-c374-4628-a508-8008f6778f22	1377	141	10.239651416122005	8780.0
+normal	DCN	D4	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	9947	2892	29.074092691263697	3910.0
+normal	DCN	D5	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	10644	976	9.169485155956409	2748.0
+normal	DCN	D6	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	7607	4355	57.24990140659918	3854.0
+normal	DCN	D7	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	8630	1284	14.878331402085747	3150.0
+normal	DCN	D7	d567b692-c374-4628-a508-8008f6778f22	4975	96	1.9296482412060303	4438.0
+normal	DCN	D8	d567b692-c374-4628-a508-8008f6778f22	15135	650	4.294681202510737	13317.0
+normal	DCN	Donor11	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	925	147	15.891891891891891	641.0
+normal	DCN	Donor13	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	2071	119	5.746016417189764	491.0
+normal	DCN	Donor24	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	6	1	16.666666666666664	476.0
+normal	DCN	Donor25	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	2	0	0.0	463.5
+normal	DCN	GTEX-13N11	4ed927e9-c099-49af-b8ce-a2652d069333	3117	278	8.918832210458774	5104.0
+normal	DCN	GTEX-15RIE	4ed927e9-c099-49af-b8ce-a2652d069333	2526	272	10.768012668250195	2925.5
+normal	DCN	GTEX-1ICG6	4ed927e9-c099-49af-b8ce-a2652d069333	3976	178	4.476861167002013	2327.0
+normal	DCN	H2	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	6237	844	13.5321468654802	3229.0
+normal	DCN	H26547	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	2928	153	5.225409836065574	404.0
+normal	DCN	H27098	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	4138	219	5.292411793136781	358.0
+normal	DCN	H27295	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	12149	646	5.317310066672154	374.0
+normal	DCN	H27423	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	7061	420	5.948165982155502	394.0
+normal	DCN	H27431	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	17191	919	5.345820487464371	380.0
+normal	DCN	H27464	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	2779	174	6.261245052177042	389.0
+normal	DCN	H27471	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	8796	509	5.786721236925875	363.0
+normal	DCN	H27472	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	4336	228	5.258302583025831	352.0
+normal	DCN	H27473	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	8498	430	5.06001412096964	470.0
+normal	DCN	H3	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	11847	3177	26.816915674854396	3623.0
+normal	DCN	H4	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	10277	1631	15.87039019169018	3487.0
+normal	DCN	H46	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	5355	643	12.007469654528478	6368.0
+normal	DCN	H49	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	8531	1523	17.85253780330559	6421.0
+normal	DCN	H5	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	19604	2946	15.027545398898184	3527.0
+normal	DCN	H51	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3812	1330	34.88982161594964	9275.0
+normal	DCN	H53	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	5307	1798	33.87978142076503	7729.0
+normal	DCN	H55	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2942	553	18.796736913664176	7785.5
+normal	DCN	H6	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	13858	2437	17.585510174628375	3967.5
+normal	DCN	H67	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1781	507	28.46715328467153	8381.0
+normal	DCN	H7	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	14576	2206	15.134467618002196	3066.0
+normal	DCN	H_ZC-11-292	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1810	467	25.80110497237569	4063.5
+normal	DCN	NC1	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	377	244	64.72148541114059	69768.0
+normal	DCN	NC2	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	436	242	55.5045871559633	93911.5
+normal	DCN	P1	1c739a3e-c3f5-49d5-98e0-73975e751201	3880	2463	63.47938144329896	9071.5
+normal	DCN	P17	1c739a3e-c3f5-49d5-98e0-73975e751201	3996	2528	63.263263263263255	11451.0
+normal	DCN	P7	1c739a3e-c3f5-49d5-98e0-73975e751201	6478	1361	21.009570855202224	9124.5
+normal	DCN	P8	1c739a3e-c3f5-49d5-98e0-73975e751201	3956	1755	44.362992922143576	12095.0
+normal	DCN	PH-A45	f1606894-59df-4794-a37f-baa7c6fb6de1	1830	728	39.78142076502732	3094.0
+normal	DCN	PH-A75	f1606894-59df-4794-a37f-baa7c6fb6de1	1918	795	41.44942648592284	2540.5
+normal	DCN	PH-A77	f1606894-59df-4794-a37f-baa7c6fb6de1	1965	313	15.92875318066158	2575.0
+normal	DCN	PH-A91	f1606894-59df-4794-a37f-baa7c6fb6de1	3541	571	16.12538830838746	2432.0
+normal	DCN	PH-B54	f1606894-59df-4794-a37f-baa7c6fb6de1	1396	460	32.95128939828081	4215.5
+normal	DCN	PH-D97	f1606894-59df-4794-a37f-baa7c6fb6de1	1460	743	50.890410958904106	4712.0
+normal	DCN	PH-E78	f1606894-59df-4794-a37f-baa7c6fb6de1	970	524	54.02061855670103	6812.0
+normal	DCN	PH-F24	f1606894-59df-4794-a37f-baa7c6fb6de1	1611	661	41.03041589075109	2743.0
+normal	DCN	PH-G23	f1606894-59df-4794-a37f-baa7c6fb6de1	1386	889	64.14141414141415	3056.5
+normal	DCN	PH-G50	f1606894-59df-4794-a37f-baa7c6fb6de1	1967	685	34.82460599898322	2719.0
+normal	DCN	PH-G54	f1606894-59df-4794-a37f-baa7c6fb6de1	1706	158	9.26143024618992	2133.0
+normal	DCN	PH-H39	f1606894-59df-4794-a37f-baa7c6fb6de1	1665	266	15.975975975975976	3473.0
+normal	DCN	PH-H91	f1606894-59df-4794-a37f-baa7c6fb6de1	1574	411	26.11181702668361	3460.0
+normal	DCN	PH-I18	f1606894-59df-4794-a37f-baa7c6fb6de1	2223	380	17.094017094017094	2648.0
+normal	DCN	PH-I28	f1606894-59df-4794-a37f-baa7c6fb6de1	1351	859	63.582531458179126	4946.0
+normal	DCN	PH-I32	f1606894-59df-4794-a37f-baa7c6fb6de1	1612	1048	65.01240694789082	2715.5
+normal	DCN	PH-K48	f1606894-59df-4794-a37f-baa7c6fb6de1	1706	210	12.3094958968347	2772.5
+normal	DCN	PH-L16	f1606894-59df-4794-a37f-baa7c6fb6de1	843	100	11.862396204033216	2213.0
+normal	DCN	PH-L22	f1606894-59df-4794-a37f-baa7c6fb6de1	1354	107	7.902511078286559	2209.5
+normal	DCN	PH-N33	f1606894-59df-4794-a37f-baa7c6fb6de1	1838	874	47.55168661588684	2321.5
+normal	DCN	PH-O14	f1606894-59df-4794-a37f-baa7c6fb6de1	1301	560	43.04381245196003	1956.0
+normal	DCN	PH-P12	f1606894-59df-4794-a37f-baa7c6fb6de1	1658	1128	68.03377563329313	3445.5
+normal	DCN	PH-P77	f1606894-59df-4794-a37f-baa7c6fb6de1	1734	466	26.87427912341407	3076.5
+normal	DCN	PH-P86	f1606894-59df-4794-a37f-baa7c6fb6de1	1349	725	53.74351371386212	3426.0
+normal	DCN	PH-Q25	f1606894-59df-4794-a37f-baa7c6fb6de1	864	60	6.944444444444445	2903.5
+normal	DCN	PH-R16	f1606894-59df-4794-a37f-baa7c6fb6de1	1994	500	25.07522567703109	2345.5
+normal	DCN	PH-T38	f1606894-59df-4794-a37f-baa7c6fb6de1	1201	374	31.140716069941718	2759.0
+normal	DCN	PH-X61	f1606894-59df-4794-a37f-baa7c6fb6de1	1218	681	55.91133004926109	4886.5
+normal	DCN	PH-Y87	f1606894-59df-4794-a37f-baa7c6fb6de1	2724	1082	39.72099853157122	4867.0
+normal	DCN	SAMN15889151	99e317c0-1fab-4f73-b511-859e752fd1c3	3639	2177	59.82412750755702	4484.0
+normal	DCN	SAMN15889152	99e317c0-1fab-4f73-b511-859e752fd1c3	2180	121	5.5504587155963305	17191.5
+normal	DCN	SAMN15889153	99e317c0-1fab-4f73-b511-859e752fd1c3	1057	32	3.0274361400189216	13101.0
+normal	DCN	SAMN15889154	99e317c0-1fab-4f73-b511-859e752fd1c3	5097	19	0.3727682950755346	14783.0
+normal	DCN	SAMN15889155	99e317c0-1fab-4f73-b511-859e752fd1c3	8550	17	0.1988304093567251	10132.0
+normal	DCN	SAMN15889156	99e317c0-1fab-4f73-b511-859e752fd1c3	5471	11	0.2010601352586364	11328.0
+normal	DCN	SAMN15889157	99e317c0-1fab-4f73-b511-859e752fd1c3	348	65	18.67816091954023	6137.0
+normal	DCN	SAMN15889158	99e317c0-1fab-4f73-b511-859e752fd1c3	530	14	2.6415094339622645	34809.5
+normal	DCN	SAMN15889159	99e317c0-1fab-4f73-b511-859e752fd1c3	1760	34	1.9318181818181817	20735.5
+normal	DCN	TSP12	53d208b0-2cfd-4366-9866-c3c6114081bc	7885	422	5.351934051997464	21355.0
+normal	DCN	TSP14	53d208b0-2cfd-4366-9866-c3c6114081bc	36	1	2.7777777777777777	369329.5
+normal	DCN	TSP2	53d208b0-2cfd-4366-9866-c3c6114081bc	4	1	25.0	8077.0
+normal	DCN	TSP21	53d208b0-2cfd-4366-9866-c3c6114081bc	318	30	9.433962264150944	5679.0
+normal	DCN	TSP25	53d208b0-2cfd-4366-9866-c3c6114081bc	75	5	6.666666666666667	5689.0
+normal	DCN	TSP27	53d208b0-2cfd-4366-9866-c3c6114081bc	97	6	6.185567010309279	4302.0
+normal	DCN	TWCM-10-68	364bd0c7-f7fd-48ed-99c1-ae26872b1042	693	120	17.316017316017316	5893.0
+normal	DCN	TWCM-11-103	364bd0c7-f7fd-48ed-99c1-ae26872b1042	2656	427	16.076807228915662	3628.5
+normal	DCN	TWCM-11-104	364bd0c7-f7fd-48ed-99c1-ae26872b1042	544	149	27.389705882352946	4663.0
+normal	DCN	TWCM-11-192	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1178	326	27.67402376910017	4887.5
+normal	DCN	TWCM-11-256	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1734	379	21.856978085351788	5847.5
+normal	DCN	TWCM-11-264	364bd0c7-f7fd-48ed-99c1-ae26872b1042	3153	1119	35.49000951474786	5313.0
+normal	DCN	TWCM-11-41	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1834	214	11.668484187568156	3683.0
+normal	DCN	TWCM-11-42	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1067	316	29.6157450796626	6165.0
+normal	DCN	TWCM-11-74	364bd0c7-f7fd-48ed-99c1-ae26872b1042	452	49	10.84070796460177	6286.5
+normal	DCN	TWCM-11-78	364bd0c7-f7fd-48ed-99c1-ae26872b1042	3511	1458	41.52663058957562	5691.0
+normal	DCN	TWCM-11-82	364bd0c7-f7fd-48ed-99c1-ae26872b1042	856	266	31.074766355140188	5459.0
+normal	DCN	TWCM-13-1	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1041	236	22.67050912584054	5694.0
+normal	DCN	TWCM-13-101	364bd0c7-f7fd-48ed-99c1-ae26872b1042	2753	506	18.37994914638576	3350.0
+normal	DCN	TWCM-13-104	364bd0c7-f7fd-48ed-99c1-ae26872b1042	365	38	10.41095890410959	6159.0
+normal	DCN	TWCM-13-132	364bd0c7-f7fd-48ed-99c1-ae26872b1042	429	90	20.97902097902098	5267.0
+normal	DCN	TWCM-13-152	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1605	561	34.953271028037385	5771.0
+normal	DCN	TWCM-13-168	364bd0c7-f7fd-48ed-99c1-ae26872b1042	531	161	30.32015065913371	6127.0
+normal	DCN	TWCM-13-192	364bd0c7-f7fd-48ed-99c1-ae26872b1042	773	287	37.128072445019406	4556.0
+normal	DCN	TWCM-13-36	364bd0c7-f7fd-48ed-99c1-ae26872b1042	2624	607	23.132621951219512	4323.5
+normal	DCN	TWCM-13-80	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1073	317	29.54333643988816	6009.0
+normal	DCN	TWCM-13-96	364bd0c7-f7fd-48ed-99c1-ae26872b1042	2053	259	12.615684364344862	4956.0
+normal	DCN	TWCM-14-173	364bd0c7-f7fd-48ed-99c1-ae26872b1042	991	328	33.097880928355195	5826.0
+normal	DCN	alexsc	5500c673-1610-40a0-86d9-64d987ae50e6	462	68	14.71861471861472	6591.5
+normal	DCN	donor_2207	2e9d2f32-4cfb-49b5-b990-cbf4c241214e	1193	126	10.561609388097237	5440.0
+normal	DCN	donor_2336	2e9d2f32-4cfb-49b5-b990-cbf4c241214e	3264	340	10.416666666666668	6052.5
+normal	DCN	donor_3231	2e9d2f32-4cfb-49b5-b990-cbf4c241214e	3675	298	8.108843537414966	5292.0
+normal	ALB	1221	364bd0c7-f7fd-48ed-99c1-ae26872b1042	11909	3	0.0251910319926106	1344.0
+normal	ALB	1600	364bd0c7-f7fd-48ed-99c1-ae26872b1042	10078	1	0.0099226036912085	643.0
+normal	ALB	1666	364bd0c7-f7fd-48ed-99c1-ae26872b1042	7028	1	0.0142287990893568	963.0
+normal	ALB	1681	364bd0c7-f7fd-48ed-99c1-ae26872b1042	24450	1	0.0040899795501022	953.0
+normal	ALB	1702	364bd0c7-f7fd-48ed-99c1-ae26872b1042	23836	11	0.0461486826648766	987.0
+normal	ALB	1708	364bd0c7-f7fd-48ed-99c1-ae26872b1042	20700	7	0.0338164251207729	874.0
+normal	ALB	1723	364bd0c7-f7fd-48ed-99c1-ae26872b1042	23879	4	0.0167511202311654	957.0
+normal	ALB	A61	d567b692-c374-4628-a508-8008f6778f22	15085	5	0.0331455087835598	7125.0
+normal	ALB	AH1	d567b692-c374-4628-a508-8008f6778f22	22247	2	0.0089899761765631	6260.0
+normal	ALB	AH2	d567b692-c374-4628-a508-8008f6778f22	2768	2	0.0722543352601156	9764.0
+normal	ALB	AV10	d567b692-c374-4628-a508-8008f6778f22	447	1	0.2237136465324384	6654.0
+normal	ALB	AV13	d567b692-c374-4628-a508-8008f6778f22	2960	1	0.0337837837837837	4131.5
+normal	ALB	AV14	d567b692-c374-4628-a508-8008f6778f22	1427	1	0.0700770847932726	6548.0
+normal	ALB	AV3	d567b692-c374-4628-a508-8008f6778f22	870	0	0.0	10737.0
+normal	ALB	BRC2251	5500c673-1610-40a0-86d9-64d987ae50e6	783	0	0.0	6249.0
+normal	ALB	BRC2252	5500c673-1610-40a0-86d9-64d987ae50e6	926	0	0.0	8416.5
+normal	ALB	BRC2256	5500c673-1610-40a0-86d9-64d987ae50e6	535	0	0.0	6811.0
+normal	ALB	BRC2260	5500c673-1610-40a0-86d9-64d987ae50e6	364	12	3.296703296703297	3110.0
+normal	ALB	BRC2262	5500c673-1610-40a0-86d9-64d987ae50e6	541	0	0.0	3487.0
+normal	ALB	BRC2263	5500c673-1610-40a0-86d9-64d987ae50e6	265	0	0.0	7417.0
+normal	ALB	CB-A04	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	681	0	0.0	2470.0
+normal	ALB	CB-B61	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	620	0	0.0	3010.5
+normal	ALB	CB-B84	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	902	0	0.0	1011.0
+normal	ALB	CB-C53	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1465	1	0.068259385665529	4305.0
+normal	ALB	CB-C58	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	534	0	0.0	3702.5
+normal	ALB	CB-D39	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1529	1	0.0654022236756049	4172.0
+normal	ALB	CB-E46	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1361	1	0.0734753857457751	1853.0
+normal	ALB	CB-F35	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	781	0	0.0	4591.0
+normal	ALB	CB-F42	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	815	0	0.0	3678.0
+normal	ALB	CB-F45	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	718	0	0.0	1825.5
+normal	ALB	CB-G25	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	913	0	0.0	2497.0
+normal	ALB	CB-G43	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1238	0	0.0	4637.0
+normal	ALB	CB-H69	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	109	0	0.0	2203.0
+normal	ALB	CB-H80	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	757	1	0.1321003963011889	3634.0
+normal	ALB	CB-K68	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1615	1	0.0619195046439628	5692.0
+normal	ALB	CB-L45	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	973	0	0.0	3577.0
+normal	ALB	CB-M68	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	320	0	0.0	2557.5
+normal	ALB	CB-N27	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1571	3	0.1909611712285168	1893.0
+normal	ALB	CB-O20	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	895	0	0.0	1730.0
+normal	ALB	CB-O80	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1143	1	0.0874890638670166	5553.0
+normal	ALB	CB-P69	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1570	1	0.0636942675159235	7077.0
+normal	ALB	CB-Q34	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	767	0	0.0	2320.0
+normal	ALB	CB-Q37	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1098	1	0.0910746812386156	3302.5
+normal	ALB	CB-Q68	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	192	0	0.0	1057.0
+normal	ALB	CB-R32	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	583	0	0.0	4748.0
+normal	ALB	CB-S05	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	626	1	0.1597444089456869	4170.5
+normal	ALB	CB-S44	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	342	1	0.2923976608187134	6947.0
+normal	ALB	CB-S72	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1131	0	0.0	3712.0
+normal	ALB	CB-U39	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1464	2	0.1366120218579235	2582.5
+normal	ALB	CB-V27	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	2380	1	0.042016806722689	3170.5
+normal	ALB	CB-Y27	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	391	0	0.0	3770.0
+normal	ALB	CB-Z78	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	980	0	0.0	3871.5
+normal	ALB	D1	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	8093	0	0.0	3624.0
+normal	ALB	D11	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	4939	1	0.020247013565499	4935.0
+normal	ALB	D2	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	15030	5	0.0332667997338656	3628.5
+normal	ALB	D3	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	7483	2	0.0267272484297741	2739.0
+normal	ALB	D3	d567b692-c374-4628-a508-8008f6778f22	1377	0	0.0	8780.0
+normal	ALB	D4	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	9947	5	0.0502664119835126	3910.0
+normal	ALB	D5	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	10644	3	0.0281848928974069	2748.0
+normal	ALB	D6	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	7607	8	0.105166294202708	3854.0
+normal	ALB	D7	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	8630	5	0.0579374275782155	3150.0
+normal	ALB	D7	d567b692-c374-4628-a508-8008f6778f22	4975	0	0.0	4438.0
+normal	ALB	D8	d567b692-c374-4628-a508-8008f6778f22	15135	7	0.0462504129501156	13317.0
+normal	ALB	Donor11	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	925	0	0.0	641.0
+normal	ALB	Donor13	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	2071	0	0.0	491.0
+normal	ALB	Donor24	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	6	0	0.0	476.0
+normal	ALB	Donor25	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	2	0	0.0	463.5
+normal	ALB	GTEX-13N11	4ed927e9-c099-49af-b8ce-a2652d069333	3117	1	0.0320821302534488	5104.0
+normal	ALB	GTEX-15RIE	4ed927e9-c099-49af-b8ce-a2652d069333	2526	0	0.0	2925.5
+normal	ALB	GTEX-1ICG6	4ed927e9-c099-49af-b8ce-a2652d069333	3976	0	0.0	2327.0
+normal	ALB	H2	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	6237	2	0.0320666987333654	3229.0
+normal	ALB	H26547	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	2928	41	1.400273224043716	404.0
+normal	ALB	H27098	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	4138	447	10.802319961333978	358.0
+normal	ALB	H27295	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	12149	1230	10.124290065025928	374.0
+normal	ALB	H27423	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	7061	733	10.380965868857102	394.0
+normal	ALB	H27431	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	17191	1653	9.615496480716654	380.0
+normal	ALB	H27464	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	2779	127	4.56998920474991	389.0
+normal	ALB	H27471	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	8796	814	9.254206457480674	363.0
+normal	ALB	H27472	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	4336	530	12.223247232472325	352.0
+normal	ALB	H27473	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	8498	318	3.742056954577548	470.0
+normal	ALB	H3	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	11847	2	0.0168819110323288	3623.0
+normal	ALB	H4	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	10277	2	0.0194609321786513	3487.0
+normal	ALB	H46	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	5355	1	0.0186741363211951	6368.0
+normal	ALB	H49	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	8531	1	0.011721955222131	6421.0
+normal	ALB	H5	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	19604	1	0.00510099979596	3527.0
+normal	ALB	H51	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3812	0	0.0	9275.0
+normal	ALB	H53	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	5307	4	0.0753721499905784	7729.0
+normal	ALB	H55	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2942	1	0.0339904826648538	7785.5
+normal	ALB	H6	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	13858	2	0.0144320969836917	3967.5
+normal	ALB	H67	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1781	0	0.0	8381.0
+normal	ALB	H7	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	14576	1	0.006860592755214	3066.0
+normal	ALB	H_ZC-11-292	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1810	0	0.0	4063.5
+normal	ALB	NC1	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	377	0	0.0	69768.0
+normal	ALB	NC2	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	436	0	0.0	93911.5
+normal	ALB	P1	1c739a3e-c3f5-49d5-98e0-73975e751201	3880	0	0.0	9071.5
+normal	ALB	P17	1c739a3e-c3f5-49d5-98e0-73975e751201	3996	0	0.0	11451.0
+normal	ALB	P7	1c739a3e-c3f5-49d5-98e0-73975e751201	6478	0	0.0	9124.5
+normal	ALB	P8	1c739a3e-c3f5-49d5-98e0-73975e751201	3956	0	0.0	12095.0
+normal	ALB	PH-A45	f1606894-59df-4794-a37f-baa7c6fb6de1	1830	0	0.0	3094.0
+normal	ALB	PH-A75	f1606894-59df-4794-a37f-baa7c6fb6de1	1918	1	0.0521376433785192	2540.5
+normal	ALB	PH-A77	f1606894-59df-4794-a37f-baa7c6fb6de1	1965	0	0.0	2575.0
+normal	ALB	PH-A91	f1606894-59df-4794-a37f-baa7c6fb6de1	3541	0	0.0	2432.0
+normal	ALB	PH-B54	f1606894-59df-4794-a37f-baa7c6fb6de1	1396	0	0.0	4215.5
+normal	ALB	PH-D97	f1606894-59df-4794-a37f-baa7c6fb6de1	1460	1	0.0684931506849315	4712.0
+normal	ALB	PH-E78	f1606894-59df-4794-a37f-baa7c6fb6de1	970	0	0.0	6812.0
+normal	ALB	PH-F24	f1606894-59df-4794-a37f-baa7c6fb6de1	1611	0	0.0	2743.0
+normal	ALB	PH-G23	f1606894-59df-4794-a37f-baa7c6fb6de1	1386	1	0.0721500721500721	3056.5
+normal	ALB	PH-G50	f1606894-59df-4794-a37f-baa7c6fb6de1	1967	1	0.050838840874428	2719.0
+normal	ALB	PH-G54	f1606894-59df-4794-a37f-baa7c6fb6de1	1706	0	0.0	2133.0
+normal	ALB	PH-H39	f1606894-59df-4794-a37f-baa7c6fb6de1	1665	0	0.0	3473.0
+normal	ALB	PH-H91	f1606894-59df-4794-a37f-baa7c6fb6de1	1574	0	0.0	3460.0
+normal	ALB	PH-I18	f1606894-59df-4794-a37f-baa7c6fb6de1	2223	1	0.0449842555105713	2648.0
+normal	ALB	PH-I28	f1606894-59df-4794-a37f-baa7c6fb6de1	1351	0	0.0	4946.0
+normal	ALB	PH-I32	f1606894-59df-4794-a37f-baa7c6fb6de1	1612	2	0.1240694789081885	2715.5
+normal	ALB	PH-K48	f1606894-59df-4794-a37f-baa7c6fb6de1	1706	0	0.0	2772.5
+normal	ALB	PH-L16	f1606894-59df-4794-a37f-baa7c6fb6de1	843	0	0.0	2213.0
+normal	ALB	PH-L22	f1606894-59df-4794-a37f-baa7c6fb6de1	1354	0	0.0	2209.5
+normal	ALB	PH-N33	f1606894-59df-4794-a37f-baa7c6fb6de1	1838	0	0.0	2321.5
+normal	ALB	PH-O14	f1606894-59df-4794-a37f-baa7c6fb6de1	1301	0	0.0	1956.0
+normal	ALB	PH-P12	f1606894-59df-4794-a37f-baa7c6fb6de1	1658	0	0.0	3445.5
+normal	ALB	PH-P77	f1606894-59df-4794-a37f-baa7c6fb6de1	1734	0	0.0	3076.5
+normal	ALB	PH-P86	f1606894-59df-4794-a37f-baa7c6fb6de1	1349	1	0.0741289844329132	3426.0
+normal	ALB	PH-Q25	f1606894-59df-4794-a37f-baa7c6fb6de1	864	0	0.0	2903.5
+normal	ALB	PH-R16	f1606894-59df-4794-a37f-baa7c6fb6de1	1994	0	0.0	2345.5
+normal	ALB	PH-T38	f1606894-59df-4794-a37f-baa7c6fb6de1	1201	0	0.0	2759.0
+normal	ALB	PH-X61	f1606894-59df-4794-a37f-baa7c6fb6de1	1218	0	0.0	4886.5
+normal	ALB	PH-Y87	f1606894-59df-4794-a37f-baa7c6fb6de1	2724	0	0.0	4867.0
+normal	ALB	SAMN15889151	99e317c0-1fab-4f73-b511-859e752fd1c3	3639	0	0.0	4484.0
+normal	ALB	SAMN15889152	99e317c0-1fab-4f73-b511-859e752fd1c3	2180	1	0.0458715596330275	17191.5
+normal	ALB	SAMN15889153	99e317c0-1fab-4f73-b511-859e752fd1c3	1057	1	0.0946073793755913	13101.0
+normal	ALB	SAMN15889154	99e317c0-1fab-4f73-b511-859e752fd1c3	5097	1	0.0196193839513439	14783.0
+normal	ALB	SAMN15889155	99e317c0-1fab-4f73-b511-859e752fd1c3	8550	1	0.0116959064327485	10132.0
+normal	ALB	SAMN15889156	99e317c0-1fab-4f73-b511-859e752fd1c3	5471	1	0.0182781941144214	11328.0
+normal	ALB	SAMN15889157	99e317c0-1fab-4f73-b511-859e752fd1c3	348	1	0.2873563218390804	6137.0
+normal	ALB	SAMN15889158	99e317c0-1fab-4f73-b511-859e752fd1c3	530	0	0.0	34809.5
+normal	ALB	SAMN15889159	99e317c0-1fab-4f73-b511-859e752fd1c3	1760	1	0.0568181818181818	20735.5
+normal	ALB	TSP12	53d208b0-2cfd-4366-9866-c3c6114081bc	7885	181	2.2954977805960683	21355.0
+normal	ALB	TSP14	53d208b0-2cfd-4366-9866-c3c6114081bc	36	0	0.0	369329.5
+normal	ALB	TSP2	53d208b0-2cfd-4366-9866-c3c6114081bc	4	0	0.0	8077.0
+normal	ALB	TSP21	53d208b0-2cfd-4366-9866-c3c6114081bc	318	0	0.0	5679.0
+normal	ALB	TSP25	53d208b0-2cfd-4366-9866-c3c6114081bc	75	0	0.0	5689.0
+normal	ALB	TSP27	53d208b0-2cfd-4366-9866-c3c6114081bc	97	0	0.0	4302.0
+normal	ALB	TWCM-10-68	364bd0c7-f7fd-48ed-99c1-ae26872b1042	693	0	0.0	5893.0
+normal	ALB	TWCM-11-103	364bd0c7-f7fd-48ed-99c1-ae26872b1042	2656	0	0.0	3628.5
+normal	ALB	TWCM-11-104	364bd0c7-f7fd-48ed-99c1-ae26872b1042	544	0	0.0	4663.0
+normal	ALB	TWCM-11-192	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1178	0	0.0	4887.5
+normal	ALB	TWCM-11-256	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1734	0	0.0	5847.5
+normal	ALB	TWCM-11-264	364bd0c7-f7fd-48ed-99c1-ae26872b1042	3153	0	0.0	5313.0
+normal	ALB	TWCM-11-41	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1834	1	0.054525627044711	3683.0
+normal	ALB	TWCM-11-42	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1067	0	0.0	6165.0
+normal	ALB	TWCM-11-74	364bd0c7-f7fd-48ed-99c1-ae26872b1042	452	0	0.0	6286.5
+normal	ALB	TWCM-11-78	364bd0c7-f7fd-48ed-99c1-ae26872b1042	3511	0	0.0	5691.0
+normal	ALB	TWCM-11-82	364bd0c7-f7fd-48ed-99c1-ae26872b1042	856	0	0.0	5459.0
+normal	ALB	TWCM-13-1	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1041	0	0.0	5694.0
+normal	ALB	TWCM-13-101	364bd0c7-f7fd-48ed-99c1-ae26872b1042	2753	0	0.0	3350.0
+normal	ALB	TWCM-13-104	364bd0c7-f7fd-48ed-99c1-ae26872b1042	365	0	0.0	6159.0
+normal	ALB	TWCM-13-132	364bd0c7-f7fd-48ed-99c1-ae26872b1042	429	0	0.0	5267.0
+normal	ALB	TWCM-13-152	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1605	0	0.0	5771.0
+normal	ALB	TWCM-13-168	364bd0c7-f7fd-48ed-99c1-ae26872b1042	531	0	0.0	6127.0
+normal	ALB	TWCM-13-192	364bd0c7-f7fd-48ed-99c1-ae26872b1042	773	1	0.129366106080207	4556.0
+normal	ALB	TWCM-13-36	364bd0c7-f7fd-48ed-99c1-ae26872b1042	2624	0	0.0	4323.5
+normal	ALB	TWCM-13-80	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1073	0	0.0	6009.0
+normal	ALB	TWCM-13-96	364bd0c7-f7fd-48ed-99c1-ae26872b1042	2053	0	0.0	4956.0
+normal	ALB	TWCM-14-173	364bd0c7-f7fd-48ed-99c1-ae26872b1042	991	0	0.0	5826.0
+normal	ALB	alexsc	5500c673-1610-40a0-86d9-64d987ae50e6	462	0	0.0	6591.5
+normal	ALB	donor_2207	2e9d2f32-4cfb-49b5-b990-cbf4c241214e	1193	0	0.0	5440.0
+normal	ALB	donor_2336	2e9d2f32-4cfb-49b5-b990-cbf4c241214e	3264	0	0.0	6052.5
+normal	ALB	donor_3231	2e9d2f32-4cfb-49b5-b990-cbf4c241214e	3675	0	0.0	5292.0
+normal	RYR2	1221	364bd0c7-f7fd-48ed-99c1-ae26872b1042	11909	11760	98.74884541103368	1344.0
+normal	RYR2	1600	364bd0c7-f7fd-48ed-99c1-ae26872b1042	10078	9500	94.26473506648144	643.0
+normal	RYR2	1666	364bd0c7-f7fd-48ed-99c1-ae26872b1042	7028	6699	95.3187250996016	963.0
+normal	RYR2	1681	364bd0c7-f7fd-48ed-99c1-ae26872b1042	24450	24108	98.60122699386504	953.0
+normal	RYR2	1702	364bd0c7-f7fd-48ed-99c1-ae26872b1042	23836	23604	99.02668232924988	987.0
+normal	RYR2	1708	364bd0c7-f7fd-48ed-99c1-ae26872b1042	20700	20326	98.19323671497584	874.0
+normal	RYR2	1723	364bd0c7-f7fd-48ed-99c1-ae26872b1042	23879	23339	97.73859876879266	957.0
+normal	RYR2	A61	d567b692-c374-4628-a508-8008f6778f22	15085	14970	99.23765329797811	7125.0
+normal	RYR2	AH1	d567b692-c374-4628-a508-8008f6778f22	22247	22181	99.7033307861734	6260.0
+normal	RYR2	AH2	d567b692-c374-4628-a508-8008f6778f22	2768	2621	94.6893063583815	9764.0
+normal	RYR2	AV10	d567b692-c374-4628-a508-8008f6778f22	447	435	97.31543624161074	6654.0
+normal	RYR2	AV13	d567b692-c374-4628-a508-8008f6778f22	2960	2920	98.64864864864865	4131.5
+normal	RYR2	AV14	d567b692-c374-4628-a508-8008f6778f22	1427	1411	98.87876664330764	6548.0
+normal	RYR2	AV3	d567b692-c374-4628-a508-8008f6778f22	870	861	98.9655172413793	10737.0
+normal	RYR2	BRC2251	5500c673-1610-40a0-86d9-64d987ae50e6	783	434	55.427841634738186	6249.0
+normal	RYR2	BRC2252	5500c673-1610-40a0-86d9-64d987ae50e6	926	575	62.09503239740821	8416.5
+normal	RYR2	BRC2256	5500c673-1610-40a0-86d9-64d987ae50e6	535	310	57.943925233644855	6811.0
+normal	RYR2	BRC2260	5500c673-1610-40a0-86d9-64d987ae50e6	364	141	38.73626373626374	3110.0
+normal	RYR2	BRC2262	5500c673-1610-40a0-86d9-64d987ae50e6	541	234	43.253234750462106	3487.0
+normal	RYR2	BRC2263	5500c673-1610-40a0-86d9-64d987ae50e6	265	164	61.886792452830186	7417.0
+normal	RYR2	CB-A04	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	681	666	97.79735682819384	2470.0
+normal	RYR2	CB-B61	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	620	614	99.03225806451611	3010.5
+normal	RYR2	CB-B84	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	902	901	99.88913525498891	1011.0
+normal	RYR2	CB-C53	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1465	1459	99.59044368600682	4305.0
+normal	RYR2	CB-C58	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	534	534	100.0	3702.5
+normal	RYR2	CB-D39	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1529	1528	99.9345977763244	4172.0
+normal	RYR2	CB-E46	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1361	1316	96.69360764144012	1853.0
+normal	RYR2	CB-F35	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	781	776	99.35979513444302	4591.0
+normal	RYR2	CB-F42	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	815	813	99.75460122699388	3678.0
+normal	RYR2	CB-F45	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	718	698	97.21448467966572	1825.5
+normal	RYR2	CB-G25	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	913	907	99.34282584884994	2497.0
+normal	RYR2	CB-G43	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1238	1229	99.27302100161552	4637.0
+normal	RYR2	CB-H69	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	109	109	100.0	2203.0
+normal	RYR2	CB-H80	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	757	754	99.60369881109644	3634.0
+normal	RYR2	CB-K68	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1615	1614	99.93808049535605	5692.0
+normal	RYR2	CB-L45	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	973	969	99.58890030832475	3577.0
+normal	RYR2	CB-M68	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	320	319	99.6875	2557.5
+normal	RYR2	CB-N27	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1571	1564	99.55442393380012	1893.0
+normal	RYR2	CB-O20	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	895	895	100.0	1730.0
+normal	RYR2	CB-O80	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1143	1140	99.73753280839895	5553.0
+normal	RYR2	CB-P69	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1570	1566	99.7452229299363	7077.0
+normal	RYR2	CB-Q34	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	767	754	98.30508474576273	2320.0
+normal	RYR2	CB-Q37	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1098	1075	97.90528233151184	3302.5
+normal	RYR2	CB-Q68	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	192	189	98.4375	1057.0
+normal	RYR2	CB-R32	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	583	579	99.31389365351627	4748.0
+normal	RYR2	CB-S05	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	626	616	98.40255591054311	4170.5
+normal	RYR2	CB-S44	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	342	342	100.0	6947.0
+normal	RYR2	CB-S72	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1131	1126	99.5579133510168	3712.0
+normal	RYR2	CB-U39	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	1464	1463	99.93169398907104	2582.5
+normal	RYR2	CB-V27	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	2380	2374	99.74789915966386	3170.5
+normal	RYR2	CB-Y27	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	391	391	100.0	3770.0
+normal	RYR2	CB-Z78	8f4f8502-9170-4ac2-9707-3b6985ebfe5f	980	977	99.6938775510204	3871.5
+normal	RYR2	D1	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	8093	8080	99.83936735450388	3624.0
+normal	RYR2	D11	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	4939	4937	99.959505972869	4935.0
+normal	RYR2	D2	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	15030	15008	99.853626081171	3628.5
+normal	RYR2	D3	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	7483	7211	96.36509421355072	2739.0
+normal	RYR2	D3	d567b692-c374-4628-a508-8008f6778f22	1377	1361	98.83805374001452	8780.0
+normal	RYR2	D4	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	9947	9902	99.54760229214838	3910.0
+normal	RYR2	D5	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	10644	10610	99.68057121382938	2748.0
+normal	RYR2	D6	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	7607	7603	99.94741685289864	3854.0
+normal	RYR2	D7	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	8630	8599	99.64078794901506	3150.0
+normal	RYR2	D7	d567b692-c374-4628-a508-8008f6778f22	4975	4898	98.45226130653266	4438.0
+normal	RYR2	D8	d567b692-c374-4628-a508-8008f6778f22	15135	14919	98.57284440039643	13317.0
+normal	RYR2	Donor11	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	925	81	8.756756756756756	641.0
+normal	RYR2	Donor13	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	2071	64	3.090294543698696	491.0
+normal	RYR2	Donor24	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	6	0	0.0	476.0
+normal	RYR2	Donor25	2adb1f8a-a6b1-4909-8ee8-484814e2d4bf	2	0	0.0	463.5
+normal	RYR2	GTEX-13N11	4ed927e9-c099-49af-b8ce-a2652d069333	3117	2845	91.27366057106192	5104.0
+normal	RYR2	GTEX-15RIE	4ed927e9-c099-49af-b8ce-a2652d069333	2526	1989	78.74109263657957	2925.5
+normal	RYR2	GTEX-1ICG6	4ed927e9-c099-49af-b8ce-a2652d069333	3976	3442	86.56941649899397	2327.0
+normal	RYR2	H2	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	6237	6125	98.20426487093154	3229.0
+normal	RYR2	H26547	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	2928	1621	55.36202185792349	404.0
+normal	RYR2	H27098	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	4138	2926	70.7104881585307	358.0
+normal	RYR2	H27295	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	12149	8112	66.77092764836613	374.0
+normal	RYR2	H27423	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	7061	4011	56.80498512958504	394.0
+normal	RYR2	H27431	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	17191	10737	62.45709964516317	380.0
+normal	RYR2	H27464	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	2779	1657	59.62576466354804	389.0
+normal	RYR2	H27471	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	8796	6361	72.31696225557072	363.0
+normal	RYR2	H27472	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	4336	2307	53.20571955719557	352.0
+normal	RYR2	H27473	f7c1c579-2dc0-47e2-ba19-8165c5a0e353	8498	6167	72.57001647446458	470.0
+normal	RYR2	H3	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	11847	11765	99.30784164767452	3623.0
+normal	RYR2	H4	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	10277	10196	99.21183224676462	3487.0
+normal	RYR2	H46	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	5355	5336	99.6451914098973	6368.0
+normal	RYR2	H49	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	8531	8518	99.8476145821123	6421.0
+normal	RYR2	H5	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	19604	19504	99.489900020404	3527.0
+normal	RYR2	H51	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	3812	3808	99.89506820566632	9275.0
+normal	RYR2	H53	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	5307	5299	99.84925570001884	7729.0
+normal	RYR2	H55	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	2942	2919	99.21821889870836	7785.5
+normal	RYR2	H6	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	13858	13719	98.99696925963345	3967.5
+normal	RYR2	H67	65badd7a-9262-4fd1-9ce2-eb5dc0ca8039	1781	1760	98.82088714205504	8381.0
+normal	RYR2	H7	d4e69e01-3ba2-4d6b-a15d-e7048f78f22e	14576	14458	99.19045005488474	3066.0
+normal	RYR2	H_ZC-11-292	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1810	1786	98.67403314917128	4063.5
+normal	RYR2	NC1	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	377	377	100.0	69768.0
+normal	RYR2	NC2	f3ee7613-b27f-4deb-a5aa-1d4f9a2db963	436	436	100.0	93911.5
+normal	RYR2	P1	1c739a3e-c3f5-49d5-98e0-73975e751201	3880	3880	100.0	9071.5
+normal	RYR2	P17	1c739a3e-c3f5-49d5-98e0-73975e751201	3996	3996	100.0	11451.0
+normal	RYR2	P7	1c739a3e-c3f5-49d5-98e0-73975e751201	6478	6478	100.0	9124.5
+normal	RYR2	P8	1c739a3e-c3f5-49d5-98e0-73975e751201	3956	3956	100.0	12095.0
+normal	RYR2	PH-A45	f1606894-59df-4794-a37f-baa7c6fb6de1	1830	1825	99.72677595628416	3094.0
+normal	RYR2	PH-A75	f1606894-59df-4794-a37f-baa7c6fb6de1	1918	1907	99.42648592283628	2540.5
+normal	RYR2	PH-A77	f1606894-59df-4794-a37f-baa7c6fb6de1	1965	1924	97.91348600508906	2575.0
+normal	RYR2	PH-A91	f1606894-59df-4794-a37f-baa7c6fb6de1	3541	3529	99.6611126800339	2432.0
+normal	RYR2	PH-B54	f1606894-59df-4794-a37f-baa7c6fb6de1	1396	1387	99.35530085959886	4215.5
+normal	RYR2	PH-D97	f1606894-59df-4794-a37f-baa7c6fb6de1	1460	1452	99.45205479452056	4712.0
+normal	RYR2	PH-E78	f1606894-59df-4794-a37f-baa7c6fb6de1	970	969	99.89690721649484	6812.0
+normal	RYR2	PH-F24	f1606894-59df-4794-a37f-baa7c6fb6de1	1611	1606	99.68963376784605	2743.0
+normal	RYR2	PH-G23	f1606894-59df-4794-a37f-baa7c6fb6de1	1386	1383	99.7835497835498	3056.5
+normal	RYR2	PH-G50	f1606894-59df-4794-a37f-baa7c6fb6de1	1967	1962	99.74580579562786	2719.0
+normal	RYR2	PH-G54	f1606894-59df-4794-a37f-baa7c6fb6de1	1706	1702	99.76553341148886	2133.0
+normal	RYR2	PH-H39	f1606894-59df-4794-a37f-baa7c6fb6de1	1665	1638	98.3783783783784	3473.0
+normal	RYR2	PH-H91	f1606894-59df-4794-a37f-baa7c6fb6de1	1574	1573	99.93646759847522	3460.0
+normal	RYR2	PH-I18	f1606894-59df-4794-a37f-baa7c6fb6de1	2223	2201	99.01034637876744	2648.0
+normal	RYR2	PH-I28	f1606894-59df-4794-a37f-baa7c6fb6de1	1351	1344	99.48186528497408	4946.0
+normal	RYR2	PH-I32	f1606894-59df-4794-a37f-baa7c6fb6de1	1612	1609	99.81389578163773	2715.5
+normal	RYR2	PH-K48	f1606894-59df-4794-a37f-baa7c6fb6de1	1706	1701	99.70691676436108	2772.5
+normal	RYR2	PH-L16	f1606894-59df-4794-a37f-baa7c6fb6de1	843	812	96.3226571767497	2213.0
+normal	RYR2	PH-L22	f1606894-59df-4794-a37f-baa7c6fb6de1	1354	1348	99.55686853766618	2209.5
+normal	RYR2	PH-N33	f1606894-59df-4794-a37f-baa7c6fb6de1	1838	1835	99.8367791077258	2321.5
+normal	RYR2	PH-O14	f1606894-59df-4794-a37f-baa7c6fb6de1	1301	1294	99.46195234435052	1956.0
+normal	RYR2	PH-P12	f1606894-59df-4794-a37f-baa7c6fb6de1	1658	1655	99.81905910735829	3445.5
+normal	RYR2	PH-P77	f1606894-59df-4794-a37f-baa7c6fb6de1	1734	1730	99.76931949250287	3076.5
+normal	RYR2	PH-P86	f1606894-59df-4794-a37f-baa7c6fb6de1	1349	1341	99.4069681245367	3426.0
+normal	RYR2	PH-Q25	f1606894-59df-4794-a37f-baa7c6fb6de1	864	860	99.53703703703704	2903.5
+normal	RYR2	PH-R16	f1606894-59df-4794-a37f-baa7c6fb6de1	1994	1988	99.69909729187565	2345.5
+normal	RYR2	PH-T38	f1606894-59df-4794-a37f-baa7c6fb6de1	1201	1189	99.0008326394671	2759.0
+normal	RYR2	PH-X61	f1606894-59df-4794-a37f-baa7c6fb6de1	1218	1214	99.67159277504103	4886.5
+normal	RYR2	PH-Y87	f1606894-59df-4794-a37f-baa7c6fb6de1	2724	2724	100.0	4867.0
+normal	RYR2	SAMN15889151	99e317c0-1fab-4f73-b511-859e752fd1c3	3639	3483	95.7131079967024	4484.0
+normal	RYR2	SAMN15889152	99e317c0-1fab-4f73-b511-859e752fd1c3	2180	2052	94.12844036697248	17191.5
+normal	RYR2	SAMN15889153	99e317c0-1fab-4f73-b511-859e752fd1c3	1057	1049	99.24314096499526	13101.0
+normal	RYR2	SAMN15889154	99e317c0-1fab-4f73-b511-859e752fd1c3	5097	5070	99.47027663331372	14783.0
+normal	RYR2	SAMN15889155	99e317c0-1fab-4f73-b511-859e752fd1c3	8550	8517	99.6140350877193	10132.0
+normal	RYR2	SAMN15889156	99e317c0-1fab-4f73-b511-859e752fd1c3	5471	5438	99.3968195942241	11328.0
+normal	RYR2	SAMN15889157	99e317c0-1fab-4f73-b511-859e752fd1c3	348	329	94.54022988505749	6137.0
+normal	RYR2	SAMN15889158	99e317c0-1fab-4f73-b511-859e752fd1c3	530	525	99.05660377358492	34809.5
+normal	RYR2	SAMN15889159	99e317c0-1fab-4f73-b511-859e752fd1c3	1760	1758	99.88636363636364	20735.5
+normal	RYR2	TSP12	53d208b0-2cfd-4366-9866-c3c6114081bc	7885	6086	77.18452758402029	21355.0
+normal	RYR2	TSP14	53d208b0-2cfd-4366-9866-c3c6114081bc	36	1	2.7777777777777777	369329.5
+normal	RYR2	TSP2	53d208b0-2cfd-4366-9866-c3c6114081bc	4	3	75.0	8077.0
+normal	RYR2	TSP21	53d208b0-2cfd-4366-9866-c3c6114081bc	318	176	55.34591194968554	5679.0
+normal	RYR2	TSP25	53d208b0-2cfd-4366-9866-c3c6114081bc	75	54	72.0	5689.0
+normal	RYR2	TSP27	53d208b0-2cfd-4366-9866-c3c6114081bc	97	55	56.70103092783505	4302.0
+normal	RYR2	TWCM-10-68	364bd0c7-f7fd-48ed-99c1-ae26872b1042	693	690	99.56709956709958	5893.0
+normal	RYR2	TWCM-11-103	364bd0c7-f7fd-48ed-99c1-ae26872b1042	2656	2645	99.58584337349396	3628.5
+normal	RYR2	TWCM-11-104	364bd0c7-f7fd-48ed-99c1-ae26872b1042	544	538	98.89705882352942	4663.0
+normal	RYR2	TWCM-11-192	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1178	1168	99.15110356536503	4887.5
+normal	RYR2	TWCM-11-256	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1734	1728	99.65397923875432	5847.5
+normal	RYR2	TWCM-11-264	364bd0c7-f7fd-48ed-99c1-ae26872b1042	3153	3133	99.36568347605456	5313.0
+normal	RYR2	TWCM-11-41	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1834	1830	99.78189749182116	3683.0
+normal	RYR2	TWCM-11-42	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1067	1060	99.34395501405812	6165.0
+normal	RYR2	TWCM-11-74	364bd0c7-f7fd-48ed-99c1-ae26872b1042	452	439	97.12389380530972	6286.5
+normal	RYR2	TWCM-11-78	364bd0c7-f7fd-48ed-99c1-ae26872b1042	3511	3489	99.37339789233836	5691.0
+normal	RYR2	TWCM-11-82	364bd0c7-f7fd-48ed-99c1-ae26872b1042	856	852	99.53271028037383	5459.0
+normal	RYR2	TWCM-13-1	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1041	1028	98.75120076849184	5694.0
+normal	RYR2	TWCM-13-101	364bd0c7-f7fd-48ed-99c1-ae26872b1042	2753	2740	99.5277878677806	3350.0
+normal	RYR2	TWCM-13-104	364bd0c7-f7fd-48ed-99c1-ae26872b1042	365	365	100.0	6159.0
+normal	RYR2	TWCM-13-132	364bd0c7-f7fd-48ed-99c1-ae26872b1042	429	416	96.96969696969695	5267.0
+normal	RYR2	TWCM-13-152	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1605	1601	99.7507788161994	5771.0
+normal	RYR2	TWCM-13-168	364bd0c7-f7fd-48ed-99c1-ae26872b1042	531	531	100.0	6127.0
+normal	RYR2	TWCM-13-192	364bd0c7-f7fd-48ed-99c1-ae26872b1042	773	763	98.70633893919792	4556.0
+normal	RYR2	TWCM-13-36	364bd0c7-f7fd-48ed-99c1-ae26872b1042	2624	2618	99.77134146341464	4323.5
+normal	RYR2	TWCM-13-80	364bd0c7-f7fd-48ed-99c1-ae26872b1042	1073	1068	99.53401677539608	6009.0
+normal	RYR2	TWCM-13-96	364bd0c7-f7fd-48ed-99c1-ae26872b1042	2053	2044	99.56161714564053	4956.0
+normal	RYR2	TWCM-14-173	364bd0c7-f7fd-48ed-99c1-ae26872b1042	991	989	99.79818365287588	5826.0
+normal	RYR2	alexsc	5500c673-1610-40a0-86d9-64d987ae50e6	462	241	52.16450216450217	6591.5
+normal	RYR2	donor_2207	2e9d2f32-4cfb-49b5-b990-cbf4c241214e	1193	1193	100.0	5440.0
+normal	RYR2	donor_2336	2e9d2f32-4cfb-49b5-b990-cbf4c241214e	3264	3254	99.6936274509804	6052.5
+normal	RYR2	donor_3231	2e9d2f32-4cfb-49b5-b990-cbf4c241214e	3675	3670	99.8639455782313	5292.0

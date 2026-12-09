@@ -1,20 +1,18 @@
 #!/usr/bin/env python3
-"""Extract the analysed genes and the nucleus annotations from the atlas into a
-small cache.
+"""Extract the analysed genes and the nucleus annotations from the atlas into a small cache.
 
-The atlas (about 44 GB) is read once, in parallel blocks, and only the values
-of the analysed genes are kept. The cache (a few megabytes) is the input to
-03_analyse.py, so the atlas does not need to be read again.
+The atlas (about 44 GB) is read once, in parallel blocks, keeping only the
+analysed genes. The cache (a few megabytes) is the input to 03_analyse.py.
 
     python3 02_extract.py data/HeartMap_V1.0.h5ad \\
         --matrices X layers/raw_count_cellbender --out data/heartmap_cache
 
-Optional: --benchmark times 1 to 32 workers on 2% of the matrix and reports
-the fastest setting for --workers.
+--benchmark times 1 to 32 workers on 2% of the matrix and reports the fastest
+setting for --workers.
 
 Writes metadata.npz (obs columns as categories and codes) and one
-expr_<matrix>.npz per matrix (for each gene, the indices and values of the
-nuclei with a non-zero value).
+expr_<matrix>.npz per matrix (per gene, the indices and values of nuclei with a
+non-zero value).
 """
 
 import argparse
@@ -32,7 +30,6 @@ _WORKER = {}
 
 
 def _init(path, matrix_path, targets, n_genes):
-    """Open the file once per worker and build the gene lookup table."""
     f = h5py.File(path, "r")
     X = f[matrix_path]
     lookup = np.zeros(n_genes, dtype=bool)
@@ -42,7 +39,6 @@ def _init(path, matrix_path, targets, n_genes):
 
 
 def _read_block(job):
-    """Collect (row, value) pairs for the target genes in one range of stored values."""
     start, stop, chunk = job
     X, indptr = _WORKER["X"], _WORKER["indptr"]
     lookup, targets = _WORKER["lookup"], _WORKER["targets"]
@@ -151,7 +147,6 @@ def main():
             print(f"Fastest: --workers {best[0]}", file=sys.stderr)
             return
 
-        # Metadata.
         meta = {}
         for column in args.groupby:
             categories, codes = io.read_categorical(h5, column)
@@ -165,7 +160,7 @@ def main():
                             columns=np.array(args.groupby), n_cells=n_nuclei, **meta)
         print(f"Nuclei: {n_nuclei:,}; obs columns: {', '.join(args.groupby)}", file=sys.stderr)
 
-        # Expression, one pass per matrix.
+        # One pass per matrix.
         for matrix_path in args.matrices:
             if matrix_path not in h5:
                 print(f"{matrix_path} not in the file; skipped", file=sys.stderr)

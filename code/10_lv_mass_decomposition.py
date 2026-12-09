@@ -1,19 +1,14 @@
-"""How much of each marker's LV mass association comes from wall thickness and
-how much from cavity size (Figure 3 legend).
+"""Split each marker's LV mass association into septum, posterior wall and cavity contributions.
 
 LV mass (Devereux) = 0.8 x 1.04 x [(LVIDd + IVSd + PWTd)^3 - LVIDd^3] + 0.6 g,
-with dimensions in cm. Around the mean dimensions of the echocardiograms, a
-1 mm change in each dimension changes LV mass by a fixed number of grams.
-Multiplying the change in each dimension associated with a marker by that
-number gives the grams contributed by the septum, the posterior wall and the
-cavity. Their sum is compared with the marker's association with LV mass
-itself (its LV mass index association x mean body surface area).
+dimensions in cm. At the mean dimensions, each marker's change in each dimension
+times the grams of LV mass per mm gives the contribution of the septum, posterior
+wall and cavity. Their sum is compared with the marker's LV mass association
+(LV mass index association x mean body surface area).
 
 Associations are per SD of each marker (log10 PTH for PTH), adjusted for the
-primary covariates. The script stops if the reported percentages (PTH 84%,
-calcium 70%, albumin 85%) are not reproduced.
-
-Writes outputs/10_lv_mass_decomposition.csv.
+primary covariates. Stops if the REPORTED_ percentages (PTH 84%, calcium 70%,
+albumin 85%) are not reproduced. Writes outputs/10_lv_mass_decomposition.csv.
 """
 
 from pathlib import Path
@@ -31,8 +26,6 @@ REPORTED_RECONSTRUCTED = {"PTH": 84, "Calcium": 70, "Albumin": 85}   # per cent
 
 
 def per_sd(frame, marker, outcome):
-    """Change in the outcome per SD of the marker, adjusted for the primary
-    covariates."""
     s = frame.dropna(subset=[outcome, marker] + prep.PRIMARY_COVS).copy()
     s["z"] = (s[marker] - s[marker].mean()) / s[marker].std()
     beta, _ = prep.cluster_ols(s[outcome].to_numpy(float),
@@ -44,7 +37,7 @@ def per_sd(frame, marker, outcome):
 def main():
     df = prep.load_visits()
     _, qc = prep.echo_qc(df)
-    # Grams of LV mass per 1 mm change in each dimension, at the mean dimensions.
+    # Grams of LV mass per mm change in each dimension, at the mean dimensions.
     s = qc.dropna(subset=["LVIDd", "IVSd", "PWTd", "BSA"])
     outer = ((s["LVIDd"] + s["IVSd"] + s["PWTd"]) / 10).mean()
     cavity = (s["LVIDd"] / 10).mean()
@@ -52,7 +45,6 @@ def main():
                    "PWTd": 3 * DEVEREUX * outer ** 2 / 10,
                    "LVIDd": 3 * DEVEREUX * (outer ** 2 - cavity ** 2) / 10}
 
-    # Contribution of each dimension, and the total, for each marker.
     rows = []
     for name, column in MARKERS:
         observed = per_sd(qc, column, "LVMI") * s["BSA"].mean()

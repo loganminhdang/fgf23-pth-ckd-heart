@@ -1,18 +1,18 @@
-"""Figures 1 to 4 and Supplementary Figures S1 and S2, as submitted.
+"""Compose the multi-panel figures from the analysis outputs.
 
-  Figure 1   participant flow (a), drawn here; panels b to f from figure1.py
-  Figure 2   panels a to d, drawn with the panel functions of figure2.py
-  Figure 3   from Tables S3a to S3c (eGFR not shown in panel a)
-  Figure 4   spline curves (a, b), Tables S4a to S4c (c, d) and PTH relative
-             to the upper reference limit (e)
-  Figure S1  panels a and b from figureS1.py, stacked
-  Figure S2  Table S4d (a) and the spline contrasts (b)
+  figure_1   participant flow, drawn here, with panels b to f from figure1.py
+  figure_2   panels a to d from the panel functions of figure2.py
+  figure_3   marker associations with LV mass index (eGFR omitted), PTH against
+             FGF23, and per-dimension associations
+  figure_4   spline curves (a, b), PTH against each dimension (c), diastolic
+             function (d), PTH relative to the upper reference limit (e)
+  figure_s1  panels a and b from figureS1.py, stacked
+  figure_s2  PTH across model specifications (a), spline contrasts (b)
 
-Values are read from outputs/, so the analysis scripts, figure1.py and
-figureS1.py run first (run_all.sh does this). Written to
-outputs/figures/submission/ as TIFF (500 dpi), PNG, PDF and SVG. In the SVG
-copies the pasted panels are replaced by their own SVGs (vector_svg.py), so
-every line and label can be edited.
+Reads outputs/, so the analysis scripts, figure1.py and figureS1.py run first
+(run_all.sh does this). Writes TIFF (500 dpi), PNG, PDF and SVG to
+outputs/figures/submission/; in the SVG copies, pasted panels are replaced by
+their own SVGs (vector_svg.py).
 """
 
 import sys
@@ -42,7 +42,7 @@ TITLE_COLOUR = "#2E3192"
 FS_PANEL_TITLE = 8.2
 FS_LETTER = 11.0
 
-# Colours of the Figure 4c and 4d panels (figures/style.py).
+# As in style.py.
 GREY, LIGHT_GREY, GRID, DASH, TEXT = "#4A4A4A", "#8A8F94", "#D8D8D8", "#7A7A7A", "#111111"
 BAND, STRIP = "#DCE7F2", "#C3CCD6"
 
@@ -66,7 +66,6 @@ def restyle(ax, ytick=None, xtick=None, xlabel=None, ylabel=None):
 
 
 def title(ax, text, size=None):
-    """Centred panel title in the submitted colour, replacing any left title."""
     ax.set_title("", loc="left")
     if text:
         ax.set_title(text, loc="center", fontsize=size or FS_PANEL_TITLE,
@@ -80,18 +79,16 @@ def letter(fig, size, label, x, y):
 
 
 def ytick_marks(ax):
-    """Short tick marks on the y axis."""
     ax.tick_params(axis="y", length=2.0, width=LW_AXIS, color=INK)
 
 
 def write(fig, name):
-    """Save SVG, PDF, PNG and TIFF (500 dpi) to outputs/figures/submission/."""
     DEST.mkdir(parents=True, exist_ok=True)
     for extension in ("svg", "pdf"):
         fig.savefig(DEST / f"{name}.{extension}")
     fig.savefig(DEST / f"{name}.png", dpi=DPI)
     plt.close(fig)
-    if PASTED:   # the SVG copy gets the panels' own vector SVGs instead of their pictures
+    if PASTED:
         replace_pasted_panels(DEST / f"{name}.svg", PASTED)
         PASTED.clear()
     with Image.open(DEST / f"{name}.png") as im:
@@ -99,7 +96,7 @@ def write(fig, name):
     print(f"{name}: written to {DEST}")
 
 
-# --------------------------------------------------------------------------- Figure 1
+# --------------------------------------------------------------------------- figure_1
 RED, BOX_EDGE, TINT = "#D7262B", "#3A3A3A", "#EEF2F6"
 
 
@@ -164,7 +161,6 @@ def paste(fig, size, path, x0, top, width):
 
 
 def figure_1():
-    """Figure 1: flow chart (a) and the panels drawn by figure1.py (b to f)."""
     flow = pd.read_csv(TABLES / "figure1a_flow.csv")
     panels = OUT
     size = (150.0, 136.0)
@@ -182,9 +178,8 @@ def figure_1():
     write(fig, "Figure 1")
 
 
-# --------------------------------------------------------------------------- Figure 2
+# --------------------------------------------------------------------------- figure_2
 def figure_2(qc):
-    """Figure 2: panels a to d, one column."""
     size = (90.1, 165.0)
     fig = mm_figure(*size)
     axes = [axes_mm(fig, size, 18.9, 77.1, 6.2, 30.6),
@@ -209,14 +204,13 @@ def figure_2(qc):
     write(fig, "Figure 2")
 
 
-# --------------------------------------------------------------------------- Figure 3
+# --------------------------------------------------------------------------- figure_3
 MARKERS_C = ["PTH", "Phosphate", "Calcium", "Albumin"]
 ROWS_C = {"Septum, diastole": 5.2, "Septum, systole": 4.4, "Posterior wall, diastole": 3.6,
           "LV diameter, diastole": 2.4, "LV diameter, systole": 1.6}
 
 
 def figure_3():
-    """Figure 3: markers and LV mass (a), PTH versus FGF23 (b), dimensions (c)."""
     size = (97.1, 142.7)
     fig = mm_figure(*size)
 
@@ -276,7 +270,7 @@ def figure_3():
     write(fig, "Figure 3")
 
 
-# --------------------------------------------------------------------------- Figure 4
+# --------------------------------------------------------------------------- figure_4
 ROWS_4C = [("Septum, diastole", "Septum, diastole", 6.5),
            ("Septum, systole", "Septum, systole", 5.6),
            ("Posterior wall, diastole", "Posterior wall, diastole", 4.7),
@@ -288,7 +282,6 @@ ROWS_4D = [("E/e' (average)", "E/e\u2032 (average)", 5.0), ("e' septal", "e\u203
 
 
 def forest_frame(ax):
-    """Axis style of the Figure 4 and Supplementary Figure S2 forest plots."""
     for side in ("top", "right", "left"):
         ax.spines[side].set_visible(False)
     ax.spines["bottom"].set_linewidth(0.8)
@@ -300,8 +293,6 @@ def forest_frame(ax):
 
 
 def spline_panel(ax, curves, strips, panel, ylim, xlim):
-    """Figure 4a or 4b: spline curve with its 95% band, and the number of
-    echocardiograms across PTH as a strip along the bottom."""
     c, s = curves[curves["figure"] == panel], strips[strips["figure"] == panel]
     span = ylim[1] - ylim[0]
     bottom = ylim[0] - 0.16 * span
@@ -320,8 +311,6 @@ def spline_panel(ax, curves, strips, panel, ylim, xlim):
 
 
 def figure_4():
-    """Figure 4: spline curves (a, b), dimensions (c), diastolic function (d),
-    PTH relative to the upper reference limit (e)."""
     curves = pd.read_csv(TABLES / "05_figure4ab_curves.csv")
     strips = pd.read_csv(TABLES / "05_figure4ab_strips.csv")
     low, high = curves["ci_low"].min(), curves["ci_high"].max()
@@ -348,7 +337,7 @@ def figure_4():
         spline_panel(ax, curves, strips, panel, ylim, xlim)
         restyle(ax, ytick=8.8, xtick=8.8, xlabel=7.0, ylabel=7.0)
 
-    # c: PTH and each dimension, all echocardiograms and normal geometry.
+    # c: all echocardiograms and normal geometry.
     ax = ax_c
     ax.axvline(0, ls=(0, (3, 3)), lw=0.9, color=DASH, zorder=1)
     offset = 0.19
@@ -377,7 +366,7 @@ def figure_4():
     forest_frame(ax)
     restyle(ax, ytick=6.0, xtick=6.0, xlabel=6.4)
 
-    # d: PTH and diastolic function (primary covariates).
+    # d: primary covariates.
     ax = ax_d
     ax.axvline(0, ls=(0, (3, 3)), lw=0.9, color=DASH, zorder=1)
     for outcome, _, y in ROWS_4D:
@@ -394,7 +383,7 @@ def figure_4():
     forest_frame(ax)
     restyle(ax, ytick=6.2, xtick=5.8, xlabel=6.0)
 
-    # e: LV mass index by PTH relative to the upper reference limit of the assay.
+    # e
     ax_e = axes_mm(fig, size, 52.0, 118.0, 117.0, 147.0)
     ax = ax_e
     ax.axvline(0, ls=(0, (3, 3)), lw=0.9, color=DASH, zorder=1)
@@ -441,9 +430,8 @@ def figure_4():
     write(fig, "Figure 4")
 
 
-# --------------------------------------------------------------------------- Supplementary Figure S1
+# --------------------------------------------------------------------------- figure_s1
 def figure_s1():
-    """Panels a and b of figures/figureS1.py, stacked, as in the Supplementary Information."""
     size = (114.4, 118.8)
     fig = mm_figure(*size)
     top_a, width = 4.0, 110.0
@@ -456,7 +444,7 @@ def figure_s1():
     write(fig, "Supplementary Figure S1")
 
 
-# --------------------------------------------------------------------------- Supplementary Figure S2
+# --------------------------------------------------------------------------- figure_s2
 S2A_ROWS = [("Primary model", "Primary model"),
             ("Prespecified covariates", "Prespecified covariates only"),
             ("Visit-adjusted", "Adjusted for study visit"),
@@ -472,8 +460,6 @@ S2B_TICKS = [65, 100, 200, 300, 600]
 
 
 def figure_s2():
-    """Supplementary Figure S2: PTH across model specifications (a) and LV mass
-    index across PTH relative to 65 pg/ml (b)."""
     size = (134.1, 65.5)
     fig = mm_figure(*size)
     spec = pd.read_csv(TABLES / "09_table_s4d.csv").set_index("Specification")
@@ -512,7 +498,7 @@ def figure_s2():
                     yerr=[[r.estimate - r.ci_low], [r.ci_high - r.estimate]],
                     fmt="o", ms=2.8, mew=0, elinewidth=0.9, color=PRIMARY, zorder=4)
     ax.plot(np.log10(65), 0, "o", ms=2.8, mfc="white", mec=PRIMARY, mew=0.8, zorder=4)
-    xlim = (x[0], np.log10(S2B_TICKS[-1]) + 0.01)   # the axis runs to the last tick
+    xlim = (x[0], np.log10(S2B_TICKS[-1]) + 0.01)
     ax.set_xticks(np.log10(S2B_TICKS))
     ax.set_xlim(*xlim)
     ax.set_ylabel("Difference in LV mass index (g/m\u00b2)\nvs PTH 65 pg/ml", fontsize=5.6, color=TEXT)

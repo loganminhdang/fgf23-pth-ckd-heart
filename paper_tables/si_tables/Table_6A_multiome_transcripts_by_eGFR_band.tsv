@@ -1,0 +1,13 @@
+Part	eGFR band (ml/min/1.73 m²)	Gene	Positive nuclei	Nuclei	Detection (%)	95% Wilson CI lower (%)	95% Wilson CI upper (%)
+A. Ventricular cardiomyocyte transcripts by eGFR band	non-failing	FGFR4	3	14072	0.0213	0.00725	0.0627
+A. Ventricular cardiomyocyte transcripts by eGFR band	non-failing	PTH1R	28	14072	0.199	0.138	0.287
+A. Ventricular cardiomyocyte transcripts by eGFR band	non-failing	FGFR1	5483	14072	39.0	38.2	39.8
+A. Ventricular cardiomyocyte transcripts by eGFR band	>=60	FGFR4	4	4296	0.0931	0.0362	0.239
+A. Ventricular cardiomyocyte transcripts by eGFR band	>=60	PTH1R	28	4296	0.652	0.451	0.940
+A. Ventricular cardiomyocyte transcripts by eGFR band	>=60	FGFR1	1572	4296	36.6	35.2	38.0
+A. Ventricular cardiomyocyte transcripts by eGFR band	45-59	FGFR4	3	2056	0.146	0.0496	0.428
+A. Ventricular cardiomyocyte transcripts by eGFR band	45-59	PTH1R	40	2056	1.95	1.43	2.64
+A. Ventricular cardiomyocyte transcripts by eGFR band	45-59	FGFR1	855	2056	41.6	39.5	43.7
+A. Ventricular cardiomyocyte transcripts by eGFR band	<45	FGFR4	0	1756	0	0	0.218
+A. Ventricular cardiomyocyte transcripts by eGFR band	<45	PTH1R	20	1756	1.14	0.738	1.75
+A. Ventricular cardiomyocyte transcripts by eGFR band	<45	FGFR1	749	1756	42.7	40.4	45.0

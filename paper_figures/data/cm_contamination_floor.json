@@ -1,0 +1,17 @@
+{
+ "n_genes": 8,
+ "median_pct": 5.324722247312799,
+ "max_pct": 28.8546653418842,
+ "absent_pct": 0.09032607713846988,
+ "genes": {
+  "Pecam1": 8.9016,
+  "Cdh5": 3.8343,
+  "Dcn": 28.8547,
+  "Col1a1": 3.464,
+  "Ptprc": 5.9299,
+  "C1qa": 3.7395,
+  "Rgs5": 5.3247,
+  "Alb": 0.0903
+ },
+ "note": "median_pct: other lineages' markers detected in cardiomyocyte nuclei (ambient RNA and doublets; bounds what can be attributed to cardiomyocytes for genes abundant elsewhere). absent_pct: Alb, a gene not expressed in heart."
+}

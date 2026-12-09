@@ -1,5 +1,4 @@
-"""Shared figure settings for Figures 1 to 5: sizes in mm, 6 to 7 pt type,
-text kept editable in SVG and PDF, and helpers for forest plots."""
+"""Shared figure settings (sizes in mm, 6 to 7 pt type, editable text in SVG and PDF) and forest-plot helpers."""
 
 import matplotlib
 
@@ -31,12 +30,10 @@ matplotlib.rcParams.update(RC)
 
 
 def mm_figure(width, height):
-    """A figure of width x height mm."""
     return plt.figure(figsize=(width / 25.4, height / 25.4))
 
 
 def save(fig, name, png=True):
-    """Write SVG and PDF, and a 600 dpi PNG."""
     OUT.mkdir(parents=True, exist_ok=True)
     for extension in ("svg", "pdf"):
         fig.savefig(OUT / f"{name}.{extension}")
@@ -47,7 +44,6 @@ def save(fig, name, png=True):
 
 
 def frame(ax, xlabel, title, ylabel=None, grid=None):
-    """Axis labels, title, ticks and axis lines."""
     ax.set_xlabel(xlabel)
     if ylabel:
         ax.set_ylabel(ylabel)
@@ -86,7 +82,6 @@ def forest(ax, rows, xlabel, title, sep_after=(), highlight=()):
 
 
 def letters(fig, axes, labels, dx, dy):
-    """Bold panel letters above the top-left corner of each panel."""
     for ax, label in zip(axes, labels):
         box = ax.get_position()
         fig.text(max(box.x0 - dx, 0.003), box.y1 + dy, label, fontsize=8.2,

@@ -1,14 +1,11 @@
-"""Primary models: LV mass index against PTH and against FGF23.
+"""Primary models: LV mass index on log10 PTH and on log10 FGF23.
 
-Fits the primary model (LV mass index on log10 PTH or log10 FGF23, adjusted
-for age, sex, BMI, blood pressure, heart rate and eGFR, with standard errors
-allowing for repeated echocardiograms of the same patient), the PTH model at
-each echocardiographic visit, and the PTH association split into its
-between-patient and within-patient parts.
+Covariates are age, sex, BMI, blood pressure, heart rate and eGFR; standard
+errors are clustered by patient. Also fits the PTH model at each visit and the
+PTH association split into between- and within-patient parts.
 
-The script first checks the analysis set (200 participants, 865 visits, 524
-echocardiograms, 523 passing quality control) and stops if any count or any
-estimate below differs from the value reported in the manuscript:
+Stops if the analysis set (200 participants, 865 visits, 524 echocardiograms,
+523 passing quality control) or any estimate differs from the manuscript:
   PTH primary model     12.44 (4.81 to 20.07) g/m2 per 10-fold higher PTH
   FGF23 primary model   -0.12 (-2.07 to 1.83) g/m2 per 10-fold higher FGF23
   PTH within / between patients   7.58 / 14.10
@@ -29,8 +26,7 @@ COVARIATES = "Age + male + BMI + SBP + DBP + Heart_rate + eGFR"
 
 
 def fit(formula, data, term):
-    """Linear regression with patient-clustered standard errors; returns the
-    estimate, 95% CI and P value of one term."""
+    """Linear regression with patient-clustered SEs; returns one term's estimate, 95% CI and P."""
     model = smf.ols(formula, data=data).fit(
         cov_type="cluster", cov_kwds={"groups": data["Patient_ID"]})
     lo, hi = model.conf_int().loc[term]
@@ -41,7 +37,6 @@ def fit(formula, data, term):
 
 
 def main():
-    # Analysis set: participants, visits and echocardiograms.
     counts = prep.enrolment_counts()
     assert counts["analysed"] == counts["enrolled"] == 200, counts
     df = prep.load_visits()
@@ -58,7 +53,7 @@ def main():
 
     rows = []
 
-    # PTH: primary model, then each echocardiographic visit separately.
+    # PTH: primary model, then each visit.
     r = fit(f"LVMI ~ logPTH + {COVARIATES}", d, "logPTH")
     r["model"] = "PTH primary"
     assert abs(r["estimate"] - 12.44) < 0.01, r
@@ -70,7 +65,7 @@ def main():
         rv["model"] = f"PTH visit {v}"
         rows.append(rv)
 
-    # PTH: within-patient change and between-patient difference, fitted together.
+    # Within- and between-patient PTH effects.
     r = fit(f"LVMI ~ mean_lp + dev_lp + {COVARIATES}", d, "dev_lp")
     r["model"] = "PTH within-participant"
     assert abs(r["estimate"] - 7.58) < 0.01, r
@@ -80,7 +75,6 @@ def main():
     assert abs(r["estimate"] - 14.10) < 0.01, r
     rows.append(r)
 
-    # FGF23: primary model.
     dg = qc.dropna(subset=["logFGF23", "Age", "BMI", "SBP", "DBP",
                            "Heart_rate", "eGFR"])
     r = fit(f"LVMI ~ logFGF23 + {COVARIATES}", dg, "logFGF23")

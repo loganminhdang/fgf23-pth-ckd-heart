@@ -1,0 +1,10 @@
+Part	Gene	baseMean	log2 fold change	SE	P	Adjusted P
+B. Heart failure vs non-failing, ventricular cardiomyocytes	FGFR1	1067	-0.453	0.180	0.012	0.057
+B. Heart failure vs non-failing, ventricular cardiomyocytes	FGFR2	1.56	-0.0302	0.551	0.96	0.98
+B. Heart failure vs non-failing, ventricular cardiomyocytes	FGFR3	0.762	0.986	0.874	0.26	0.47
+B. Heart failure vs non-failing, ventricular cardiomyocytes	FGFR4	1.16	1.19	0.830	0.15	0.33
+B. Heart failure vs non-failing, ventricular cardiomyocytes	KL	5.44	2.07	0.607	0.00064	0.0065
+B. Heart failure vs non-failing, ventricular cardiomyocytes	KLB	4.31	0.374	0.388	0.33	0.55
+B. Heart failure vs non-failing, ventricular cardiomyocytes	PTH1R	20.4	1.84	0.421	1.3e-05	0.00033
+B. Heart failure vs non-failing, ventricular cardiomyocytes	PTH2R	10.8	0.556	0.318	0.081	0.22
+B. Heart failure vs non-failing, ventricular cardiomyocytes	FGF23	2.03	1.20	0.745	0.11	0.26

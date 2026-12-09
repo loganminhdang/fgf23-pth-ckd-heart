@@ -1,0 +1,19 @@
+block	gene	accession	Cardiomyocytes	Cardiac fibroblasts	Endothelial cells	Smooth muscle cells	in_table
+FGF receptors	FGFR1	P11362	1	1	1	0	True
+FGF receptors	FGFR2		0	0	0	0	False
+FGF receptors	FGFR3		0	0	0	0	False
+FGF receptors	FGFR4		0	0	0	0	False
+FGF receptors	FGFRL1	Q8N441	1	1	0	0	True
+Klotho co-receptors	KL		0	0	0	0	False
+Klotho co-receptors	KLB		0	0	0	0	False
+Mineral-axis receptors and transporters	PTH1R		0	0	0	0	False
+Mineral-axis receptors and transporters	VDR		0	0	0	0	False
+Mineral-axis receptors and transporters	CASR		0	0	0	0	False
+Mineral-axis receptors and transporters	SLC20A1		0	0	0	0	False
+Mineral-axis receptors and transporters	SLC20A2		0	0	0	0	False
+Detected reference receptors	ERBB2	P04626	1	1	1	1	True
+Detected reference receptors	IGF1R	P08069	1	1	1	1	True
+Detected reference receptors	INSR	P06213	1	1	1	0	True
+Detected reference receptors	PDGFRB	P09619	1	1	0	1	True
+Cell-type markers	LSMEM2	Q8N112	1	0	0	0	True
+Cell-type markers	PECAM1	P16284	1	1	1	1	True

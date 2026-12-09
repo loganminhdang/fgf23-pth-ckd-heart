@@ -3,10 +3,9 @@
 
     python3 01_inspect.py data/HeartMap_V1.0.h5ad
 
-Prints the encoding, shape and number of stored values of the expression
-matrix, the available layers, the positions of the analysed genes, and every
-obs column with its distinct values. Use the output to confirm that the
-column names and labels set in atlas_io.py match the file.
+Prints the matrix encoding, shape and stored-value count, the layers, the
+positions of the analysed genes, and every obs column with its distinct values,
+for checking against the names and labels in atlas_io.py.
 """
 
 import sys

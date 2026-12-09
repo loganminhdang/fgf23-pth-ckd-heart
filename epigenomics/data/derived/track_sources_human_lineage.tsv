@@ -1,0 +1,11 @@
+label	experiment	n_used	accessions
+H3K27ac  pluripotent (H1)	ENCSR880SUY	2	ENCFF103PND,ENCFF390JIZ
+H3K27ac  cardiomyocyte, in vitro	ENCSR000NPF	2	ENCFF210RZO,ENCFF910OED
+H3K27ac  skeletal myoblast	ENCSR000ANF	2	ENCFF323TRL,ENCFF446DQZ
+H3K27ac  skeletal myotube	ENCSR000ANV	2	ENCFF989KGT,ENCFF505UBN
+H3K4me1  pluripotent (H1)	ENCSR271TFS	2	ENCFF644FXV,ENCFF164XHJ
+H3K4me1  cardiomyocyte, in vitro	ENCSR276OLB	1	ENCFF906NGA
+H3K4me1  skeletal myoblast	ENCSR000ANI	2	ENCFF231LDG,ENCFF232NCT
+H3K4me1  skeletal myotube	ENCSR000ANX	2	ENCFF707WRO,ENCFF784XXX
+H3K27ac  left ventricle, adult	see track_meta_ext.tsv	5	as plotted in fgfr4_signal_tracks.svg
+H3K4me1  left ventricle, adult	see track_meta_ext.tsv	5	as plotted in fgfr4_signal_tracks.svg

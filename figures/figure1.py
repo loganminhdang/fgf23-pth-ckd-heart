@@ -1,21 +1,15 @@
-"""Figure 1: the study cohort (panels and their source data).
+"""Cohort panels, each saved at its own size, with their source data in outputs/figure1*.csv.
 
-  a  Participant flow. The screening and enrolment counts are read from
-     outputs/02_participant_flow.csv; all other counts are computed from the
-     dataset. The submitted panel a is drawn by submission_figures.py from the
-     counts written here (figure1a_flow.csv).
-  b  eGFR at visit 1, with KDIGO categories.
-  c  Baseline LV mass index minus the sex-specific LVH threshold (115 g/m2 in
-     men, 95 g/m2 in women), stacked by sex; the shaded band is +/-10 g/m2.
-  d  LV geometry of all echocardiograms passing quality control.
-  e  E/e' and left atrial volume index at baseline, with the ASE/EACVI cut-offs
-     (14 and 34 ml/m2).
-  f  Change in LV geometry over 24 months in participants with normal geometry
-     at baseline and an analysable echocardiogram at visits 1, 3 and 5.
-
-Each panel is saved at its size in the submitted figure; submission_figures.py
-places panels b to f. The counts and histograms behind each panel are written
-to outputs/figure1*.csv.
+  panel_a  Participant flow. Screening and enrolment counts come from
+           outputs/02_participant_flow.csv; the others are computed from the dataset.
+  panel_b  eGFR at visit 1, with KDIGO categories.
+  panel_c  Baseline LV mass index minus the sex-specific LVH threshold (115 g/m2
+           in men, 95 g/m2 in women), stacked by sex; the band is +/-10 g/m2.
+  panel_d  LV geometry of all echocardiograms passing quality control.
+  panel_e  E/e' and left atrial volume index at baseline, with the ASE/EACVI
+           cut-offs (14 and 34 ml/m2).
+  panel_f  Change in LV geometry over 24 months in participants with normal
+           geometry at baseline and an analysable echocardiogram at visits 1, 3, 5.
 """
 
 import sys
@@ -31,7 +25,7 @@ from kipanel import (FS_ANNOT, FS_TINY, FS_TITLE, INK, LW_AXIS, SUBTLE, HAIR, TA
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "code"))
 import prep  # noqa: E402
 
-# Reasons for exclusion at screening, as shown in panel a.
+# Reasons for exclusion at screening.
 EXCLUSION_REASONS = ["Prevalent LVH", "Established cardiac disease", "Hypertension predating CKD",
                      "eGFR outside 15\u201390"]
 BLUE, GOLD, ZONE = "#2C5F8A", "#C89B4A", "#F0F2F5"
@@ -43,7 +37,6 @@ PRIME = "\u2032"
 
 
 def style_axis(ax):
-    """Grid, ticks and axis lines shared by panels b to f."""
     ax.grid(axis="y", color=HAIR, lw=0.35, alpha=0.9)
     ax.tick_params(length=2.0, width=LW_AXIS, pad=1.8, colors=INK)
     for spine in ax.spines.values():
@@ -53,7 +46,6 @@ def style_axis(ax):
 
 # ─────────────────────────────────────────────────────────────── panel a
 def panel_a(df):
-    """Participant flow chart, and its counts (figure1a_flow.csv)."""
     echo, qc = prep.echo_qc(df)
     counts = prep.enrolment_counts()
     n_enrol = counts["enrolled"]
@@ -69,7 +61,7 @@ def panel_a(df):
     n_pat = qc["Patient_ID"].nunique()
     assert sum(contrib.values()) == n_pat and sum(k * v for k, v in contrib.items()) == len(qc)
 
-    # Layout of the flow chart (font sizes, line heights, box sizes in mm).
+    # Layout, in mm.
     FS_MAIN, FS_SIDE, FS_NOTE, FS_FINAL = 6.8, 6.3, 6.0, 7.8
     LH_MAIN, LH_SIDE, LH_NOTE = 3.3, 3.1, 2.9
     PADX, PADY, INDENT = 2.8, 2.7, 3.0
@@ -180,7 +172,6 @@ def panel_a(df):
 
 # ─────────────────────────────────────────────────────────────── panel b
 def panel_b(baseline):
-    """Histogram of eGFR at visit 1, with the KDIGO categories above it."""
     v = baseline["eGFR"].dropna().astype(float)
     bw = 5.0
     lo, hi = np.floor(v.min() / bw) * bw, np.ceil(v.max() / bw) * bw
@@ -221,7 +212,6 @@ def panel_b(baseline):
 
 # ─────────────────────────────────────────────────────────────── panel c
 def panel_c(baseline):
-    """Histogram of baseline LV mass index minus the LVH threshold, by sex."""
     s = baseline.dropna(subset=["LVMI"]).copy()
     s["delta"] = s["LVMI"] - s["male"].map(LVH_CUT)
     bw = 5.0
@@ -281,7 +271,6 @@ def _histogram(ax, values, cut, bw, xlabel, n_total):
 
 
 def panel_e(baseline):
-    """Histograms of E/e' and left atrial volume index at baseline."""
     fig = mm_figure(62.0, 48.0)
     top = fig.add_axes([0.149, 0.615, 0.736, 0.288])
     bottom = fig.add_axes([0.149, 0.140, 0.736, 0.288])
@@ -301,7 +290,6 @@ GEOMETRY = [("Normal geometry", "Normal", BLUE), ("Concentric remodelling", "Con
 
 
 def panel_d(qc):
-    """Percentage of echocardiograms in each LV geometry category."""
     share = 100 * qc["geometry"].value_counts(normalize=True)
     values = [float(share.get(k, 0.0)) for k, _, _ in GEOMETRY]
     fig = mm_figure(56.0, 40.0)
@@ -324,7 +312,6 @@ def panel_d(qc):
 
 # ─────────────────────────────────────────────────────────────── panel f
 def panel_f(qc):
-    """Geometry at visits 3 and 5 in participants normal at visit 1."""
     wide = qc.pivot_table(index="Patient_ID", columns="visit", values="geometry", aggfunc="first")
     wide = wide.dropna(subset=[1, 3, 5])
     base = wide[wide[1] == "Normal geometry"]

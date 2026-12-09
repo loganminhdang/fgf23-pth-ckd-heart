@@ -1,0 +1,41 @@
+Part	Donor	Condition	Cohort	eGFR	vCM nuclei	Median fragments	FGFR4 promoter	FGFR4 E7+E8	FGFR4 E7+E8 95% CI	All 32 peaks	FGFR4 E7+E8 normalised
+C. Ventricular cardiomyocyte accessibility per donor	D1	CONTROL	CAREHF		6307	4763.0	0.0557	0.0734	0.0594–0.0897	2.55	1.27
+C. Ventricular cardiomyocyte accessibility per donor	D2	CONTROL	CAREHF		4919	5189.0	0.0466	0.0777	0.0656–0.0909	2.46	1.39
+C. Ventricular cardiomyocyte accessibility per donor	D3	CONTROL	CAREHF		5523	5851.0	0.0526	0.0661	0.0566–0.0764	2.53	1.15
+C. Ventricular cardiomyocyte accessibility per donor	D35	CONTROL	FNIH		1858	6307.0	0.0413	0.0591	0.0443–0.0745	2.37	1.10
+C. Ventricular cardiomyocyte accessibility per donor	D36	CONTROL	FNIH		2607	5749.0	0.0429	0.0439	0.0315–0.0570	2.58	0.751
+C. Ventricular cardiomyocyte accessibility per donor	D37	CONTROL	FNIH		4047	6614.0	0.0338	0.0499	0.0390–0.0628	2.50	0.880
+C. Ventricular cardiomyocyte accessibility per donor	D38	CONTROL	FNIH		8028	6022.5	0.0491	0.0529	0.0445–0.0623	2.62	0.891
+C. Ventricular cardiomyocyte accessibility per donor	D40	CONTROL	FNIH		3985	6699.0	0.0615	0.0556	0.0439–0.0702	3.13	0.785
+C. Ventricular cardiomyocyte accessibility per donor	D47	CONTROL	FNIH		4800	6352.0	0.0362	0.0638	0.0509–0.0795	2.82	1.00
+C. Ventricular cardiomyocyte accessibility per donor	D51	CONTROL	FNIH		3962	6076.5	0.0511	0.0711	0.0579–0.0856	2.73	1.15
+C. Ventricular cardiomyocyte accessibility per donor	D52	CONTROL	FNIH		4055	6432.0	0.0437	0.0629	0.0511–0.0754	2.83	0.981
+C. Ventricular cardiomyocyte accessibility per donor	D53	CONTROL	FNIH		8035	5929.0	0.0373	0.0542	0.0448–0.0652	2.83	0.847
+C. Ventricular cardiomyocyte accessibility per donor	D55	CONTROL	FNIH		3872	5678.5	0.0429	0.0840	0.0647–0.105	2.68	1.39
+C. Ventricular cardiomyocyte accessibility per donor	D7	CONTROL	CAREHF		1221	4687.0	0.0243	0.0714	0.0478–0.0993	2.57	1.23
+C. Ventricular cardiomyocyte accessibility per donor	D9	CONTROL	CAREHF		3148	6448.5	0.0463	0.0561	0.0408–0.0743	3.00	0.825
+C. Ventricular cardiomyocyte accessibility per donor	DTX017	HF	FNIH	66.0	889	4511.0	0.0326	0.0646	0.0299–0.108	3.14	0.909
+C. Ventricular cardiomyocyte accessibility per donor	DTX027	HF	FNIH	38.0	379	6810.0	0.0583	0.0846	0.0247–0.165	3.01	1.24
+C. Ventricular cardiomyocyte accessibility per donor	DTX031	HF	FNIH	102.0	694	7507.5	0.0437	0.0860	0.0496–0.127	3.08	1.23
+C. Ventricular cardiomyocyte accessibility per donor	DTX037	HF	FNIH	118.0	2070	8175.0	0.0434	0.0532	0.0380–0.0718	2.56	0.917
+C. Ventricular cardiomyocyte accessibility per donor	DTX060	HF	FNIH	42.0	1128	7520.0	0.0379	0.0755	0.0489–0.111	3.02	1.10
+C. Ventricular cardiomyocyte accessibility per donor	DTX062	HF	FNIH		992	7917.5	0.0437	0.0677	0.0396–0.106	2.92	1.03
+C. Ventricular cardiomyocyte accessibility per donor	DTX065	HF	FNIH	85.0	353	6212.0	0.0409	0.0695	0.0347–0.111	2.96	1.04
+C. Ventricular cardiomyocyte accessibility per donor	DTX066	HF	FNIH		904	7672.0	0.0438	0.0595	0.0357–0.0865	2.80	0.940
+C. Ventricular cardiomyocyte accessibility per donor	DTX077	HF	FNIH	73.0	940	8365.0	0.0275	0.0599	0.0413–0.0806	2.68	0.987
+C. Ventricular cardiomyocyte accessibility per donor	DTX081	HF	FNIH	27.0	350	8050.0	0.0466	0.0635	0.0166–0.132	2.75	1.02
+C. Ventricular cardiomyocyte accessibility per donor	DTX087	HF	FNIH	49.0	1498	7104.5	0.0252	0.0537	0.0372–0.0719	3.20	0.741
+C. Ventricular cardiomyocyte accessibility per donor	DTX088	HF	FNIH	50.0	987	7218.0	0.0459	0.0763	0.0433–0.119	2.86	1.18
+C. Ventricular cardiomyocyte accessibility per donor	DTX089	HF	FNIH	60.0	1999	6956.0	0.0535	0.0555	0.0418–0.0697	2.90	0.844
+C. Ventricular cardiomyocyte accessibility per donor	DTX091	HF	FNIH	47.0	2226	7633.5	0.0769	0.0639	0.0491–0.0812	2.73	1.03
+C. Ventricular cardiomyocyte accessibility per donor	DTX093	HF	FNIH	38.0	150	8131.5	0.0642	0.0799	0.0258–0.146	2.96	1.19
+C. Ventricular cardiomyocyte accessibility per donor	DTX096	HF	FNIH	40.0	700	7422.5	0.0612	0.0708	0.0464–0.0994	2.84	1.10
+C. Ventricular cardiomyocyte accessibility per donor	DTX097	HF	FNIH		558	8440.0	0.0482	0.0766	0.0452–0.114	2.80	1.21
+C. Ventricular cardiomyocyte accessibility per donor	DTX105	HF	FNIH	57.0	1358	9665.0	0.0944	0.0772	0.0602–0.0962	2.83	1.21
+C. Ventricular cardiomyocyte accessibility per donor	DTX114	HF	FNIH	37.0	1227	7196.0	0.0472	0.0700	0.0465–0.0992	3.17	0.976
+C. Ventricular cardiomyocyte accessibility per donor	DTX119	HF	FNIH	107.0	1774	6391.0	0.0465	0.0695	0.0491–0.0927	2.69	1.14
+C. Ventricular cardiomyocyte accessibility per donor	HF1	HF	CAREHF		3433	7164.0	0.0427	0.0456	0.0355–0.0563	2.94	0.684
+C. Ventricular cardiomyocyte accessibility per donor	HF2	HF	CAREHF		175	5372.0	0.0300	0.0614	0.0108–0.139	2.24	1.21
+C. Ventricular cardiomyocyte accessibility per donor	HF3	HF	CAREHF		2484	4523.0	0.0419	0.0518	0.0383–0.0655	2.70	0.849
+C. Ventricular cardiomyocyte accessibility per donor	HF6	HF	CAREHF		1846	4881.0	0.0543	0.0939	0.0614–0.135	2.65	1.56
+C. Ventricular cardiomyocyte accessibility per donor	HF9	HF	CAREHF		1695	4329.0	0.0502	0.0617	0.0414–0.0850	2.92	0.932
