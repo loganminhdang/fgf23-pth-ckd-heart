@@ -121,7 +121,7 @@ def flow_panel(ax, flow):
                 linespacing=1.25)
     cx = x0 + w / 2
     side = [(8.05, 11.4, [f"{n['excluded_at_screening']}   Were excluded", "Prevalent LVH",
-                          "Established cardiac disease", "Hypertension predating CKD",
+                          "Established cardiac disease", "Diagnosed hypertension",
                           "eGFR outside 15\u201390"]),
             (27.45, 5.6, [f"{n['completed_all_visits']}   Completed all 5 visits",
                           f"  {n['partial_follow_up']}   Had partial follow-up"]),
