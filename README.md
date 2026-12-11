@@ -161,7 +161,7 @@ with Python 3.13.
 
 ## Citation
 
-To be added. 
+Please cite Dang et al. (2026). DOI:  https://doi.org/10.64898/2026.12.08.26370006
 
 ## Licence
 
